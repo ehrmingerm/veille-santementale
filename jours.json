@@ -1,9 +1,220 @@
 {
- "maj": "2026-11-28T13:26:58+00:00",
- "jours_couverts": 36,
- "total": 866,
+ "maj": "2026-11-29T13:40:43+00:00",
+ "jours_couverts": 37,
+ "total": 875,
  "liens_non_resolus": 1,
  "jours": [
+  {
+   "date": "2026-11-29",
+   "items": [
+    {
+     "id": "u334eae32",
+     "title": "Breaking the Ice : quand le hockey ouvre le dialogue sur la santé mentale –",
+     "url": "https://larotonde.ca/breaking-the-ice-quand-le-hockey-ouvre-le-dialogue-sur-la-sante-mentale/",
+     "gnews": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSVdfMjhXUFA1Z01HMDA3TmFvaVpJb19ESUFQTE9BOXQ2eDc4YUk4dkVQR21PZWdOU3BIX3hNeHZrNlRZVzkyWkpZUDM0Mlo4VFZFQjdjRy1YbnI4LTlRbVRZeEhaWUdWMUlTQ3hhQjhmOG42a0ZLdGYtQ3NjTDZnd3ZUYUFNWjBHMlpVSlZacXMtRlJlSmtXUw?oc=5",
+     "resolu": true,
+     "source": "La Rotonde",
+     "published": "2026-11-28",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u7886f5b8",
+     "title": "Psychiatrie au CHU de Nantes : la CGT alerte le ministère de la Santé",
+     "url": "https://infos-media-nantes.fr/chu-nantes-psychiatrie-pedopsychiatrie-lettre-cgt-novembre-2026/",
+     "gnews": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWZqNm5FWkZEWWxXWmdRbm5KT284aXRuLVo5SXpObXNnMWhLZUpuZG51TUFDSUhqb182VUFyMXl1dDFrT2JhR3Bjb0dZazB6Y3lPaEtJa1h4RmFzLVNYOWxscjRLeEFsVTFRYXRvNU03b1NwOEx6Nm9tbUowZVFkRVBWWnpwWk1DcmdSbUcyNnNuSUxmdlVObXh3?oc=5",
+     "resolu": true,
+     "source": "infos-media-nantes.fr",
+     "published": "2026-11-28",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u619bf50e",
+     "title": "How Burnham’s 10-year plan can turn more happiness into higher growth",
+     "url": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
+     "gnews": "",
+     "resolu": true,
+     "source": "theguardian.com",
+     "published": "2026-11-28",
+     "summary": "Solely targeting GDP is the road to ruin. A wider focus is needed, from better youth and mental health services to more apprenticeships When Andy Burnham publishes his 10-year plan , he is expected to define what the UK government can do to help and support citizens of all ages. In a story arc refreshing the idea of a…",
+     "feed": "guardian-mental-health",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u90fab483",
+     "title": "Le Département de Meurthe-et-Moselle lance un plan inédit pour la santé mentale des jeunes",
+     "url": "https://www.ici-c-nancy.fr/meurthe-et-moselle/18574-le-departement-de-meurthe-et-moselle-lance-un-plan-inedit-pour-la-sante-mentale-des-jeunes.html",
+     "gnews": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaGNDU2Q5YkRwV0w4RDN4RzhwOE5PU1drOWppY1Yta0hqaHlmUndrNjJPTThVV29MTGoxSWxMUkNrZzhzSHA4QldoWDZoU01JRXZlc3AwdDhYTFVwa1c3U1psUGI0TUFtSUhhNmNuZnNfSmhMcHI5TUprWWlFUGZDYzdNQkxtTWE0MXJybHQ0TXZKOHI5NGZzMjlZMTRoUkhGR09qNXAxZkJidFdIOGlNOC0ta2gzWl9vRUVUVjdQZ3VoWnl2XzhtWFRhblFFQ3R1bFZlbHVWdkRPaHNJdS1MTw?oc=5",
+     "resolu": true,
+     "source": "ICI-C-NANCY.FR",
+     "published": "2026-11-28",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u892d506a",
+     "title": "Villefranche-sur-Saône. Santé mentale des jeunes : une table ronde pour comprendre et agir",
+     "url": "https://www.leprogres.fr/sante/2026/11/28/sante-mentale-des-jeunes-une-table-ronde-pour-comprendre-et-agir",
+     "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNl9sVVBYUzdVUWVnUjZIZDV2QWczcE1qMEZfNGZMWXFUUnkwSDNLbGstc1BNaU1JcE9QV1FyZ0dSRzRLeGtkQVpZSzNTR05TS210Z2JYbWtDYkNZNG9BMmxwZmpMeU1mMlV5WEhNU3c1YWdSeGRnNFRXZFc1aERfZTIxQmtTR0tYb0NVM1lzRFFxMDFMdC1YRHIzT2dfNWJuQzFiRlNGSGdoQQ?oc=5",
+     "resolu": true,
+     "source": "Le Progrès",
+     "published": "2026-11-28",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ue2dd66dc",
+     "title": "L'épouse de Tyson Fury fait marche arrière : non, le célèbre boxeur n'a pas été diagnostiqué schizophrène",
+     "url": "https://actu.fr/sports/autres-sports/l-epouse-de-tyson-fury-fait-marche-arriere-non-le-celebre-boxeur-n-a-pas-ete-diagnostique-schizophrene_65112566.html",
+     "gnews": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObGtBM3ZXdTJoc0dTc3Qzb2daYnR0bXVHNWF1Q2xfLV9BaXM4SW4wbjdLcjFyY2JNMy1CVGJiYTZzR0xOb2pBMS1aTERnaExNaVVxTnZldVFURVFQWkJKdG1tOUVqWEZiLTl2czF0SWJNd2xiZDZiQl94NlI2S2hwM0NNQ0hLejg3LTV3QTc1bVd5LTRrSVhiZVEwYjgyenBvWWhPYUxoTGRzZEF4RTFfVXRTdUpnWURMV3pxZlhKd2ZOanZTd1pFN3NCdThvZGtjSy0wcDJDS2xzZ2hHM3RrQWRzX3dtelVI?oc=5",
+     "resolu": true,
+     "source": "Actu.fr",
+     "published": "2026-11-27",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ubde2b58a",
+     "title": "Santé mentale : Muriel Robin raconte sa reconstruction après une crise intime",
+     "url": "https://www.e-sante.fr/sante-mentale-muriel-robin-raconte-sa-reconstruction-apres-une-crise-intime/actualite/615204",
+     "gnews": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWWc1a19BbjFldUI1bFIza3J1eEtLdjFSNDdJRTZpN09CXzVtTEJrN1QtaHYyY1djYVpxTnE2TFhUZGJ1cGdRN0ZEVnZXVkE3ckpkYUtUV2lyTTdPd3ZxRGpmTzkxdEZTWEZuam9PZ3ZwZms4dnJkNzZlWGhWSDN3OUFKVGUwdlR0a0hQcGo2RWN0NjF5V1pnUFpUaTQxSlR5aE1qUGExNTh1NnJ0UTB6T3FmVXFZQQ?oc=5",
+     "resolu": true,
+     "source": "E-Sante.fr",
+     "published": "2026-11-27",
+     "summary": "",
+     "feed": "communication",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "uc28e604a",
+     "title": "« L’isolement social ressort beaucoup » : de l’art pour sensibiliser les étudiants à la santé mentale",
+     "url": "https://www.leprogres.fr/social/2026/11/25/l-isolement-social-ressort-beaucoup-de-l-art-pour-sensibiliser-les-etudiants-a-la-sante-mentale",
+     "gnews": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYkFrblRWT0kycWRmWmZOVnJLVHZBZDNXM05CQ1F0NU5nWGt0Z3FQc0NjSXE0Z0xQWFl6SldHQ3lLVjJYb1V4THByd3FLSk9zczE1RHNhWWFRcGhMUEdYQXBmTEM2dkh4SkMzSTl0aUxyRXAwOXJuYUtzUWZEdzF1WS1aam0xNFliZEx0bk1Rdld2aTdMb29NSE1jSmc2OGhNQnpLSENRekczeUJjTS16aG5HekdncFJ6dHN6bnBYUEhfYWxnSEVWY0xrcUJUZVhsVFJOUw?oc=5",
+     "resolu": true,
+     "source": "Le Progrès",
+     "published": "2026-11-25",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u79061a9d",
+     "title": "Comment accompagner les jeunes face au mal-être ? Au Faou, le professeur Guillaume Bronsard anime une conférence sur leur santé mentale, mardi 8 décembre",
+     "url": "https://www.letelegramme.fr/finistere/le-faou-29590/comment-accompagner-les-jeunes-face-au-mal-etre-au-faou-le-professeur-guillaume-bronsard-anime-une-conference-sur-leur-sante-mentale-mardi-8-decembre-7163841.php",
+     "gnews": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPYmRoUkZCX1E2TWVVVXN3T0Z1VnRKelpBYXIzb3Q2V2E3NWFYQ09xejFoNFROY3VMaDQyaEMzRnp0cG13ZW94SjJsREVOaFRHaThZSGhwcDBfRG9FTzlaR1BxNmNyWFJfUVRKOUJodzZEaDh3LUlqMVZrT1ctVUo2c3ZjXzU0SXI4U09aeHhQMmdnRzlSTXNVZG9mejBoU3RHeXdLU1Q4T1RacTM0bmM0SlI4YmJ3czkxRHRseFBnQ0JWUnZhYy1DYll1TGx2U0J4eDUydXRRcjdrT0xITlFkcENHQUtvbjQ0Ni1pZ01kVXRyQThZVGdiZ3FoS2V6amxXdTlnMTFremV0dzZiMG82U3BjQnp5WVJ0S2k4b25ETUFCSXpRWU1iRGt3QzhHcXZuX29DNHFkQzI?oc=5",
+     "resolu": true,
+     "source": "Le Télégramme",
+     "published": "2026-11-22",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    }
+   ],
+   "collecte": "2026-11-29T13:40:43+00:00",
+   "sources": [
+    {
+     "cle": "politiques-soins",
+     "etat": "ok",
+     "retenus": 12
+    },
+    {
+     "cle": "stigmatisation",
+     "etat": "ok",
+     "retenus": 10
+    },
+    {
+     "cle": "droits-contrainte",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "pair-aidance",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "societe",
+     "etat": "ok",
+     "retenus": 30
+    },
+    {
+     "cle": "communication",
+     "etat": "ok",
+     "retenus": 13
+    },
+    {
+     "cle": "culture",
+     "etat": "ok",
+     "retenus": 17
+    },
+    {
+     "cle": "international",
+     "etat": "ok",
+     "retenus": 8
+    },
+    {
+     "cle": "sante-mentale",
+     "etat": "ok",
+     "retenus": 9
+    },
+    {
+     "cle": "the-conversation-fr",
+     "etat": "ok",
+     "retenus": 3
+    },
+    {
+     "cle": "le-monde-sante",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "guardian-mental-health",
+     "etat": "ok",
+     "retenus": 7
+    },
+    {
+     "cle": "nyt-health",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "stat-news",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "science-daily",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "elf-digital",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-participation",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-suicide",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "spf",
+     "etat": "ok",
+     "retenus": 13
+    }
+   ]
+  },
   {
    "date": "2026-11-28",
    "items": [
