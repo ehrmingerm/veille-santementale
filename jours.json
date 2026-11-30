@@ -1,9 +1,364 @@
 {
- "maj": "2026-11-29T13:40:43+00:00",
- "jours_couverts": 37,
- "total": 875,
+ "maj": "2026-11-30T15:58:42+00:00",
+ "jours_couverts": 38,
+ "total": 896,
  "liens_non_resolus": 1,
  "jours": [
+  {
+   "date": "2026-11-30",
+   "items": [
+    {
+     "id": "uce102635",
+     "title": "Tamara's Trees of Hope funding Sarnia-area suicide prevention and youth mental health services",
+     "url": "https://www.theobserver.ca/news/tamaras-trees-of-hope-funding-sarnia-area-suicide-prevention-and-youth-mental-health-services/",
+     "gnews": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeW4yMWhaOHp6eTVCRWV5YkZYcnZoVy1pZXQ0UDZLa295QndEdFFtMUgwaE9XZHZoQWlOY3Q2NzkzT1B5b3FFak9TQUR5bjAtR2l4WXFvUTdGQ0JiMzlpbWYtZ1ppdW5UMURzTHNXeE5LcnZjZTZQam1vQXhSWDBsMlpkQm1Wb2p0UXNOdVZ6X1lmQXFtVTQ2ajRIdVI1d21mc0pma3EzN0Fkemtfcnc3VzZQZ080eHR5VmRSVXk1N0xNdkRG?oc=5",
+     "resolu": true,
+     "source": "Sarnia Observer",
+     "published": "2026-11-30",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u5f77974c",
+     "title": "« On a la sensation qu’on veut noyer le poisson » : face au revirement sur la fermeture de la psychiatrie à Noyal-Pontivy, les soignants ne lâchent rien",
+     "url": "https://www.letelegramme.fr/morbihan/pontivy-56300/on-a-la-sensation-quon-veut-noyer-le-poisson-face-au-revirement-sur-la-fermeture-de-la-psychiatrie-a-noyal-pontivy-les-soignants-ne-lachent-rien-7169897.php",
+     "gnews": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOYVY3SElQVGx4eU1zYjAwUlJYS2tiNVdZWVhJQ0JHek5Pbm5Tc0tJM05rRk1uQkZYQkd0MzFkaFg0WV9HaGFNZXZLR1pLa1dwZmtpXzFuc2VUZ3d4Y2MxSDEwVGdhbk50V1RsSHgxZWI3ME9UUVdRZXZaaDctbWp4dlVTcFhMR3VrMDQyVmduQ1hpOUpQVTNSYnUyYW1Bb1pmQ1luaWFOek1uMEFDVDluc0J4WURzbmVEdHJOcENHdHVyYW5oeHEwSzhERGdhX0xyM2FkOHVyWXVwTUFLYWE0UEF6QndoWWk5cXRWT25qRkVYb3Z3ZjBpbFhKNDBvb1QyS2Y1amREeGVCQ2c3bExjNmF6bXBvZnFaWndFYXNuZXgxQXh1Ym1qU01lZVJjZlRQ?oc=5",
+     "resolu": true,
+     "source": "Le Télégramme",
+     "published": "2026-11-30",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "uc9aca027",
+     "title": "« Dépression », le nouveau single de Lombre",
+     "url": "https://just-music.fr/depression-nouveau-single-de-lombre/",
+     "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtY0ZWMHRwRWkxSWVTcjFscmV3RkNhMmRCYVl5WDNwTVdzaV9ZRWR1MEY3SUZrd182SUFWWUc1dWVkZWdQMExFWi1obkhSamhydTZWRjZSbnNETnhhZnNOQThfS2lEWjZ0Vmc?oc=5",
+     "resolu": true,
+     "source": "JustMusic.fr",
+     "published": "2026-11-30",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u64805d96",
+     "title": "Hospitalisation psychiatrique : comment réduire les frais du reste à charge ?",
+     "url": "https://www.santementale.fr/2026/11/hospitalisation-psychiatrique-comment-reduire-les-frais-du-reste-a-charge/",
+     "gnews": "",
+     "resolu": true,
+     "source": "santementale.fr",
+     "published": "2026-11-30",
+     "summary": "L’hospitalisation en psychiatrie est parfois nécessaire dans le traitement de nombreux patients souffrant de troubles psychiques sévères ou en situation de crise aiguë. Même si ... Lire la suite L’article Hospitalisation psychiatrique : comment réduire les frais du reste à charge ? est apparu en premier sur Santé Menta…",
+     "feed": "sante-mentale",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u1855a976",
+     "title": "Troubles psychiques : Marnie Éon publie un recueil de poésie qui évoque son combat contre la maladie",
+     "url": "https://www.ouest-france.fr/culture/livres/troubles-psychiques-marnie-eon-publie-un-recueil-de-poesie-qui-evoque-son-combat-contre-la-maladie-c39aabba-d9ff-11f1-81f5-8e32b0872d76",
+     "gnews": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPcTJxUmVMalNRQWREOVNiSlNudXlVQ3lMVzF1Q0hpdUNXQTNCS3I1cmJfOUlzdlptS2pfNTFRRHhycjQwRExZOTNHMF9LQ3pfblNLdmVsVVpUeUtFYkpwRFJndGJrWmdTRm9wc2I3TzZtQ0duTWNQWWRCVjZGbU5yV2RWSzFjd25DalFyMjF1NkMwMXJLbTRSVWJTTktZTERoalNBcU1aOGxTMGxlTjA4UVJHYVpuNUtPcjFKWGF0bTBBQ01iRTd0U0JkMTE1NkhNMm1kS1NnRFE3bl9sN3pHUFdlSE9qLThia1NKaVZDeldOa0Nfc2NxdUI3bjdBWjNGamRPbThiM1pCUQ?oc=5",
+     "resolu": true,
+     "source": "Ouest-France",
+     "published": "2026-11-30",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u17cea83f",
+     "title": "ENTRETIEN. Psychédéliques utilisés en psychiatrie : la psilocybine est « un médicament très intéressant »",
+     "url": "https://www.ouest-france.fr/culture/arts/expositions/entretien-psychedeliques-utilises-en-psychiatrie-la-psilocybine-est-un-medicament-tres-interessant-6967bdcc-e9b3-11f1-86c1-70195b4d2e52",
+     "gnews": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOQWVtbDMzekg4dFE0YjByejMwc21aN3VkQnJxanlZeTFMVXQ3aERidjk5RTFJUjRLSm5BZU1xY282WVE5SDd3aUMybUZhSTBrUFNHUVJhZXFkR3FiUUFWcF9veE1iNmxrRWtEQndsTVlpZnh1Y1RfUm9TZWxDRDlXTjB2SHhuMmRHTGZfRnJ1alNYcWhkWEo0ZW9PNUhvNlk3STB3akVmc2pyYVd0NGV5UjRuQVVFS3VZbUV5aFhHOUdWMDBMMHQxWXFMdF9wZEZ3WGxhbHY0SkdNNHp2eUlXUDJmWDZEVVVQQ2otRTlEN3FiNHgtcWx4VWo4cE9IZW1xRG55a0hCYjJMb1hMV2Y0THpkcUNtNGM?oc=5",
+     "resolu": true,
+     "source": "Ouest-France",
+     "published": "2026-11-30",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ubfedfe2c",
+     "title": "Santé mentale et étudiants : seuls quatre psychologues participent à ce « très bon » dispositif gratuit en Sarthe",
+     "url": "https://sante.ouest-france.fr/psychologie/sante-mentale-et-etudiants-seuls-quatre-psychologues-participent-a-ce-tres-bon-dispositif-gratuit-en-sarthe-6d26fc72-d6bf-11f1-84f3-5611f158a658",
+     "gnews": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQVmh2RUVrcTlxaGhjTUhjeUp6eEFpU2JnZGVOTmdzck1Fbm9aa1dnMHl1bU1Tc2ZwN20wdmxzU18xNTA3VEJvYlVFdTNJMmJQWDhMdzJjWENMVjcxUGpjSnpJdkp5cldyWXhOTjNkTFpFNl9SQ19McHlFeDNUWlpXZXRnSk1oSDUwOGxQa3hvSGo4U01QUXpDNzNPa0lhcUFQWW51cTF3V3JDXzNTUFlIakNIQ2hYME5oSHhQVTlaRWJpTG9lNmxFRHNSRF9xbzNiekI1RTRPd0tKTnZHVU1ISmlpNXFOSXhLejRwYUhUTW9KUjhHOUFyeXFRTlk1QllzYUtoWVV6aWFZamJSZ21SUFdodDg?oc=5",
+     "resolu": true,
+     "source": "Ouest-France",
+     "published": "2026-11-30",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u282b0730",
+     "title": "Santé mentale au travail : Gereso et Global-Watch lancent 7 formations",
+     "url": "https://mesinfos.fr/75000-paris/sante-mentale-au-travail-gereso-et-global-watch-lancent-7-formations-344153.html",
+     "gnews": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSzhlcHV0RjNNc2toSVU2UmtWanBvLVhMaGRYS0ViOVZEcDJCanBiYWF5SDZBQVVhbU1oUElLOHZWYWhxMGtTWDctcjM3WVhxRElTeWZaVnlvU2ZXWmxFd2NGTmVHQUZ2ZmJQUEtBdGtCdU5DUENlbC1zSURmVEVzV1dHVXpsNEtITk1UNGhUb1ZWX0tuX2tWMnlaSTBnekNETkJ2cEF5QUtWZHlmS09HbDNR?oc=5",
+     "resolu": true,
+     "source": "mesinfos",
+     "published": "2026-11-30",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u41a533db",
+     "title": "« Situation sociale particulièrement préoccupante » : le personnel du plus grand hôpital psychiatrique des Alpes-Maritimes appelé à manifester, lundi 30 novembre 2026 à Nice",
+     "url": "https://www.nicematin.com/societe/social/situation-sociale-particulierement-preoccupante-le-personnel-du-plus-grand-hopital-psychiatrique-des-alpes-maritimes-appele-a-manifester-lundi-30-novembre-2026-a-nice-10769671",
+     "gnews": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOLUtaWHFIRlRvVWFxcVdYQm9wdTVZTW05ZVBMcjB1OGJHMUZmQTFxdFBqeGhic01rak1MUVhsdnB1OGpndVdCSzdmbTRLSGhJaGJPZFdqc0NxX2JYNi1sRGdqLVdxOG9QNk10V21yYXRsVWZqdU9QeGx0LVM4ZFZ1SzMtaTJLdmNBek1JTy1pT2VsM2RmSU11dGg5Z1BtQWFaNTh5UmZmZ0x5U2tsUkpLYi01enM2cnNJUktOZXZkbXNIYnc4eGc0a1JrSHNUR3NqTXRwbTVOaHRiYjRad3R5TjRtN0pST0JFRWgtOXlLNEJDRXZiN1Fxby1CUUswX0dadHlTNnRfdENtRElhcmJ0SzJRdE5HaEFIRjFOVmlEVGpGbC1SX1J1RDNCOW10UEN4YU5qcGJsTjY4U04z?oc=5",
+     "resolu": true,
+     "source": "Nice-Matin",
+     "published": "2026-11-30",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ue647ee2b",
+     "title": "Santé mentale des 6-18 ans en France : « Un enfant sur cinq fait état de difficultés psychiques »",
+     "url": "https://www.sudouest.fr/gironde/bordeaux/sante-mentale-des-6-18-ans-en-france-un-enfant-sur-cinq-rapporte-des-difficultes-psychiques-31696163.php",
+     "gnews": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMGVSdVJ2YzJNSDZ0ZzBTRE82czFUaHhDWllobS16a1BIUVFfVG9kbi1YNVNsdFFmdnkwTEw4dWhEMHJVOGs5SFZsRzViamdTRWswd2dkOGs1RExlaWdqbjlnUkRyaDFvUGU0cWttTzA0Q3hGblN5ZGNueG4tWjBxam9PYXZlNEFlZzgtMUFTdXYxV3ZIaVQ2WVNVMndwaEd5MzVRWXFmQjQwN0FYSVA2dG0xLTBYZzB5ZTRnVW9oTS1PdWpfaFUtYUZ3RXR1WGM3TDVJMjU4b2dPY05EeUE?oc=5",
+     "resolu": true,
+     "source": "Sud Ouest",
+     "published": "2026-11-30",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u16715b91",
+     "title": "La Ferté-Macé. Un forum participatif sur la santé mentale des collégiens",
+     "url": "https://www.ouest-france.fr/normandie/la-ferte-mace-61600/la-ferte-mace-un-forum-participatif-sur-la-sante-mentale-des-collegiens-f936065e-a43a-4d94-b232-a9b0c70396ea",
+     "gnews": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNMDAzRmtGemQtR1pfTUY3MDNkM1NjbE5NVGtBQmxma0VfUUZZcUk4aEZ1OGwybGdJa2x5aUlzSWZiRVJ5alIxYlFMMXl0dWNDbnlHeW5yb1I3Q0YwVGhKV3Y0UlhabFBFS1JpaGw3d0dJWFpFWkRmR190d0dMVlB2bFdIQUxtWVRCaXNzZDZTeWlXS3dGSFk2UEhYTFlBbHFsRGlLNF91MTByazVpbUphWVllREN1UGUyOG50SlNCSFlhSmJIZHFVVEE2OEZ4NEdyVEVqWXJncDNCeHNESTEtcXVBdy1GVzd0NURZQ0V4QllQRWZUejJ5UHl3?oc=5",
+     "resolu": true,
+     "source": "Ouest-France",
+     "published": "2026-11-30",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u8c2e109a",
+     "title": "Santé mentale : les tentatives de suicide et les automutilations en forte hausse, notamment chez les jeunes femmes",
+     "url": "https://france3-regions.franceinfo.fr/centre-val-de-loire/indre-loire/tours/sante-mentale-les-tentatives-de-suicide-et-les-automutilations-en-forte-hausse-notamment-chez-les-jeunes-femmes-3458030.html",
+     "gnews": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOZy1nbEZwT2dfdXg2eWl3ZkdOdlVOZHRkVkFlRUlTR2MyS1M4SkdUNkNxRHZidTc2d1R2aHdVcTU2U3BvUWNROS04VWF0WldRWnA5U1o1T3R2Y2taYnpxRlFOT2ZfcnB3c2tId2cxWENUY2VGVlQya0VTMUdNMTUzdmpuelg3dFcwUldlMXBSWC12MzVHYnVDdVQ1ZWJ4ajk4MUhmSW1mUEhzUm9xUE5EZUZLR21BYkhrRkxVdHAwTkhCNHQ5UUVTYThrVGFHOU42ZjJNTzY3Y0hUUVlKNWdMN2dyY0FoMTRla2o4RlFWOE8wVGV1X0JyUkVQM1Q3eS1tUWNtTU1RQS1WdUR4dDhxQldQWDNGN194OE1UNnJWeFJ0cE1NTW5V?oc=5",
+     "resolu": true,
+     "source": "France 3 Régions",
+     "published": "2026-11-30",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u77435891",
+     "title": "Les soignants de l'unité psychiatrique de Noyal-Pontivy se mobilisent après l'annonce de la fermeture de leur service",
+     "url": "https://www.ici.fr/bretagne/morbihan-56/noyal-pontivy/les-soignants-de-l-unite-psychiatrique-de-noyal-pontivy-se-mobilisent-apres-l-annonce-de-la-fermeture-de-leur-service-3497516",
+     "gnews": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOanZCZGlJdHdTTF8tVENwVy1MbGJKb3dTc0tfS2xvdzBsemc0c0hjUWx0OWVuajBtbjF5WU1LS21hQkVlOG1mVlRkM0RxSDRSTVBpZXFteVN3eGM5ODh1aVhxUE1GbmFEbElnMTh3d19waDAzb3J0c2ZTNEVYdlNlMmZtamRSOFFRWVZBTGNLWHc4YUFMT3FCdVAtcXFQWjB3X3FodHlzTlVSNnBWY0JSWmVTMHdJaHp5Ym9Wa0M4T1JRelJFMEpyNHpOQWtEYWpLZWVIRlNHdVhDVU9kZWw3QXRNOWZQSjdybjh1Yk16VGw2T2FmM0tpWTZramlrNC1hNlM4a1VueFMwb2M?oc=5",
+     "resolu": true,
+     "source": "ici.fr",
+     "published": "2026-11-30",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "uc8c58d97",
+     "title": "Harm Vanhoucke annonce la fin de sa carrière et se livre sur sa dépression : \"Presque personne n'a vu à quel point j'étais vraiment au plus bas\"",
+     "url": "https://www.dhnet.be/sports/cyclisme/2026/11/29/harm-vanhoucke-annonce-la-fin-de-sa-carriere-et-se-livre-sur-sa-depression-presque-personne-na-vu-a-quel-point-jetais-vraiment-au-plus-bas-YXYYY2MRINAEXBEZN25WWBOOME/",
+     "gnews": "https://news.google.com/rss/articles/CBMiugJBVV95cUxObDlmcy12RUlXdVladW51Q0lrcHlZcEpHUkNoZFBGU2FzOW5FQk1QUnhpYXNRRW41bDdkZERTZWhRUURRN2RLUVlnY1VjY1R2c1JsRWZPbGxJdTJjNFB3ejdWdGhnalozTG9kTUtYdWhzYnFYcS1uemNBeHZJSExPNUpkSVloV0NmSjY1dlZCdDRJYWU5X3BlbzNkcXJlUWdWbm52VG9tNnpYTlZsOXd2UWxEbjhHbXJtSHhMZFBhZmdwSDZ4cnRxOF9KbmNENXh1OHVOdXdDWHNxRjU0cE5Kc0Y3MWpKVkpRM1d3VHotcTZXeHhjR0tvMHVtNTdMc0ZOZm1abF82MFpQcmdzNktfcUJNTGNtWURWMTNzVVhBMFBpSHJNekRiQ2R1aFRhSWJTT05TWnRYczFOdw?oc=5",
+     "resolu": true,
+     "source": "DHnet",
+     "published": "2026-11-29",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u92ee4376",
+     "title": "Minister Mary Butler says PJ Gallagher helped break down stigma surrounding mental health",
+     "url": "https://www.rsvplive.ie/news/celebs/minister-mary-butler-says-pj-37926633",
+     "gnews": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14SC1CNDloNmhCd2xVZmlybmpmRkNIemR1UjZCd2wzVUg4bFdMbTFSeFJWLVdaMHRCbUVqN0xkcVBxdzJQVzRrWFcxT3VaWThsazhmTzYtc0ZmazRGVkxrZV9XaFM1ei05dWhObHFJbURnQWxhcy1fZk94eGlyZ9IBgwFBVV95cUxOQktPNjJyenU5bkU3bVJDaHRUV0QtcWhhWG9FY0dfWkhoZXY5d2lwLXRXVVRoaENvMmVCMmt0SUpCbXBoWUpWTFl4T3Bmdl9PUUtiOVlNSEx0X1hEUUdUcDY0Zzh0NVR5OTdjRFkyNjB6Vk1RN25LeXFpa3NYaVhwZGV4bw?oc=5",
+     "resolu": true,
+     "source": "RSVP Live",
+     "published": "2026-11-29",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u4f0d4441",
+     "title": "Can Exposure to Black Mold Really Induce Murderous Rage?",
+     "url": "https://www.nytimes.com/2026/11/29/science/toxic-black-mold-syndrome-rage.html",
+     "gnews": "",
+     "resolu": true,
+     "source": "nytimes.com",
+     "published": "2026-11-29",
+     "summary": "Social media is filled with people claiming exposure to mold caused psychological symptoms, but doctors say there’s no scientific evidence to support that.",
+     "feed": "nyt-health",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "ud5b5946a",
+     "title": "Psilocybine et dépression : des chercheurs découvrent un phénomène cérébral qui pourrait révolutionner le soin de la dépression",
+     "url": "https://www.entrenous.fr/bien-etre/psilocybine-et-depression-des-chercheurs-decouvrent-un-phenomene-cerebral-qui-pourrait-revolutionner-le-soin-de-la-depression-58497.html",
+     "gnews": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNY3pFTWFrMmU2Y1pnVnhadVhiQkduMDE3SGxpTWJsY29RV2o4WHFsYzN6Wlc0ZXhnQjlXcUZTZF9hQkR6UU5VZ3lJaWp3cUtOM3N4bm53UjBaWWlaMjc0a3BXMDNGTU9sNVJ1ZUFrNTRaZjU2US1fZGFrU3ExYWtQNDZxTzd6UFNYV0lKbzZvYXJFMmRpRjByZXByQUYwTUo3Y3N6WU9hZmxVblVjNE4ydTVqN1dCZ2Z1M0g0bm1tbV9VN2tsY2R4TUZSbEF1SmVtRnpoZXd5bHEtNnFvQXVtUHV4eXVNQkFUU2xNdnRiaEFhbDJrTUxJYVJfT0FqSUNy?oc=5",
+     "resolu": true,
+     "source": "entrenous.fr",
+     "published": "2026-11-28",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u3d0cc228",
+     "title": "« La santé mentale est complexe » : l’épouse de Tyson Fury fait marche arrière et annonce que le boxeur n’a jamais été diagnostiqué schizophrène",
+     "url": "https://www.sudinfo.be/id1232014/article/2026-11-27/la-sante-mentale-est-complexe-lepouse-de-tyson-fury-fait-marche-arriere-et",
+     "gnews": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON0psTXEyeG9qczZnd2lJS1JSSm5sU3ZoS2ZNc3doNVF1RnEwbmFWWl9ORnkxQ1dHZjEwZkxIMlFQemFMRmRnanJxZGhmWUJNTVFhcklaWjJoQUJuX0xjTlBoV0JBV3NabUNKZTFTbm5SUnJ4ZHY1bEFJX2g3eVFFZVlKS0xIbDJ3YThTRk9TREVCajRlYXN5R3ZJc0VhT0FYMUlJM3F5UUhoQ2F0SmxlekFwLVduazFnZ3pEa3FBZDRvVUFW?oc=5",
+     "resolu": true,
+     "source": "Sudinfo",
+     "published": "2026-11-27",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u380a8deb",
+     "title": "Souveraineté, santé mentale : deux enjeux qui interrogent les pratiques d’investissement",
+     "url": "https://www.linfodurable.fr/finance-durable/2030-investir-demain/souverainete-sante-mentale-deux-enjeux-esg-59847",
+     "gnews": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQanZMaEJLREpIWEV3UmphZUl5QmNHNXloM0h1bGF3dnJQYkdObnB4Q3cteFV0cWhQT3o4Q3BRbVZraG8xQ0wwM3A0YzlaeFhCYTZsZ1djVEZkWENZdlBtT2R2T0xjaEt4WFE2ZU5zN1BXUnRnaVQ5WlNOeEtNWDJBQlNVZjJUa254LXphcjBNb1RLc2swdDVSaDE3ZGhyYVIzbElwVS12bXdubndLZjBBakRYRQ?oc=5",
+     "resolu": true,
+     "source": "L'Info Durable",
+     "published": "2026-11-25",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u34841174",
+     "title": "Au centre neuropsychiatrique de Dave: 125 ans d'évolution du traitement de la maladie mentale, des camisoles coercitives aux premiers médicaments",
+     "url": "https://www.dhnet.be/regions/namur/2026/11/25/au-centre-neuropsychiatrique-de-dave-125-ans-devolution-du-traitement-de-la-maladie-mentale-des-camisoles-coercitives-aux-premiers-medicaments-RI4SVHRJMZFB7K4DNAFMLQJAXE/",
+     "gnews": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOb0s5eVdTN0toNTdwUFFPeUpiZGJDdE1iSFlESXcwdHppS3l3TGppU2pncE5UWWZyM0NYSnQtcUhnX1JRVHM0OV85NVl0Z2FIN3ZQQ3I5d21FTXdZcVZ2YTBOblNpMXlZVFBIQnVQV3BMLXlJRlBrOVd3TEx0dll4bEctZEMxcGZ6YXZCMTN1bG1qRWl0aHgybjhibkxPY0RHR0lvVEFyVDZfY1E0czNxOER6T3libHY0dVEyM2c3M3VXeHBTc0hMeElFd3I5anpQMTNDLVllbldFbEl4QlZ0MVBuNmRGbTlwVEhSNllBdTloVXQzaXlFM1NPWXdXYVBNaEpWaG9xTW1CRXIwR3M1aFZIbGR1WEN2Q1NqdU5tM2lqSFdPOHRHLVlrZTZjN09yTXUzOWhXRlJpOVdp?oc=5",
+     "resolu": true,
+     "source": "DHnet",
+     "published": "2026-11-25",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u9a4cfdd3",
+     "title": "Neuchâtel: les jeunes inquiets pour leur santé mentale (enquête)",
+     "url": "https://www.swissinfo.ch/fre/neuch%C3%A2tel%3A-les-jeunes-inquiets-pour-leur-sant%C3%A9-mentale-%28enqu%C3%AAte%29/92428236",
+     "gnews": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdm40WV9tck51RUpxdGRyaUM5aXJ2MjhKLUVkMkUxVURnYVcwaUhJXzBmNk1hdTd6ZGZoZUxONVRLNW93M1FoVmZNUlFkSmtHUU1PVGxZV3F0eGhFN2JXc0RqU2R1NWZzYmtWOFF1bGwxYkxtVjZJcGFLcHVQSlJJVWdqX0ZTN3ZnREJuMGcweDU3THE0UGNzd3dsbUdwSmdoZERjR01MNnlTLTIybjF3Um8xTG80M2J6Z2dlZVAyTTI?oc=5",
+     "resolu": true,
+     "source": "SWI swissinfo.ch",
+     "published": "2026-11-24",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-etrangere"
+    }
+   ],
+   "collecte": "2026-11-30T15:58:42+00:00",
+   "sources": [
+    {
+     "cle": "politiques-soins",
+     "etat": "ok",
+     "retenus": 23
+    },
+    {
+     "cle": "stigmatisation",
+     "etat": "ok",
+     "retenus": 7
+    },
+    {
+     "cle": "droits-contrainte",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "pair-aidance",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "societe",
+     "etat": "ok",
+     "retenus": 30
+    },
+    {
+     "cle": "communication",
+     "etat": "ok",
+     "retenus": 11
+    },
+    {
+     "cle": "culture",
+     "etat": "ok",
+     "retenus": 24
+    },
+    {
+     "cle": "international",
+     "etat": "ok",
+     "retenus": 6
+    },
+    {
+     "cle": "sante-mentale",
+     "etat": "ok",
+     "retenus": 9
+    },
+    {
+     "cle": "the-conversation-fr",
+     "etat": "ok",
+     "retenus": 3
+    },
+    {
+     "cle": "le-monde-sante",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "guardian-mental-health",
+     "etat": "ok",
+     "retenus": 6
+    },
+    {
+     "cle": "nyt-health",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "stat-news",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "science-daily",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "elf-digital",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-participation",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-suicide",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "spf",
+     "etat": "ok",
+     "retenus": 13
+    }
+   ]
+  },
   {
    "date": "2026-11-29",
    "items": [
