@@ -1,9 +1,448 @@
 {
- "maj": "2026-12-04T05:28:02+00:00",
- "jours_couverts": 41,
- "total": 980,
+ "maj": "2026-12-05T13:37:56+00:00",
+ "jours_couverts": 42,
+ "total": 1008,
  "liens_non_resolus": 1,
  "jours": [
+  {
+   "date": "2026-12-05",
+   "items": [
+    {
+     "id": "u184c9a19",
+     "title": "« Bien lu ! » : parler de la dépression avec humour, le pari d’Elodie Wallace dans son premier roman « Juste un chagrin d’amour »",
+     "url": "https://www.courrier-picard.fr/instant/764406/article/2026-12-05/bien-lu-parler-de-la-depression-avec-humour-le-pari-delodie-wallace-dans-son",
+     "gnews": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdXdwSjJjRHBoV0VncDNJT2dhX3RNMVNsMDBldEpTaGV5dVlDMTRDYnUtc1hxZ2Z1ajFoR1hHSmduLUJ3VTYzOElqTGRBalB4TkNUamJrcVk3cEsxSVMzTlV4dUtzbC1wSjZSS1FBTFlyb0hoaXE3WHVvOXVpd2RmVUJweUowUGVqei1qQlZQT09BVXVEVjRuSzVzM016SFdva1BYdUNYMVRKVzNqT2RoNEpzMUJIUnBUU3lIOGdnWEF0anB3WGhVMW9NSjF6TGh5UjN0U2Z4ZEQ?oc=5",
+     "resolu": true,
+     "source": "Courrier picard",
+     "published": "2026-12-05",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u57386d76",
+     "title": "Nova Scotia group cutting some free mental health services amid funding uncertainty",
+     "url": "https://globalnews.ca/news/12179810/nova-scotia-group-cutting-some-free-mental-health-services/",
+     "gnews": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS0szdjNaTW9XRFJxS0hnd3ctZFY1bWZvRFhlc2Jkb004NVJFLXp4NVJ2dU9WUVp2TDhWd0VYVlAxZGxKR3FSR0l4MEo3M3VocDhpdzk4SWFDOER2NGhnZUE2OGtqdjR2Z01JMWFDVkhMWk42cjltdEwxbkRWV0VJWmRaZWVERm5ULVozem1JSHA3akJFSkczSTFSMA?oc=5",
+     "resolu": true,
+     "source": "Global News",
+     "published": "2026-12-04",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u226a5ef9",
+     "title": "Patients en psychiatrie : un jardin pour s’ouvrir aux autres",
+     "url": "https://www.actusoins.com/patients-psychiatrie-jardin-souvrir-aux-autres.html",
+     "gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMHFaMUo4aXprRVY5Vzd1bVBXeWcyOXFQYXp5amhydzAwV0E2VkI2RGRrRHdoMnlVdkp1enVrM0dPbG9UZ056YWlGaC1nOV95X3pQQ3p4MENmTzg4cUFHa3Rvd2xKUlVYYkw3dTgzMndWcjJxV2FFSktJd1Y1VV9ad3JJWQ?oc=5",
+     "resolu": true,
+     "source": "Actusoins",
+     "published": "2026-12-04",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u7189a22a",
+     "title": "Suicide, addictions, mal-être. Dans le Nord Ouest-Vendée, des professionnels de santé se déplacent vers les jeunes qui vont mal",
+     "url": "https://sante.ouest-france.fr/sante-mentale/suicide-addictions-mal-etre-dans-le-nord-ouest-vendee-des-professionnels-de-sante-se-deplacent-vers-les-jeunes-qui-vont-mal-f08bad6e-e8ea-11f1-86c1-70195b4d2e52",
+     "gnews": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOOUZMZnBGeVBFMDljWWRtTnVPXzVsNThWU1Z2c0dkbDN5akxxa1BTS3RUNG5zVmZRbnFnSGtJbjZzRklRdVQ5ZExkcVowYk5NQ2R0SEpHRHRMM3FqUHRPdzVERXV2MmpQQnpTU3QtMm1rU3N3T3J3cE82YXM3TXV5WlV4MWpOc010dzA3UmphMURHR3RRUGJ0X3h3SW9ualFuWWVYOXRaT09VeDF5RWU3eWRDbWtXZElYUVZqamxzaWhWZ2lSU2U5QU5Zcmd1QTV6MFQ3eXYtbHJHTy1LSnRmT1Y0X2JoRmZsU3FoX2VqR1piQnhONXF5ZTBBdE1jR05kNUloSGRUdFdjb3Y0enpMbS1hSEJsbjJUQkJjNU16MlZqVC1nZWg0OGNfc08?oc=5",
+     "resolu": true,
+     "source": "Ouest-France",
+     "published": "2026-12-04",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ud4cd656b",
+     "title": "Gestes auto-infligés : une situation préoccupante chez les jeunes filles",
+     "url": "https://www.santementale.fr/2026/12/gestes-auto-infliges-une-situation-preoccupante-chez-les-jeunes-filles/",
+     "gnews": "",
+     "resolu": true,
+     "source": "santementale.fr",
+     "published": "2026-12-04",
+     "summary": "Santé publique France publie son bilan annuel des conduites suicidaires avec une stabilité en population générale et une tendance à la hausse chez les plus ... Lire la suite L’article Gestes auto-infligés : une situation préoccupante chez les jeunes filles est apparu en premier sur Santé Mentale .",
+     "feed": "sante-mentale",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "uaa2719a6",
+     "title": "Quid de la vie affective et sexuelle des jeunes hospitalisés",
+     "url": "https://www.santementale.fr/2026/12/quid-de-la-vie-affective-et-sexuelle-des-jeunes-hospitalises/",
+     "gnews": "",
+     "resolu": true,
+     "source": "santementale.fr",
+     "published": "2026-12-04",
+     "summary": "Protéger, respecter l’intimité, accompagner l’autonomie : comment tenir ensemble ces responsabilités ? Le 25 novembre 2026, à Paris, la Fondation santé des Étudiants de France ... Lire la suite L’article Quid de la vie affective et sexuelle des jeunes hospitalisés est apparu en premier sur Santé Mentale .",
+     "feed": "sante-mentale",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u10014445",
+     "title": "Santé mentale au travail : près d’un salarié français sur deux en détresse psychologique",
+     "url": "https://www.nicematin.com/sante/sante-mentale-au-travail-pres-d-un-salarie-francais-sur-deux-en-detresse-psychologique-10771559",
+     "gnews": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWXVTRENTMjRlVmNyaWdNaHZ1cURLRXhHSkl5YXhWbE1sVndpbGItdWdKZFFrSGR6RkpOZE9va3o1WkJRcm52ODY5enVrdi01ZWoxZ19NU0Z3MGUwV1VnMnBNY1J5WFFqMWZIOVR0THpCOG01aEFUU01RblFzeDUxMG1wcjg1RFhUMEJNU3dZeVF6cEIyVklfYmhpZVVxVVNxY1hETm13WFo3VHpWRUVzLUtWcE1XWFRQM2twNVBXRGpLX05LNUE?oc=5",
+     "resolu": true,
+     "source": "Nice-Matin",
+     "published": "2026-12-04",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u439edf2e",
+     "title": "STAT+: Jazz reports promising data from $820 million rare epilepsy drug",
+     "url": "https://www.statnews.com/2026/12/04/jazz-pharmaceuticals-kcnt1-epilepsy-drug-phase-1-trial-results/?utm_campaign=rss",
+     "gnews": "",
+     "resolu": true,
+     "source": "statnews.com",
+     "published": "2026-12-04",
+     "summary": "In a severe form of childhood epilepsy, every patient in a small trial saw at least a 50% reduction in seizure frequency.",
+     "feed": "stat-news",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "ufcfd4947",
+     "title": "Fermeture du service de psychiatrie publique à Bobigny et Pantin : la santé mentale, grande cause sacrifiée du 93",
+     "url": "https://nvo.fr/fermeture-du-service-de-psychiatrie-publique-a-bobigny-et-pantin-la-sante-mentale-grande-cause-sacrifiee-du-93/",
+     "gnews": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMmlUazgwR2YwQm5YdmpSd3pINTdNT1pFSERHZ3NzQVZDT3hQd29JM2lNSFVKUWxaSlA4OFpWOFhPQ05DelI2ZUpKVGJ5aTRLMmZYVUtyamptYnlrTWFMbnRER0NTY0IwZ3JBLWtjMURod01Yb3FTamx1bXh3WWhXVm9aYWhKU082T2hvT0c3R1RidEphSlZYZWd2TnMxck5DeVNlTUh2eGp6WFhvc29mUng1U1dzRlFSb1FuM3paRFZlbkpC?oc=5",
+     "resolu": true,
+     "source": "NVO",
+     "published": "2026-12-04",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ucb76eee1",
+     "title": "« La santé mentale, c’est aux jeunes d’en parler » : à Brest, un collectif se monte pour leur donner la parole et créer du lien à la Pam",
+     "url": "https://sante.ouest-france.fr/sante-mentale/la-sante-mentale-cest-aux-jeunes-den-parler-a-brest-un-collectif-se-monte-pour-leur-donner-la-parole-et-creer-du-lien-a-la-pam-c7c101c8-ed9e-11f1-a017-cdc15e202018",
+     "gnews": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPbWR1V2NscUR2WWM0VVY0VmJKNF9IZHJCcjB5YUZNbVJwYldqX1NRY2lUNDREMDBhckxiWUNDeGVRNUFmeU1NdW94cVdLOHBXQi00a1hrbmNTTUFoYnU0M0NnQXJCTWpYTjNRRkQzMEhfZDlvakJaN2dvZ3NBZVZQSGlTYWxNSXpNZG5jRENWTlJNN0pMeW02WVhYYXI4VkRWLWpOZk1vR1Q0bkk1bFNXd2RaWEEtUVE3aWpGZkVGTzZpTG42V2FiYjVJM1d0Smpfa2dwMmk1MTY5S2NfUTR1X0lMZFM1bGFHYVR3a0ZtYXZITGFSV3FPX2o3TzlUbUNBdFJPV19fMk5WYXV3WTJJLTZaR3FhLWlURGk1WUJKSEVCMjd4MjczX3NpcURVWWpt?oc=5",
+     "resolu": true,
+     "source": "Ouest-France",
+     "published": "2026-12-04",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u98143fb4",
+     "title": "Santé mentale et justice : la coercition doit redevenir l’exception",
+     "url": "https://www.santementale.fr/2026/12/sante-mentale-et-justice-la-coercition-doit-redevenir-lexception/",
+     "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbnJzQW9ZRjFNQkM0VFI2bDlYUGtMWEduVXRORTZQQUw1eS04SVYyQ29fazFTSGJ6U2NqZlBJYURrOTVaNUdvSDRfT3pKOFhrYUsteTlDc1ZKWnRlOVBGdGUxSnhyRFEtODFwTjVBbU1SNHpocVVjdi1RU0NNN0pTTXNjTnJXWjctUXpXbkIyLWlXd2d0LWlSbkxnNUpIRHR2QVB3?oc=5",
+     "resolu": true,
+     "source": "Santé Mentale",
+     "published": "2026-12-04",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u5f364cbb",
+     "title": "New drive to grow Scotland’s mental health peer workforce",
+     "url": "https://www.charitytoday.co.uk/new-drive-to-grow-scotlands-mental-health-peer-workforce/",
+     "gnews": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZE1EdzhrblV2c09pa1lucklTanVSNDl0Q2ZLZWlrWFAzUlRWeFV2NnRHU01CUHJTRlRkN21ZTkxaLVkzbEhtaW9xdDMzeW5SU01Hclp2VzE5eVY3WTUwWDBYMTFLbDJ1NmM3aDZmeWNPa3NCaUxDakw3TGhyOVRocUpUcVNMV0plMmtNMm5HNUpmdw?oc=5",
+     "resolu": true,
+     "source": "Charity Today News",
+     "published": "2026-12-04",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "ucfe77374",
+     "title": "Gearing up for the first FDA-approved psychedelics",
+     "url": "https://www.statnews.com/2026/12/04/readout-loud-podcast-psychedelics-infrastructure-fda-sanofi-biogen/?utm_campaign=rss",
+     "gnews": "",
+     "resolu": true,
+     "source": "statnews.com",
+     "published": "2026-12-04",
+     "summary": "On this week's 'The Readout LOUD:' How soon could FDA approve the first psychedelic medicines? And how accessible would these new drugs be?",
+     "feed": "stat-news",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "uec206fdf",
+     "title": "Aide à mourir : « les infirmiers ne doivent pas porter seuls le poids de la loi »",
+     "url": "https://www.santementale.fr/2026/12/aide-a-mourir-les-infirmiers-ne-doivent-pas-porter-seuls-le-poids-de-la-loi/",
+     "gnews": "",
+     "resolu": true,
+     "source": "santementale.fr",
+     "published": "2026-12-04",
+     "summary": "Alors que le ministère de la Santé prépare les textes d&#8217;application de la loi relative à l&#8217;aide à mourir, le Syndicat national des professionnels infirmiers ... Lire la suite L’article Aide à mourir : « les infirmiers ne doivent pas porter seuls le poids de la loi » est apparu en premier sur Santé Mentale .",
+     "feed": "sante-mentale",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u77297c6b",
+     "title": "Santé mentale au travail : détresse européenne et silence français",
+     "url": "https://mesinfos.fr/75000-paris/sante-mentale-au-travail-detresse-europeenne-et-silence-francais-344586.html",
+     "gnews": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS0dPcTNiSUFCdzF2SDFZMENWQUprSnlib2RFTVNzVkhhU0ZUNDBNb2hzT19YT05jUDJGYnBLOU1zVi0tNC1hVW0xU2xqS3EwQzZSNVNiVk5kQzJUSFdDUm9jQzl2Q1Q0MFdCQmQ0WEliS3I2SWlHNU12bWxNOHVqYjZQSU55QmV3MXhTX3FsOUZLY2VDcHlIbGJnOEd0NE0temFZa3BndnNTeEZP?oc=5",
+     "resolu": true,
+     "source": "mesinfos",
+     "published": "2026-12-04",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ud6b5ee83",
+     "title": "À Armentières, ces créations de Noël veulent faire tomber les préjugés sur la psychiatrie",
+     "url": "https://actu.fr/hauts-de-france/lille_59350/a-armentieres-ces-creations-de-noel-veulent-faire-tomber-les-prejuges-sur-la-psychiatrie_65137133.html",
+     "gnews": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaVNOQ1NGZ2o1LUlnd0UtQmpncE9QbDdYRGpvLVZQSmRqWk1QRkkyM3BVd0FZRzlPNFRRX2x3b2o4MThvR1c3cTV6ZWtSRVhqdGJuTmNZNE9IWnJBYVpTN1lGS1I3MEJiZWFVd2FDY1RFbUNHSl9vWWxkenRmN08wbW4zOEZSMG5LQkFZWFp6OUNYYWdZTDV1VWtiZF9UcjlLZzI3dGY2eHBld0dhTnR2UzduX0pkWHpJU1ZqWWZfNi1vbWtOUWRzd2w5Y0RSZl8xNEYwOENLMHVxT3RkOFBF?oc=5",
+     "resolu": true,
+     "source": "Actu.fr",
+     "published": "2026-12-04",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ud22a0860",
+     "title": "Rochester man called mental health services before being found in River Medway",
+     "url": "https://www.kentonline.co.uk/medway/news/man-called-mental-health-services-before-being-found-in-rive-348113/",
+     "gnews": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOY0hzcFVhZ016TTRwSEpxWlNncXA4YTBHN3JqRV94dkZpbTktS3F5WjExcjdoU0szVWd5c191NWxRcG5VU0NVRDd3VHBUSnJyRGZfaTQzdC1MLVRvUEl3Z2k1RlJmMC1PbEtjWXVhRW9ZanJfVWh4WmZKek5zeXJyWG5scUJEUEtxSVZERlhsaVJMRmdWZk9fUEptSzhZWGFaNGhMMlhKS2pSdE5IcEE?oc=5",
+     "resolu": true,
+     "source": "Kent Online",
+     "published": "2026-12-04",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "uba492e1f",
+     "title": "STAT+: Psychedelic treatments could tip the U.S. health care system into uncharted territory",
+     "url": "https://www.statnews.com/2026/12/04/psychedelic-therapy-insurance-infrastructure-questions-fda-approval/?utm_campaign=rss",
+     "gnews": "",
+     "resolu": true,
+     "source": "statnews.com",
+     "published": "2026-12-04",
+     "summary": "Psychedelics treatments may soon get a nod from the FDA. What happens next?",
+     "feed": "stat-news",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "ud921ca9",
+     "title": "Struggling to access mental health care? Here's how Norway does it differently",
+     "url": "https://www.cbc.ca/radio/whitecoat/norway-mental-health-care-9.7442365",
+     "gnews": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qaVRLOUUzdFI1cXFkUW5TbFhzZ0RNQUtaNmx4SG5nY1R1QWFCQ3ZjYmdKbkNCSkI1cDlnR1k1V293TGdzZGI5VHR0aG5OZmRVQ2hrMHBCaUl2OXNXeHVNQlhjWUpKMEpLaVpTemtweFg2TzAzZmNyUFJB?oc=5",
+     "resolu": true,
+     "source": "CBC",
+     "published": "2026-12-04",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "ue1ccdded",
+     "title": "Santé mentale des aidants : le Gouvernement et Babel lancent une campagne",
+     "url": "https://www.e-marketing.fr/marketing-green-1345/rse-2329/sante-mentale-des-aidants-le-gouvernement-et-babel-lancent-une-campagne-177390",
+     "gnews": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOenFXNndwRWxtc196OTkzeTg3d3FYVmhDVlVBZmc2NVlLNF84YVowTkhDLXFCQ1ZLUEVrTVVoSWotaXRVN3dHSVFzWW8yeTlneWN4QzhBdUtzQlBhV1h3TFN5MVo2YWZQSzhCTW9aZ0ZnNmgwTFc3MEJ3ZXh2eU5hYWdHMHJZOXRtMWdYT2d1V01pVkFXZUZNdkJvYlFvSDhxZkZaZ2Zib1JzR2RBaVNpN2Z4VkRNWktxYlJEbGFnUkJBbDU2Y0FHaDEwcVFzZ3dW0gHWAUFVX3lxTE0zdEp1N2pDRW5scWRJbmZUZS1KLWNSbGJsdXEydXd6cldBeW1POHBsTE9RcllBdWtQZFQyclJnSGZvNjBrWER6MDBMa0w4VG85MkpYbUJaaDdfUFJtdGpnWjVXSG0zbWpHZk9CQXRFOFVvT0xfSkZmaFJjeWpKaGFDMFRwdENCNmFJZTFJUnpTY1V3S2JreWJaRFBWNFRVS0J3UDlqNVBtZzdXUWpKcW9oaXJ3TEEtNXVBSHhuU21iODFlVHVyRzhEMk80RG9qUnBCQkJvMkE?oc=5",
+     "resolu": true,
+     "source": "E-marketing.fr",
+     "published": "2026-12-04",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u30e184ae",
+     "title": "Cette enquête montre les raisons du stress et d'impact sur la santé mentale des jeunes",
+     "url": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/cette-enquete-montre-les-raisons-du-stress-et-d-impact-sur-la-sante-mentale-des-jeunes_8313054.html",
+     "gnews": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTTF6bkFCZ1F2R0tDbXo0ZUNKbWx6R2hUbHM2Z3lDOXZPejBadzgyUk9QUFlGdEpEQi1oaURjZE5EdHJhU1lwZTl4eU12OThaQS1kdUZ5T0NDWVJOY3p3NWNPRkVScS13SUxuS3N0dHFRWUdmNWhLSzNQUUFGZ004akNvM1RCdVp2REI0aGtlTzlhanoxYzVxdmp3aXpibXVabkFGdFZKbXp4R0p1UlJmczA0bWRqd2pmT1dqQVI2X3JRcEU4VTVzRGxWRWhOY2tMZmxQUzY1UlFRbXlGVFlzNnNB?oc=5",
+     "resolu": true,
+     "source": "franceinfo",
+     "published": "2026-12-04",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u79c55e86",
+     "title": "Santé mentale des jeunes : comprendre le refus scolaire",
+     "url": "https://www.guadeloupe.franceantilles.fr/actualite/vielocale/sante-mentale-des-jeunes-comprendre-le-refus-scolaire-1101909.php",
+     "gnews": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQemlqQUFuNUV1OUVNNDdERGRVM2ZTS3BNS0dvQlpWcmUzckxrakgwZmRzTTJrVnFqTXpRZW5RUE5zWU53MnhmemtHT24teVJoVEZMd1hDa3lsbHBFelR5U2M2b3Q3cldEbmtZazY5V2d2SGk3QjFGREZWQkUyU2RZV1JuU01mWi1sUEpZaFNEMEtTU3plTWxNTGk2bm5jOUt4LWJlNTJsZ3d1YUtNbEtaczNRYVROWC1vc0h5emlXTERjam1D?oc=5",
+     "resolu": true,
+     "source": "guadeloupe.franceantilles.fr",
+     "published": "2026-12-04",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u253ca6f4",
+     "title": "Santé mentale : la France face au tabou du travail",
+     "url": "https://presseagence.fr/paris-en-france-on-souffre-autant-quailleurs-mais-on-en-parle-moins/",
+     "gnews": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcUM0bmNHSjY3Q3ZfeHFEdHg2ZldSUFNrZHlfWjJqaXNwN2dXWVZVd0pZYnpUbU5aXzdSQlJQZ2hRai1CN1RuZ1dad2F6N3U2VTdtWmRLaHBYRV9GUHdvWE9TODlNMEpXTTQtdWRLNGpZeTNfUWVuNkFidV9iZVdDSWRKZ3hmcVlpVVl5YUh0c3FiZzZ6VTRZ?oc=5",
+     "resolu": true,
+     "source": "Presse Agence",
+     "published": "2026-12-04",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u99c5d0f3",
+     "title": "Dans les centres médico-psychologiques, être au plus proche des patients pour éviter l’hôpital",
+     "url": "https://www.actusoins.com/dans-les-centres-medico-psychologiques-etre-au-plus-proche-des-patients-pour-eviter-lhopital.html",
+     "gnews": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRUd6UzJ0X0o4Z05LRXJIREo0VmVqT0tCUnlwN245bk55emZ0Rk43bk1yc0ZMMUtGem04RmFhMFV5NzB2X2dvMWdIOXJYWFpvRk5HQ1hDWDZRQzdnWDZUcEZoUFVPVkZLQlRnUmJEem1vTGJVdVFfbmtuenM5SG5OcHVzeDNBclllODc1VkNkSVVNVm0xNUtRYk9fOXZZN3d0MXgwNjV5bWRxNU1VYURGaUNXZW53SkszMFk2UU1rWEw?oc=5",
+     "resolu": true,
+     "source": "Actusoins",
+     "published": "2026-12-03",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "ua61b5cae",
+     "title": "David Gourion, psychiatre : «En politique, la psychopathie s’épanouit fort bien»",
+     "url": "https://www.liberation.fr/idees-et-debats/david-gourion-psychiatre-en-politique-la-psychopathie-sepanouit-fort-bien-20261203_AGDWVIUONNB3HARCCKTXODTM4I/",
+     "gnews": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZWhrZjJuTGc5Z0l0VVRYeHluYjdDOHV4RnNwZU9CRFZMTlNBbGVPTlVlS1hycUZrUmgtZ20tRG9mSUpsbUtuTGgxN2lLWFBnQjRRZDM1STRKX2RLdm55ZDhnTHV2YUNha29PWlN5NWd1czFad2dTNUNhWXU3c2w1dGx5aGtjUC1qX3I4VG55cUdtbUZVdGV3X2ZZX1N0NFZ1UEVXVUhtVy1scnUtMjl2RG9TbC1FOExNZ3drTVhWU1JoenlnN2lXUVo1UDlmemEzZllrMzI1QXljNU1rUUI5TWlOUmlfSVk?oc=5",
+     "resolu": true,
+     "source": "Libération",
+     "published": "2026-12-03",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u2e860d0",
+     "title": "Psycho - Moi et le TDAH - Regarder le documentaire complet",
+     "url": "https://www.arte.tv/fr/videos/128784-010-A/psycho/",
+     "gnews": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2Z2k0WVhGWS02N2h1emctZ2RRVnVCUV9seFhYUGVMTXFaSWI4UmcyTnFYV1dSSTJPeEVidWs4TTFaZG1nbTdRR2NOcXlSaThvSFJGdWdjWlJ5dkc4aElB?oc=5",
+     "resolu": true,
+     "source": "ARTE.tv",
+     "published": "2026-12-03",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "uf36704d6",
+     "title": "Face à la prise en charge des détenus en psychiatrie, ces infirmières de Saint-Nazaire travaillent parfois « avec un sentiment de danger »",
+     "url": "https://www.ouest-france.fr/pays-de-la-loire/saint-nazaire-44600/face-a-la-prise-en-charge-des-detenus-en-psychiatrie-ces-infirmieres-de-saint-nazaire-travaillent-parfois-avec-un-sentiment-de-danger-c3c8198a-dc4b-11f1-a45f-49114163a350",
+     "gnews": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPaXhBNS1meUx2bTVrQmNpclhtTVBadkg4YkFud0NLdlJ4QTFjd25QUm9raW9ZS1M1YjJYQkx1ZFJEQy11QTIzV0Z2UnRnTm5qSTlzTjFoblFsVnBjUmV1dVl3dTVBT3l1eXNiSkVEMm5SNmw2SjJTMkNmMzdXeUdaYnY2QmJOQXpKUmdJa04tQ05jYTZJRDFYWldoLXVtY3R0Q2IyaFAzR2RSNWpVaWVWMkNZY1dDNzBEcWl2d1JQcTJwTURRVHFZT3dmdjFHS2dYalhvcktXbzY1RC14QUgyY2dZdjBidGhPcnd3MHM3bWZ4SHQ4ZkI1WGY2bTJ0ZHZ6aGhkRG5lWTAxYjBOZ1Jxdk9iOWZCbGRhdFFYVG83NFpEM005dkI1RFc2SVhqck1rbERRVlRZOVRJaGgxNV9wb1hKTDNJRzZZbUVqVE9IbU9XclNjT2c?oc=5",
+     "resolu": true,
+     "source": "Ouest-France",
+     "published": "2026-12-02",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "uf593c7df",
+     "title": "La kétamine ravive l’espoir de patients souffrants de dépression réfractaire",
+     "url": "https://ici.radio-canada.ca/article/info/2304025/ketamine-depression-refractaire-traitement-sherbrooke",
+     "gnews": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU1lTSWQzNmI2d3I5M1BhM0ZlbHVDMEppYXd3TnVHN1I5bWZxNEVwbjY0elhiT05zcHFITGhIamdWc0huODV1NlVybGFBYWlBT0hCMnE1bk44dGhwUExjS0RCTXlyN1F6N3RaNjlBajFLQXgtSVVQQ0xnY2dXU3JfMXozOTNOSkszUGdmMkxhOGFVdHlhRXNaVTFuWV9PSTF1Z3EyYQ?oc=5",
+     "resolu": true,
+     "source": "Radio-Canada",
+     "published": "2026-12-01",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-etrangere"
+    }
+   ],
+   "collecte": "2026-12-05T13:37:56+00:00",
+   "sources": [
+    {
+     "cle": "politiques-soins",
+     "etat": "ok",
+     "retenus": 30
+    },
+    {
+     "cle": "stigmatisation",
+     "etat": "ok",
+     "retenus": 12
+    },
+    {
+     "cle": "droits-contrainte",
+     "etat": "ok",
+     "retenus": 6
+    },
+    {
+     "cle": "pair-aidance",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "societe",
+     "etat": "ok",
+     "retenus": 30
+    },
+    {
+     "cle": "communication",
+     "etat": "ok",
+     "retenus": 13
+    },
+    {
+     "cle": "culture",
+     "etat": "ok",
+     "retenus": 20
+    },
+    {
+     "cle": "international",
+     "etat": "ok",
+     "retenus": 17
+    },
+    {
+     "cle": "sante-mentale",
+     "etat": "ok",
+     "retenus": 8
+    },
+    {
+     "cle": "the-conversation-fr",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "le-monde-sante",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "guardian-mental-health",
+     "etat": "ok",
+     "retenus": 3
+    },
+    {
+     "cle": "nyt-health",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "stat-news",
+     "etat": "ok",
+     "retenus": 3
+    },
+    {
+     "cle": "science-daily",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-digital",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-participation",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-suicide",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "spf",
+     "etat": "ok",
+     "retenus": 10
+    }
+   ]
+  },
   {
    "date": "2026-12-04",
    "items": [
