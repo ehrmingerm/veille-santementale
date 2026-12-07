@@ -1,9 +1,292 @@
 {
- "maj": "2026-12-06T13:50:14+00:00",
- "jours_couverts": 43,
- "total": 1019,
+ "maj": "2026-12-07T15:59:17+00:00",
+ "jours_couverts": 44,
+ "total": 1034,
  "liens_non_resolus": 1,
  "jours": [
+  {
+   "date": "2026-12-07",
+   "items": [
+    {
+     "id": "u9a14d44b",
+     "title": "Santé mentale des étudiants: \"Le dispositif Santé Psy financera 100.000 séances de plus\", assure Philippe Baptiste, Ministre de l'Enseignement supérieur",
+     "url": "https://www.bfmtv.com/politique/video-sante-mentale-des-etudiants-le-dispositif-sante-psy-financera-100-000-seances-de-plus-assure-philippe-baptiste-ministre-de-l-enseignement-superieur_VN-202612070623.html",
+     "gnews": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPS1BRNVByMzBrR0VFOEZ2WFdmMFM3a2p4S3E0S1NmZUJwQkFLUnVobHFPTnJDUTlOaTFaRWNISlFuMTBRM1BkeWFvcFZOeFV6QlFFM0dlR0c0bkRlTklwQ0JPalQ3YWQxM2hnbTRrRGVhQjNoZlNFNFA2dUcwUDFYdzc3VFNGanh3Wmh4V1JYRW9jb1pyY050NFo5WXZ3TWZoOXV1SkE5WWg3OEZOWnI2eUdueEtoRVNybVZaenJBRGRORkxzWWRCWmdWLTFYTDM3aFU4bGxtcC0wZlJGMTIzOElhTjVaRkYzMm1zZkxUZzB5cF9iRlB0M1UydDRfMWRmNWZ2REwzVVk0cmEyYmoyenpUcS1kTW9jeGtEWlJOckRpYlg2YllxVXYyOUF0bVE?oc=5",
+     "resolu": true,
+     "source": "BFM",
+     "published": "2026-12-07",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u9ac18438",
+     "title": "« Une question d’égalité d’accès aux soins » : en Centre-Bretagne, les élus veulent des garanties sur l’avenir de l’unité de psychiatrie",
+     "url": "https://www.ouest-france.fr/sante/hopital/une-question-degalite-dacces-aux-soins-en-centre-bretagne-les-elus-veulent-des-garanties-sur-lavenir-de-lunite-de-psychiatrie-4d478016-f23a-11f1-92a4-d1a3d49e8576",
+     "gnews": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPdEJTMzlmQkZOYXhlbzRqejB5OTlhM3JOUzV3alNmeENsakVXUUxQcy1sSUh1MFFydXhWNXc3WFVvN3E5NGRXZi1EcTdQd0k4azFvcDBoYUFoMTlTbEtpU2RSTFNRdkhIa0Q1ME51MkxNbUl6aEpoN0N2SEVjYUxiS1hoSjJHT0plZUpHZXdsWUFaWHk1clhJVE53T29BVTFXNklMYmVSS3Y2QW9rWmpDQ0FEem41c0V6bmY4NGIwV3FGbkFlVC1HTmRnTDlNZHM2eUp0M3g2S2dRQ0xFMnhxSk9wTGNQNmxxcjF0WW9xUUJVQ0RvV3o2eFhxOGNkZWVaTGFCeG8yd185Mm8yY0c4WVN0RVh3RW9zWVVjMlBzaWpCOUtjZXB2TjhzQ3k?oc=5",
+     "resolu": true,
+     "source": "Ouest-France",
+     "published": "2026-12-07",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u397ddd3b",
+     "title": "PrevAction, le premier programme national de recherche consacré à la prévention en santé",
+     "url": "https://www.santementale.fr/2026/12/prevaction-le-premier-programme-national-de-recherche-consacre-a-la-prevention-en-sante/",
+     "gnews": "",
+     "resolu": true,
+     "source": "santementale.fr",
+     "published": "2026-12-07",
+     "summary": "D’ici 2035, près de 18 millions de personnes pourraient être atteintes d’une affection de longue durée (ALD), tandis que 43 % de la population pourrait ... Lire la suite L’article PrevAction, le premier programme national de recherche consacré à la prévention en santé est apparu en premier sur Santé Mentale .",
+     "feed": "sante-mentale",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u103e3e61",
+     "title": "Euphoria and Trauma: Another Busy Night at the Psychedelics Hotline",
+     "url": "https://www.nytimes.com/2026/12/07/science/psychedelic-drugs-hotline-fireside.html",
+     "gnews": "",
+     "resolu": true,
+     "source": "nytimes.com",
+     "published": "2026-12-07",
+     "summary": "Volunteers at the Fireside Project field hundreds of calls and texts monthly from Americans taking psychedelic drugs, trying to ensure bad trips don’t become mental scars.",
+     "feed": "nyt-health",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u30f4d379",
+     "title": "«On a besoin de les aider» : la santé mentale des aidants dans l’angle mort du monde du travail",
+     "url": "https://www.lefigaro.fr/conjoncture/on-a-besoin-de-les-aider-la-sante-mentale-des-aidants-dans-l-angle-mort-du-monde-du-travail-20261207",
+     "gnews": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZU9uRTlQUk00d0FaNkpjbXktZDRGUTR1clNDNmNuTFZIMEZ4MndVMVlXREdEc3hHV0huMmRPSzRNd1YyMk9RRUxTYnM2d1E1T0xFNGNZTGdYQ3lQNDNxcXRvZE1XQmhQVmdtZzVyVldnQmtERDE0TzU5V3ppcWJyamRKWi1fUlExWmFwS0d1U1Ixa3FWMEpObmpFRjZ3T2Myay1QaHFVNVl5QmJteU5qWDQzbnQ0Mmp3YzBySTFHNlFBM0xyUDVqUnlKUHF6SzNhQWc?oc=5",
+     "resolu": true,
+     "source": "Le Figaro",
+     "published": "2026-12-07",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u25883c12",
+     "title": "Santé mentale. Pourquoi le redressement de Benta fait craindre une pénurie de médicaments pour les bipolaires",
+     "url": "https://tribunedelyon.fr/economie/sante-mentale-benta-medicaments-schizophrenes-bipolaires/",
+     "gnews": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSmtRcWs2clhIbHVmb0cyRFdSbm96T0JHNTZ5bE1PSTh6TDVMSmwwekE4SWhKZEhJQ0FVc2NVS3ZKaGd5X0tKR3BndDJTbWFNbko0TjRVVmpyVXYyc3ItZ2tWOFU1RWxqSGhDbU9rbkRjblNhWVUwMlRFdkw3djhsNzRHbFZ0aHpUeS1vSi14QnNLUEdaMXc?oc=5",
+     "resolu": true,
+     "source": "Tribune de Lyon",
+     "published": "2026-12-07",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u4158a7e5",
+     "title": "Au-delà des murs : un autre regard sur la santé mentale en prison",
+     "url": "https://www.guadeloupe.franceantilles.fr/actualite/sante/au-dela-des-murs-un-autre-regard-sur-la-sante-mentale-en-prison-1102136.php",
+     "gnews": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdFhCRXEwOTMwZFgza2xzNFdfRFM5a3hVOVBvTFhwTEVzT29KZVE4and6MVFHQ2JNWUVaNzVpd2xBUlBCenRfWmVBaGZVTDFyNHFxQ0U0RXdPSVNTRV83Tm1ybmxhSjN0OVZwU1NLUFJQci0wRGNNZG5lOWxnMnpvbDFHM0ItR09zaEVBTzZEMXFnMm5SbTlEbzRWQWxmdTJ6aTRLT05fRTRtckZHWE9NZENjZGd4MG1lcUhYY1pGMUFzS2ljYnF4NVdqcGI?oc=5",
+     "resolu": true,
+     "source": "guadeloupe.franceantilles.fr",
+     "published": "2026-12-07",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u24ad0ace",
+     "title": "Can a cuddly robot help LGBTQ+ youth manage difficult emotions?",
+     "url": "https://www.nationalelfservice.net/populations-and-settings/lgbtq/can-a-cuddly-robot-help-lgbtq-youth-manage-difficult-emotions/",
+     "gnews": "",
+     "resolu": true,
+     "source": "nationalelfservice.net",
+     "published": "2026-12-07",
+     "summary": "Filip Marzecki reviews a UK randomised controlled trial of Purrble, a plush robot, for LGBTQ+ young people with self-harm thoughts. It helped emotion regulation and depression, but self-harm showed no clear change. The post Can a cuddly robot help LGBTQ+ youth manage difficult emotions? appeared first on National Elf S…",
+     "feed": "elf-digital",
+     "categorie": "recherche"
+    },
+    {
+     "id": "udb18cffc",
+     "title": "Pédopsychiatrie : avec un seul spécialiste pour les Alpes-de-Haute-Provence, la réorganisation du pôle fait débat",
+     "url": "https://www.laprovence.com/article/sante/9201343882326914/pedopsychiatrie-avec-un-seul-specialiste-pour-les-alpes-de-haute-provence-la-reorganisation-du-pole-fait-debat",
+     "gnews": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOQVppTHYtQXh1NFFwMFlQMXdhVGRlLWVUYV92XzZqRTIyNGt6Q2Y5UEVLUmo5TGlrd1laVDN4R0ZOY21IZmEweDY5c292LU5FcS1iTjFyUWFXRDBYSnZYcml0M0c1QWNTQkZZaklPVTFpd3FxdVJUNnZMaFlsTVdhS3RKOXdYTXRFYkVaZjRXMWhWSFdDVUlnWS1UTTI5WXRvem1CcE9zM2szXzRoQzlRUlctU1RQV3hiakRsbWxEX19VRHJ1R0xza2NpaEtJMXBiaHYtNERwTnRJN1BrQS1ldmpyNUt1R3c3eG1paUExdkZBS3hObWU3Z0E2SDg?oc=5",
+     "resolu": true,
+     "source": "La Provence",
+     "published": "2026-12-07",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u19bb1729",
+     "title": "« De la survie quand on est en dépression » : les dessins d’Yvanna aident à comprendre la maladie",
+     "url": "https://www.paris-normandie.fr/id764694/article/2026-12-06/de-la-survie-quand-est-en-depression-les-dessins-dyvanna-aident-comprendre-la",
+     "gnews": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWm5UYjVvS0ZERlRoOUs4dDl1cVZEd1dfZFBmTXA4ZWRmOUdnWnpjZVVaTFZxM1E5U0FoYXVPUVZNd0ZmeW9pRkF3bGpKcldXc09Hd1hfcG44d1FzQUFMU2t2REdaZUd4TWJWNnZfUVpxbm1sRVZQdV8tY1NVd2VGeWhiTW9JbTQ3US10cS1ELWNGMEE1aHlKYTZOb2VqVy0yMjVYUndkTlI3a2ZPQVBsT1JoOTdKNEZxVGpIa1g4OHZCUVZsVDJ1WGJsSFhaR2ZKVFE?oc=5",
+     "resolu": true,
+     "source": "Paris Normandie",
+     "published": "2026-12-06",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u4999503f",
+     "title": "Double meurtre à l’hôpital psychiatrique de Pau : pourquoi Romain Dupuy est retourné en unité sécurisée",
+     "url": "https://www.leparisien.fr/faits-divers/double-meurtre-a-lhopital-psychiatrique-de-pau-pourquoi-romain-dupuy-est-retourne-en-unite-securisee-06-12-2026-MKLUDQIS6RGYHDZY7DMNXGOZRI.php",
+     "gnews": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPeVJHR1RSeC00c0dMeVd3MjdvRXkycXFVaG41cUt2cGNMRmFUb01QSEJac2pPczQ1MUFiTnNUQi1YS09Ja3BhWGwzRW42d1VLUndITTIyMkxVaC1tcXIySkxwamgxeG82WDdfX29xMkZWOFlYd1NNUnFLNENzcmtscW5qU0NRbHZ2M1l0bGNwQkZpTDZON0duSVA5dzlfUllLZ0M4cnV0Qk5WcjlxZnBMLWZHbEZ0NzBhdUNoOTRSdURmUTJzUHA0LVV2MXhFX1NucFJOU3NMcGtMQlVEaUhLZFNFak5PcTFsVTBjYm5mcHFOYlVoQWhya3BDVmtBM1JaeEJJaU1JdEJfZWRuWGc?oc=5",
+     "resolu": true,
+     "source": "Le Parisien",
+     "published": "2026-12-06",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u35c22c98",
+     "title": "After being stalked, Gemma lived in constant fear. Treatment began with strategies to manage her panic attacks | The Modern Mind",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/07/trauma-survivor-ptsd-anxiety-mental-health-emdr-therapy",
+     "gnews": "",
+     "resolu": true,
+     "source": "theguardian.com",
+     "published": "2026-12-06",
+     "summary": "Most people with trauma histories try to avoid situations that cause anxiety. To recover from PTSD, trauma survivors must learn to encounter situations they fear The modern mind is a column where experts discuss mental health issues they are seeing in their work Gemma*, a psychologist, was referred by her GP for anxiet…",
+     "feed": "guardian-mental-health",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "ua9e34645",
+     "title": "Un marché de Noël solidaire dans le Nord : des patients en psychiatrie créent et vendent au profit d’associations",
+     "url": "https://actu.fr/hauts-de-france/armentieres_59017/a-armentieres-ces-creations-de-noel-veulent-faire-tomber-les-prejuges-sur-la-psychiatrie_65137133.html",
+     "gnews": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcEdfbHRydnB5alhFSGhWNHF4ZURNVjhLZFEyNFJldnRnS2ZJMmZ4RnJLX3g2dFRlVXpBNkxmUGxleHRnb0pVLWZRSzhBajlfTWxmVlNMS0NRZmVxN1BlbjFmTlZqdEJzaENuRU96VkMzVU1HcVZsR0ZZNTNiMkZGOGNjbklnby1vdldYd0ZYd1pSNlR0blZLTVoxdzgxOWc0ZWJ2OUdidGZ4bmc3aXBSQTdDMndJcFlVZE5rV0Iyd3BMV2ZmeDl3cWhLZlhzbTBMVTJXZmRZQjNtME52WmlPbHJ2TzgteWM?oc=5",
+     "resolu": true,
+     "source": "Actu.fr",
+     "published": "2026-12-06",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "uea80d46d",
+     "title": "Le secourisme en santé mentale, pour déstigmatiser les personnes victimes de troubles psychiques",
+     "url": "https://www.actusoins.com/le-secourisme-en-sante-mentale-pour-destigmatiser-les-personnes-victimes-de-troubles-psychiques.html",
+     "gnews": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYkkyd0g5b19BbmVDWXp0OVFVcUhhM19xMWs4OVVlRjlZdkVjNTlCTXJQdG5Ld1VIS0dSTmF1TXAxMjBvU3prVC1iM3NLOTk2VW9UaTJiUDF1TzRGb0xTOVVKR1NqSlhURTl2ck1XR1B6UkpJbDlkeEtQbS1sQnlsNENFWlotYmhJUmc1TkVuNDlYWFBSYi1NbWwwRlROTkZSMUcwNjZ0aGpPdzZGZy1ZME5ibnNVcWpQOGhKTzlqeGg2VHBD?oc=5",
+     "resolu": true,
+     "source": "Actusoins",
+     "published": "2026-12-04",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "uddffb9e0",
+     "title": "Les salariés de l'hôpital psychiatrique Sainte-Marie de Nice au bout du rouleau",
+     "url": "https://www.ici.fr/emissions/l-info-d-ici-ici-azur/les-salaries-de-l-hopital-psychiatrique-sainte-marie-de-nice-au-bout-du-rouleau-4255930",
+     "gnews": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ3ZzS0s1OERybU12N2FtZThVblhsZFFmVkRacGpaM0xDdnJzNmJ2Wllxd2FlX1lrdWV4RDJiV3pMM3dmUk9BdGgyZElJZm1vM3daT0FTMVMzTVNRT1RUanJtcDZsSWZDSURHSTRHLUhnNlc3cml0ZGl5QnJsaThuU216WUdlUElSVUR3WmdqUy1Sa1FWc091WGxWY2lKRk9iRnZCVmR5UFlxS0o5a3FyUVZkM25EazJOQ0hqdlZLaDN5SXh6VGN1Sm1aMmk0eEM2MVl4UQ?oc=5",
+     "resolu": true,
+     "source": "ici.fr",
+     "published": "2026-12-01",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    }
+   ],
+   "collecte": "2026-12-07T15:59:17+00:00",
+   "sources": [
+    {
+     "cle": "politiques-soins",
+     "etat": "ok",
+     "retenus": 30
+    },
+    {
+     "cle": "stigmatisation",
+     "etat": "ok",
+     "retenus": 12
+    },
+    {
+     "cle": "droits-contrainte",
+     "etat": "ok",
+     "retenus": 5
+    },
+    {
+     "cle": "pair-aidance",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "societe",
+     "etat": "ok",
+     "retenus": 30
+    },
+    {
+     "cle": "communication",
+     "etat": "ok",
+     "retenus": 8
+    },
+    {
+     "cle": "culture",
+     "etat": "ok",
+     "retenus": 20
+    },
+    {
+     "cle": "international",
+     "etat": "ok",
+     "retenus": 13
+    },
+    {
+     "cle": "sante-mentale",
+     "etat": "ok",
+     "retenus": 8
+    },
+    {
+     "cle": "the-conversation-fr",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "le-monde-sante",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "guardian-mental-health",
+     "etat": "ok",
+     "retenus": 3
+    },
+    {
+     "cle": "nyt-health",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "stat-news",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "science-daily",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-digital",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "elf-participation",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-suicide",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "spf",
+     "etat": "ok",
+     "retenus": 10
+    }
+   ]
+  },
   {
    "date": "2026-12-06",
    "items": [
