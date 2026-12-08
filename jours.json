@@ -1,9 +1,352 @@
 {
- "maj": "2026-12-07T15:59:17+00:00",
- "jours_couverts": 44,
- "total": 1034,
+ "maj": "2026-12-08T15:47:44+00:00",
+ "jours_couverts": 45,
+ "total": 1054,
  "liens_non_resolus": 1,
  "jours": [
+  {
+   "date": "2026-12-08",
+   "items": [
+    {
+     "id": "u5ad0c0f8",
+     "title": "Gruffy. La santé mentale au cœur du premier roman de Cécile Ollier, éducatrice de jeunes enfants",
+     "url": "https://www.ledauphine.com/societe/2026/12/08/la-sante-mentale-au-coeur-du-premier-roman-de-cecile-ollier-educatrice-de-jeunes-enfants",
+     "gnews": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTUxnY3BMTTVLZFhDSEwxZnZPU3RiWTc4S2JsQkpPaml2NTRGTlBnQUYzTW5LS05yRlZJVHg3MHlGOFA2SUd4WGxtNUdoRWJVaDV1LU8zaUw4blFXbXNZQzF4SHlCM2NhazNQZGJMbW5lVWtqOWtUSFVjY1VRVjhMLV91X2dVbHZjSlRPSkhCamVFQkczTWxvRDdOVzdldEhLYmVVdWRZTDRKa3NOTkttaGlyX29pSmRRUGJkejRIWVFGLXlFbThzamhBYjlZTUU?oc=5",
+     "resolu": true,
+     "source": "Le Dauphiné Libéré",
+     "published": "2026-12-08",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "uc9cb5fc2",
+     "title": "Assises parisiennes de la santé mentale des jeunes : votre parole compte",
+     "url": "https://www.paris.fr/pages/assises-parisiennes-de-la-sante-mentale-des-jeunes-votre-parole-compte-37581",
+     "gnews": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVXdJMW9SVDJLc3ZTNV81LW12N1ZONTU2SGJ2R0pkYWRaa0NMbE1DY3RpeU44TmVBQ3ZDaDczTjU4aF95eXBOQ3ZvcnhhVHdlajItN0lkQ0VrSk5sSDNKajZmbGZLNk01UTRWQmc0d2pIeUlXclRBZEJwelpWTFNWbEVocjhodjRHVGxTcWxYNnZldnB6aGNTTEFESjZTRzIzZTVlZTZB?oc=5",
+     "resolu": true,
+     "source": "Ville de Paris",
+     "published": "2026-12-08",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ubce470aa",
+     "title": "Psychologues, comment prolonger le travail thérapeutique entre les séances avec les TCC en ligne",
+     "url": "https://www.santementale.fr/2026/12/psychologues-comment-prolonger-le-travail-therapeutique-entre-les-seances-avec-les-tcc-en-ligne/",
+     "gnews": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQLURSVmgzTHJlNmZlcGRrdlk0U0gxSDl6dXpZaWtfUzRFajhEejROdzhsSm4waDlqUEhJdVNMTFdNM1FFWjI2MWFNdFZpQTVWRFFSMlltUUVQWGNtMHo2S21XN2hrY3RjdC1zUkdOdmttUmc0RDBxa1dHeDNCRjg5NXlPcVE4aWp0WXRCcXdwVUI1bVQxd2trUW41ZmcxaEJ3R2o3VGhtSy1qck40cGVTbkpLU2dNR0pYNm55R1Z2cFMwTXJ0WldzWi1IYko?oc=5",
+     "resolu": true,
+     "source": "www.santementale.fr",
+     "published": "2026-12-08",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u70d3b5bd",
+     "title": "Un nouveau cahier des charges relatif aux UMD",
+     "url": "https://www.santementale.fr/2026/12/un-nouveau-cahier-des-charges-relatif-aux-umd-en-cours-de-diffusion/",
+     "gnews": "",
+     "resolu": true,
+     "source": "santementale.fr",
+     "published": "2026-12-08",
+     "summary": "Le nouveau cahier des charges des Unités pour malades difficiles (UMD) est en cours de diffusion. Une note d&#8217;information destinée aux Agences régionales de santé, ... Lire la suite L’article Un nouveau cahier des charges relatif aux UMD est apparu en premier sur Santé Mentale .",
+     "feed": "sante-mentale",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "ua26644e5",
+     "title": "La santé mentale des collégiens et lycéens : des données mitigées",
+     "url": "https://www.univadis.fr/viewarticle/sant%C3%A9-mentale-des-coll%C3%A9giens-et-lyc%C3%A9ens-des-2026a1001b0z",
+     "gnews": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeW81SGV0Zm94c2x2NTFudWdiNUNsQWtWRjlUXzNOSnBhd2ZKcjJkOFE0SUlNSUpUcFk1N215TjRTSExwU01CYjJ6N1dicGZsam9pN0NpSnd3RjZ2c1I5OHE2c0hIa0pKQWY4SmxRQ2g4ZnFwbGFxd2ZZdW9XNjItNTFBNzhmd19HMHNtVnExUEI5YnZQbW9tYmVLbGJCUDZNU0Y2cVQ0aVhJdUk?oc=5",
+     "resolu": true,
+     "source": "Univadis",
+     "published": "2026-12-08",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u68dcc242",
+     "title": "Derrière la pénurie de places en crèche, se cache une crise de la santé mentale des parents",
+     "url": "https://www.lalibre.be/debats/opinions/2026/12/08/derriere-la-penurie-de-places-en-creche-se-cache-une-crise-de-la-sante-mentale-des-parents-F4XM2I63LNBXJBOWSGNW3NQDBE/",
+     "gnews": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOQlF2dTJvb1VhTlJqa3pQVUNMeTBrS2cxaHlUMUJnNHFqa1RsLVF5M1hvblo4SzRRbkRRaHJhLV8ySFY2MGQwV0JjTW5SYnRPcVJTWVFrNllodFFVMFo1WlRZeGJqMjVEcUcxNTJnanU3b0pJdk00X01UOXIxQzRzUHQ1bndRcjRfVTIzLUk1eEZ6OTA1M1lGeVlvdm1rbXNYbzdPLUVLU1YxQVZBUmVwN1dpX0x1dGVJZkVfSXRVRHlZcHhqUUs1M3ZHdVloX3Zqb29SMjh6eVJ5bDJrOVBId0poTDRGSy0zVENjbWg2YzV6TUh3MTBtaHBwWG8?oc=5",
+     "resolu": true,
+     "source": "La Libre.be",
+     "published": "2026-12-08",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u5b6c65c4",
+     "title": "Plus de 350 000 secouristes en santé mentale déjà formés en France : et vous ?",
+     "url": "https://www.psychologies.com/actualites/plus-de-340-000-secouristes-en-sante-mentale-deja-formes-en-france-et-vous-647629",
+     "gnews": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPLWFfVGlFdjZoamxHRFZmMkxta3VEcWFRcWJrcmJTTDlNeUhjYklGRGlCUVI0YlUtTlFZVk1CbjlGQVM3NWVNWnExZUJ5RTJpQzBqam1yalNKVGdRMG5WdGhkYVljWm0ySzFlVDRsLUtQR29zaGxUYUpFTTFUOHdzS3V2dmltRjdMb3BKcHhRdXhkOTdPMlNJMTFGRkJJNjgxX2RKQmNYY0hUN0hDTFNXdFZaRnRSZjVKNjdUSE13?oc=5",
+     "resolu": true,
+     "source": "Psychologies.com",
+     "published": "2026-12-08",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u5c4033a2",
+     "title": "Mental health services must be equipped to meet the particular needs of women in all their diversity",
+     "url": "https://www.nwci.ie/learn/article/mental_health_services_must_be_equipped_to_meet_needs_of_women",
+     "gnews": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS2NhTXM0c1N1TzdwcEF0UUhKRFZSenY1Yk00M3UzaDV2Wm1fcFpJbWdOemJDN1I4VjZ3QzBIbnN3WHN0eEJhbEtkY29faElraFBBU21SSXAxWTlfeDR3ajVlZGRyNW1WdmpINlhrSE8xZExsczktNWJYajhiamtMcG85TUJoQjRCYTQ5SVB4dVh6MXluczdXX3dwZk4?oc=5",
+     "resolu": true,
+     "source": "The National Women's Council of Ireland",
+     "published": "2026-12-08",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "ua8c44cb8",
+     "title": "GEM L’Étincelle de Molsheim : quand l’expérience des troubles psychiques devient une force pour aider les autres",
+     "url": "https://www.ici.fr/emissions/ici-ca-marche-avec-ici-alsace/gem-l-etincelle-de-molsheim-quand-l-experience-des-troubles-psychiques-devient-une-force-pour-aider-les-autres-1834264",
+     "gnews": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxObm9UYzJEaU0tbTF5bTBkdWNmNC1MSFFRT1VFdVB5aFVmajZ2bGZ1RWJBT2V2UmQ5VGlveFVKVFJadGliYVRNUkdOY0U2Uk9odFpHa2ktUi11TWxWRU9OX0tEVDk2aFFOUTUwVW9FeDBsZFY0aERUbkEzUlo3NTEtbzNBem9QckZELXFnbEdfaWV3N0MtMi15ejh5WnFXTDBMNDdPTnlpaTU5ODBEMlI3NEFJVkF4VFVPeGc3V3pZVWtDaHBoS0EtZHkwVDJSM2RkY0J4OFV0aE1fVmtGWC1GOWxESUJnNGNEQVZuYnlrUXdNUkYwTS1CNjZaakZGZUNuSzRzOExhdDU?oc=5",
+     "resolu": true,
+     "source": "ici.fr",
+     "published": "2026-12-08",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ucbb409f8",
+     "title": "Mobilisation étudiante : des alertes émergent sur la santé mentale des étudiants de première année et internationaux",
+     "url": "https://www.aefinfo.fr/depeche/760614-mobilisation-etudiante-des-alertes-emergent-sur-la-sante-mentale-des-etudiants-de-premiere-annee-et-internationaux",
+     "gnews": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWmVjSFBlRENseWQ4LXlOUVp4VTNITXRnRnZwZXUyUXQyaUhVN0dXRk1UOTJHTGk2WnFTcnNObFNHdXRJX1BXMFNFX0pWZmRFS3BuYTZ0MV9OcVRMQWlWY2RCY2lFYkstcHRfblFISHhyczgtRXJCb0NIRlI5MDk2T0Y2SmhrS183OW5TTVFNU3Fudk13U0ZDRzlWMEVfd01Sb21LYWR4eVVPa0xHbVNOU0tsekFJRkRUZnpjcnNXNDNvUUQxbG5VVkY2MFdOYjZxMl83dl83U2IxQVdDZjNqdUwycEQ5WXc?oc=5",
+     "resolu": true,
+     "source": "AEF info",
+     "published": "2026-12-08",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ueb6e699f",
+     "title": "Mental health services remain ‘chronically underfunded and understaffed’",
+     "url": "https://www.medicalindependent.ie/in-the-news/conference/mental-health-services-remain-chronically-underfunded-and-understaffed/",
+     "gnews": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR1pXREZsbnRPZk1KRll5eDFsUDlsMjN3VkQ0TUxaT2tWNXptOHl1Q0RjX3pESW5lcTcxWVFVUWpRVDFvMExvUkczWkRPd0g2aXlGVEtwZkZLOVFuWG5UdnFIa3M2ZjREU3dUdkxvWllDeUtqSzRFeFhuTjlOSFphbmdnT2l6Ym9MRjJJanlnNUo0VXlDM2tZX2s0azYtb0xwNFF0bW1jLXJFRW1hZ1FtZmIzOWYtbVpySzVOU1VZS0plRDl4eGdN?oc=5",
+     "resolu": true,
+     "source": "Medical Independent",
+     "published": "2026-12-08",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u7d2026e0",
+     "title": "Marcher protège la santé mentale des adolescents",
+     "url": "https://www.cerveauetpsycho.fr/sd/sante/marcher-protege-la-sante-mentale-des-adolescents-29878.php",
+     "gnews": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMlI4cG9GNndhRWVOcktudzFraWRMUmNaaldRV3lJV2dPZ3d2NHZrX1ZDLWhhTUdnZk9xR09YcVFFMXlsdzBrdDYtVEFvNG43UnNMdks1UzJ5VG1nQUlPWHQ1SUF3THlQRHBvVHZnMFllMWg2dHEwcWU4WjRINGYxQnV3RUl4RDVsOGxfUWlCd0ZjYnpSSmVwelZWQ3lDY1E?oc=5",
+     "resolu": true,
+     "source": "Cerveau & Psycho",
+     "published": "2026-12-08",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u89f5a600",
+     "title": "8 K-dramas qui parlent de santé mentale, de burn-out et de deuil sans tomber dans le mélodrame",
+     "url": "https://altselection.ouest-france.fr/8-k-dramas-qui-parlent-de-sante-mentale-de-burn-out-et-de-deuil-sans-tomber-dans-le-melodrame/",
+     "gnews": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUjl4TWM0Y0NsX3dlQXJuMzl2cjd5UHNpNUZ1RkNYX0c2MERHdEhHUDYzbm1NSXdrODh3WVFNQzJoOXJOYmwxSVR0NWRQT3E5eFc0QURNWmwxb3JOdjZUOEJXRU03c1lJM3RKWGtiZDNNUzB3S3h4UzBjdFZOWE1saDlCNGJpcThJajJ4WEsxVDFRZjBXa1lMSmRvM184QTNnbkxLMnFyeEk5TTZ0dmpTRDJYRk1KYWFxZmY0RGFMLVVJZ1BRWHNVdC1VZw?oc=5",
+     "resolu": true,
+     "source": "K-Sélection",
+     "published": "2026-12-08",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u6d713476",
+     "title": "Inspirational walker takes on Britain’s coastline to break mental health stigma",
+     "url": "https://www.dorsetecho.co.uk/news/26793996.harri-poole-walks-britains-coastline-raise-awareness/",
+     "gnews": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcUVva2NzOFRlVFg1S2p2dkp2VVBsbmJGZ3RrblluSmFDcXRSNlNiRFo0bE5RT0VrVFplVFVuM3phaVU1bG95ZzFVNTdSc3NLYlZ2MkVsUlk1ZXVFVkFHYUZia3FMVWZMRm1qS3MzVTlDSllkNHkxd09aU3AtcTc5ZjV3VWptWldjQU8tLVJwdGlrQWZ2SUxlS0c3Z2I?oc=5",
+     "resolu": true,
+     "source": "Dorset Echo",
+     "published": "2026-12-08",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "udc28c8fa",
+     "title": "Le Conseil Local en santé mentale du 14e",
+     "url": "https://mairie14.paris.fr/pages/conseil-local-en-sante-mentale-du-14e-37587",
+     "gnews": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObXhPa1U0aUtnZm81VXRUMVhKTlAzMG5lV2FON2I0Q3JCaTRZbHlvX0ktQzIxOGpUNHFNZ2N2WXFXdmY0dVJSdzVsazdORTF3bUNRa1dLVjdPT29GRlVvU3NsbHdKY01HVEVWV3g5WndfY01XUlo4MnpxM2Z1ck9UTw?oc=5",
+     "resolu": true,
+     "source": "Mairie du 14e Arrondissement de Paris",
+     "published": "2026-12-07",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u6582ef7e",
+     "title": "La psychiatrie « grande cause nationale » : Pantin et Bobigny face à la mort annoncée de la psychiatrie de proximité",
+     "url": "https://www.humanite.fr/en-debat/acces-aux-soins/la-psychiatrie-grande-cause-nationale-pantin-et-bobigny-face-a-la-mort-annoncee-de-la-psychiatrie-de-proximite",
+     "gnews": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSnZWR2xlRW55eDhLUHNfYlRORlA2X2d5ZWpuZ0VHZC05dk1OTjBFZ2ZOc2JjTmlGT2QyN0dKNTBmS0g3VmdKMGhUTTJWYVRvWHVBNkJxb0ROTTdPZUVlN1FNeUNOVUNqTmFXNUc3ZWRDUHdNbXRRV05QNGI5UDFUeXF5cmdqbzV0RWNpbV8wMVNrMFlScXY5SmpHVEw0U2hLc2VSR3FLWFpFQ3BuQ0VzYU5UU1d6VVJ0VkVFSnJTR2s0ZFFTVUhwTmRWS2hwSmp5Zk52NUphQTJOUmR2WXVUTWNJRS10UlRJMDM4WWtpWHg?oc=5",
+     "resolu": true,
+     "source": "L'Humanité",
+     "published": "2026-12-07",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "uf3c8104a",
+     "title": "« C’est de la malhonnêteté » : en Centre-Bretagne, la colère du personnel de l’unité psychiatrique de l’hôpital de Noyal-Pontivy contre les politiques et la direction",
+     "url": "https://www.letelegramme.fr/morbihan/noyal-pontivy-56920/cest-de-la-malhonnetete-en-centre-bretagne-la-colere-du-personnel-de-lunite-psychiatrique-de-lhopital-de-noyal-pontivy-contre-les-politiques-et-la-direction-7175170.php",
+     "gnews": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQOWJJZHItR0Vfem1wNEo3bkc1RGdpRkRkcGVia3dvS2ZfUTRoQVNpSEQxZHhINDhNcWhZME9KZl9JR3pEckQzWWZ5THdaTEJmcENxcjlNZDluUC1sVkduQ1RqWTI1TTRfdkVLSWo3TG5vendNSmZxVVBfQjROQnZwUThoV0ExT2phZVNDc1hrMlU1a2xOaVRwRXhmX2YycEloeW9wcjUzYmhzamVmNjdsb3pTWGVXaDZncjBrUzBjSm1yOTV2OE1YdkN3S0JTUTBKR3ZHRWRHRUVZZGdQbmUxeGVwU3BNRnpnU2NyWDFURVhrOWotbG8xWnFodnlnUFVsb0ZVdHhvaEJUanRNUnJzcGpwRTI0RGpmNkhXWG9OTzE0T3c5cGFMXzZNRDdjdDBXTW84MXc3WlhaUlY3TXRZLS04ck9zSUpX?oc=5",
+     "resolu": true,
+     "source": "Le Télégramme",
+     "published": "2026-12-07",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ub05023d2",
+     "title": "Pédopsychiatrie : la Fondation Vallée de nouveau accusée de maltraitances sur enfants",
+     "url": "https://www.jim.fr/viewarticle/p%C3%A9dopsychiatrie-fondation-vall%C3%A9e-nouveau-2026a1001b66",
+     "gnews": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcXg2a3dIOWhoamdiWU5ISUZMZnpWSzlqVWNQRG5XMFZYSVVER2tnTzhRTDJ5WUlYUmVNMFZkNl9PNEkyMkdCVHJ2RE91UnhuVklTeXBXSFY2dXB3bjYxLWtPblEyRER4R3BKbl8tVXhsOVFzRDg3N1RNYWdTVTJmb1Y2ay1oMEc1cXhfY1lZOU9NZzUxNlUtZjNB?oc=5",
+     "resolu": true,
+     "source": "JIM.fr",
+     "published": "2026-12-07",
+     "summary": "",
+     "feed": "droits-contrainte",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u6a1157cf",
+     "title": "Santé mentale en première ligne : « À quand une téléexpertise comme pour la dermatologie ? »",
+     "url": "https://www.lespecialiste.be/fr/actualites/socio-professionnel/sante-mentale-en-premiere-ligne-laquo-a-quand-une-teleexpertise-comme-pour-la-dermatologie-raquo.html",
+     "gnews": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTzVHQkhFNFFSTG5maDZRN0RXQ1Ntb2JqWHNXMDZWQkhVSXZYX2xJLTFFNm5manRBZTBfcUl2R25fQkx5ZGFfUUdZWHFDQ0JwamtyVC1YN2VtM3lVenYzUEtfdXdMemJOTlZzcE1mM2ZMaGZfOHRRZGc0eXAwODVnQkgzczBnQk9EVWRiMmszYTdFMFgzVndhLUlHM3hSUndMOG5KaXg1T2llLXhBZS1DYkdJNDNuaGFvWkUyVjJSRG56ZE5Ka1FZUHdnMUszX0RVbVRlSXNTaTRTc3FLNEdNMEdiU0w5UFBDMFBjS1h1aVEzdHJ4NzVz?oc=5",
+     "resolu": true,
+     "source": "Le Spécialiste",
+     "published": "2026-12-05",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "udce8b3a1",
+     "title": "Pourquoi faire de la musculation est un sérieux allié pour lutter contre la dépression",
+     "url": "https://www.ouest-france.fr/leditiondusoir/2026-12-04/pourquoi-faire-de-la-musculation-est-un-serieux-allie-pour-lutter-contre-la-depression-d851f034-4793-4f6e-9162-853c2cbf3354",
+     "gnews": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVzBBWGhTOVREanJ0cElPVkVjbWdhVUsxNlEzWGROTEUtR1dGVHpXVThjbWFQejUwVjd0VmdWOEVxV0tEX1c2a29fX3U0V1FfaTc2RmZUYnd2aFFWaXQ3WmUyRTJicFkzYnN4aVJFOWhVTjk0Q0xlZFREbjJ4amFrWldFM2ZsSkd3ZnlGb0lkcVY1b0RFenJvQnNKU0IwY203UWpVOU43MXk0Mkh1eHgwYWx0WFZhVDU1X1hnaW16Y1dlYnY0WVBudnJWZjUzM014cjFRT2JhWWUzYzcxN25TWlVITlpYcEpObnplUjl3YzVTYmhadXFLX1J1d21MUk5sOXprNXFhNGo?oc=5",
+     "resolu": true,
+     "source": "Ouest-France",
+     "published": "2026-12-05",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-regionale"
+    }
+   ],
+   "collecte": "2026-12-08T15:47:44+00:00",
+   "sources": [
+    {
+     "cle": "politiques-soins",
+     "etat": "ok",
+     "retenus": 30
+    },
+    {
+     "cle": "stigmatisation",
+     "etat": "ok",
+     "retenus": 12
+    },
+    {
+     "cle": "droits-contrainte",
+     "etat": "ok",
+     "retenus": 3
+    },
+    {
+     "cle": "pair-aidance",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "societe",
+     "etat": "ok",
+     "retenus": 30
+    },
+    {
+     "cle": "communication",
+     "etat": "ok",
+     "retenus": 7
+    },
+    {
+     "cle": "culture",
+     "etat": "ok",
+     "retenus": 18
+    },
+    {
+     "cle": "international",
+     "etat": "ok",
+     "retenus": 13
+    },
+    {
+     "cle": "sante-mentale",
+     "etat": "ok",
+     "retenus": 7
+    },
+    {
+     "cle": "the-conversation-fr",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "le-monde-sante",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "guardian-mental-health",
+     "etat": "ok",
+     "retenus": 3
+    },
+    {
+     "cle": "nyt-health",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "stat-news",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "science-daily",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-digital",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "elf-participation",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-suicide",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "spf",
+     "etat": "ok",
+     "retenus": 10
+    }
+   ]
+  },
   {
    "date": "2026-12-07",
    "items": [
