@@ -1,9 +1,400 @@
 {
- "maj": "2026-12-08T15:47:44+00:00",
- "jours_couverts": 45,
- "total": 1054,
+ "maj": "2026-12-09T18:16:33+00:00",
+ "jours_couverts": 46,
+ "total": 1078,
  "liens_non_resolus": 1,
  "jours": [
+  {
+   "date": "2026-12-09",
+   "items": [
+    {
+     "id": "u6efaec94",
+     "title": "Santé mentale. Bulletin mensuel du 3 novembre 2026.",
+     "url": "https://www.santepubliquefrance.fr/sante-mentale/bulletin-national/sante-mentale-bulletin-mensuel-du-3-novembre-2026",
+     "gnews": "",
+     "resolu": true,
+     "source": "santepubliquefrance.fr",
+     "published": "",
+     "summary": "Points clés Enfants (0-17 ans) Diminution du recours aux urgences pour la plupart des indicateurs, par rapport à septembre ; Idées suicidaires : Retour à des recours aux urgences légèrement supérieurs à ceux observés en octobre 2024 et 2025 ; Troubles de l’humeur, troubles anxieux et gestes suicidaires : Recours aux ur…",
+     "feed": "spf",
+     "categorie": "institutions"
+    },
+    {
+     "id": "ue41a94b0",
+     "title": "Santé mentale. Bulletin mensuel du 9 décembre 2026.",
+     "url": "https://www.santepubliquefrance.fr/index.php/sante-mentale/bulletin-national/sante-mentale-bulletin-mensuel-du-9-decembre-2026",
+     "gnews": "",
+     "resolu": true,
+     "source": "santepubliquefrance.fr",
+     "published": "",
+     "summary": "Points clés Enfants (0-17 ans) Hausse des recours aux urgences pour laquasi-totalité des indicateurs de santé mentaleen novembre 2026 par rapport à octobre, en lienavec la rentrée après deux semaines de vacancesscolaires (du 19 octobre au 1er novembre). Effectifs supérieurs en novembre 2026 parrapport aux mois de novem…",
+     "feed": "spf",
+     "categorie": "institutions"
+    },
+    {
+     "id": "ue03dbbbe",
+     "title": "Ancenis : les professionnels invités à parler de la santé mentale des jeunes en janvier",
+     "url": "https://infos-media-nantes.fr/ancenis-rencontres-sante-mentale-jeunes-professionnels-26-janvier-2027/",
+     "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaXpqcEZ2WURmd1RZT09hUDVtNUFzUHY3SVhXMG9BNTR6M3ZFRFA2VUs0Sng5d3phRWZHUVN5S0VOOERIWmZXTWpETEdXdEg3NURxQlNqYTNaNkVRYWlpVXNxZkFmY2FoTnRnMnNRLU10TmZ6Z0tkUnBOVklRSUppNDVHZkZ0U0N4NTZtWFl0TWduRHR6Z0h3SVdVU24ycWJfX2JN?oc=5",
+     "resolu": true,
+     "source": "infos-media-nantes.fr",
+     "published": "2026-12-09",
+     "summary": "",
+     "feed": "communication",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u95fa6325",
+     "title": "Auxois-Morvan. Assises de la santé mentale : face au mal-être, les acteurs locaux unissent leurs forces",
+     "url": "https://www.bienpublic.com/culture-loisirs/2026/12/09/assises-de-la-sante-mentale-face-au-mal-etre-les-acteurs-locaux-unissent-leurs-forces",
+     "gnews": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOS1Atbm1rUmQ4ckFuWk5JOUlZSmNFN0ljVnAwdUk4akh2SERPeXdjRF9JcWRiWElCS1ZsQjNiRmM5TlBSYmNZNzVNejRSMWpGUkREM0ViYmFySS1pa1NXLV95MkRmbFc0dWxBYV9hOWxxcFMwSVVPTEs4ZjVncnVnYW53cjFLTGpWZWVjdFBSazg4cUVJS1prSnRvZjVqS0lYWE9DZ1oxa1ZvSWw1NnhCRmhMSUNKS3NTZFEyM1l0OTNsTGZ0RTVURWY4SEI5MGZZNW1lREtR?oc=5",
+     "resolu": true,
+     "source": "Le Bien Public",
+     "published": "2026-12-09",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u332d1314",
+     "title": "Severe Cannabis Side Effects Are Afflicting More Teens, and Treatment Is Scarce",
+     "url": "https://www.nytimes.com/2026/12/09/health/cannabis-teens-treatment.html",
+     "gnews": "",
+     "resolu": true,
+     "source": "nytimes.com",
+     "published": "2026-12-09",
+     "summary": "Although fewer teenagers are trying weed, more are using daily and developing insomnia, uncontrollable vomiting, even psychosis. Few dedicated programs exist to help.",
+     "feed": "nyt-health",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u578f154b",
+     "title": "\"Mort annoncée du dernier service public de psychiatrie\" : le cri d'alerte des maires et des soignants",
+     "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/seine-saint-denis/mort-annoncee-du-dernier-service-public-de-psychiatrie-le-cri-d-alerte-des-maires-et-des-soignants-3463556.html",
+     "gnews": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOV3NiZHI2S01wY1pfMEV2NmlneVVHRFIyeWZuWEZtdWxqZWlQZmlGVkh4Wi1pV25MUGo0UW1WLWxYV3NWel9VaVNHWTBXMXJ1OE50N2dDM0N2UTVsekt4MEptWG9yVFIxSUNCOTRERmU3LXdZby0yVkhNMURMQjZXdkxsWlVLQzZrX3Byb3RyVXI1VFVQNXpjYTNpc2Y0SmhBNFQtdzV3SEJ3WlRHNlVyN1B0ZFU3dXp3aWJoSlVjek1YNTJSR3dHLTlFN2doallfNnRyd3A2SXpzN0R0VUZzOHI1cEl0Sk9pcVdmWU9jbENpMGk3bGx0QUYtV25kUEtQbnladUlQYkEtQ2lQeXBUYW1FQWtZZw?oc=5",
+     "resolu": true,
+     "source": "France 3 Régions",
+     "published": "2026-12-09",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u1559e64c",
+     "title": "Santé mentale au travail : l'importance d'une réflexion collective",
+     "url": "https://theconversation.com/sante-mentale-au-travail-limportance-dune-reflexion-collective-281712",
+     "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVjg2WDFNWFp3RTRqYUh5Vk94UlNsMlFoNWZ5amRHeGZRTzI3OEFTWVA0bTIycGdhNUQycUE4SmhDcGtpZFprMERMUGY4WjNnN251akcycl9PNkZpeXRUaVZqLTdQNmRqdDBCUldiZ1dqUzBOM2tWcHdTdTdIRkQzdFZRbWdDVDdzVFZHanZ4Y2k3VE9lNUU2ek4wVXVFUQ?oc=5",
+     "resolu": true,
+     "source": "The Conversation",
+     "published": "2026-12-09",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "recherche"
+    },
+    {
+     "id": "ucec8a942",
+     "title": "“Sans suite (un air de roman)” ou quand le théâtre met la dépression en musique",
+     "url": "https://www.lesinrocks.com/scenes/sans-suite-un-air-de-roman-ou-quand-le-theatre-met-la-depression-en-musique-157147-09-12-2026/",
+     "gnews": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYjNGUXhTYUwtSFVIeURXbFk3WnRGdHVjWWpmSWpYSWdiUG9tbFZ4MUM2eF9aSDVmdnctU0tJd2NBMjlEdDhvS2NsNlYxT1V6RHZNaWhsbkVaa0tyWlVLdUJtOXRvXzZ0RnVjcXJXTkJWX3BVcGk3blBLN2RDeHFfSE1WY0x6bHU1UktJMUVUZmotQXFqSDJlaVltQXB3V3lXbWJBWVJ1MjV4MGFYLS1NdUZHeHVMc0lTb0tWWFhiMk9oaGZpUzlR?oc=5",
+     "resolu": true,
+     "source": "Les Inrockuptibles",
+     "published": "2026-12-09",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u81d479ce",
+     "title": "Santé mentale Espagne lance une campagne pour exiger la mise en œuvre effective du rôle de la personne facilitatrice judiciaire",
+     "url": "https://www.democrata.es/fr/sante/sante-mentale-espagne-lance-une-campagne-pour-exiger-la-mise-en-oeuvre-effective-du-role-de-la-personne-facilitatrice-judiciaire/",
+     "gnews": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPX3NYR2ZsV1dDbGFHVGFMTzQtb2pDeHRyNjNlLTYxbHlYN2xocGhHZGZWMlhpU3diUHNIblN6SUtKdmFfVmNjN0dDUGtMM2lNRWp4bmtKNDdnQzk2TnVyVXFPYkJFSURjVW1hMXNsRkV6LXM5M1VxQllTaUxja1ZfbFRYMDFxZl9BTFQxUEo5WmtaTDZqaWZNdlpFT1pYNlhNVWp4NzRHUk12MjVSRVVabzNUUnJiT085cGFCcVpOR0FCeGlSQXBWbnVXS0QteTVNb2tjcmdySFZoUXNtWlBKaXk0SWNKRmU0Ul81M09tb0pFOE5kZVHSAfsBQVVfeXFMTzJJVzBkUHRtQXRHUjhKaVZ4Wjc2cHlobmZmSUNVR1hOZklPb3JJd3RlTVNhMkZNb3dUOXVEMDBfbHNyOExCNTByVnJIMWNvY0lxUVNfaHEyc3VEdHVHS3NnLXVUbWdJcU5RbFZnR0V4UHBjZlVpS3dLdlV0TllQNTNhQzRURWFJT1hyVEVMVUU0bjJrZ3RNX00xXzZ2dlZwT0VhMGU4UzVheFlYOU9UY1VhNWNQVXZtV3RmSVZHSXdyNVI1TWpFR0dOc2lFSFV6NlNpMFpGRFhfNUJDTEVjcUNfMHhhUkl2eWhYZEs0NUlvVW54b2xjNllhbEk?oc=5",
+     "resolu": true,
+     "source": "Demócrata",
+     "published": "2026-12-09",
+     "summary": "",
+     "feed": "communication",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u13088267",
+     "title": "Après deux burn-out, cette actrice phare de Sous le soleil s’est tournée vers la sophrologie pour aller mieux",
+     "url": "https://www.melty.fr/people/adeline-blondieau-ex-de-johnny-hallyday-et-star-de-sous-le-soleil-a-multiplie-les-burn-out-je-men-suis-sortie-extremement-bien-par-rapport-aux-previsions-medicales-2367914.html",
+     "gnews": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOTlZuclE5R3dldGdITkpYckszYmhxc0tydmhUV3BlS0tEb0VibGdiTm1JeVFKZzRQTmRIVDBGSllsMWt5QmFzTzBpWXZfM1JkNnFNYk9La2g5cG5oTU5KOF9rMGJ5TVIycTk2WW1HN2QtZWtxT1lPd0J0Nm1LRUJZNVRoSDNCdDJiRE51TlNkLVNsVkpTSUZMY3J5WTNPOW1kZjc2SU9ZOVVMbkxFV0x1bTZteTNyM1RsM2FtNjZNS25OOU81bU01c3RTeFpqYXdENWRLQjVwSEJWVEJlMWJRN0dvVjYxbl9tRW80NmdMdWhvZmJRYXB0VzNxZk9sWXl5YWVPc2hiX3ZqbXNIaGV2bDhyZDkwZVVEMWgxSjI0NWhrZFJIdERNdmZzUFY?oc=5",
+     "resolu": true,
+     "source": "melty.fr",
+     "published": "2026-12-09",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ub20420a5",
+     "title": "Quand ils vont mal, les jeunes se confient presque autant à l’IA qu’à leurs parents",
+     "url": "https://www.santementale.fr/2026/12/quand-ils-vont-mal-les-jeunes-se-confient-presque-autant-a-lia-qua-leurs-parents/",
+     "gnews": "",
+     "resolu": true,
+     "source": "santementale.fr",
+     "published": "2026-12-09",
+     "summary": "L’Association Hospitalière Sainte-Marie (AHSM) dévoile une étude intitulée « Santé mentale : à qui s’adressent les jeunes ? » qui met en évidence que 43 % des ... Lire la suite L’article Quand ils vont mal, les jeunes se confient presque autant à l’IA qu’à leurs parents est apparu en premier sur Santé Mentale .",
+     "feed": "sante-mentale",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u4d4f896f",
+     "title": "Pourquoi les nouveaux psychotropes ne sont-ils pas disponibles en Europe ?",
+     "url": "https://francais.medscape.com/viewarticle/nouveaux-m%C3%A9dicaments-psychotropes-pourquoi-sont-ils-2026a10012mh",
+     "gnews": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObTBqRlJMcG5VTFQ3NUxvT2h2eVlBaVRQMVRDY3VIaGVuaFlXeXlXUWVlOGVNMG5TbGlOVzdWdXZiRy1iQnU2RkJ6Z1pHMnJaZjJmeUJENWNSNXQ3emZ1QWstNVgzQ0docE4tSnlIZldtWmVkYjRUdE5PMkEwR1hkZjBpUFFPZTE1a0V1bDlldUZTOVZBS1F4RDhFaUxLZEFSWEVMdDItdW5rS09Pam5qbQ?oc=5",
+     "resolu": true,
+     "source": "Medscape",
+     "published": "2026-12-09",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u588cbfb3",
+     "title": "Santé mentale : 43% des jeunes de 15 à 24 ans ayant vécu un épisode de mal-être se sont confiés à l’IA",
+     "url": "https://sante.lefigaro.fr/psychologie/sante-mentale-43-des-jeunes-de-15-a-24-ans-ayant-vecu-un-episode-de-mal-etre-se-sont-confies-a-l-ia-20261209",
+     "gnews": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcEtxdm9LRHNubHRwbWJ6b2U3a0l5RWVLUV9EVEVRWlRrUU96LWRhS1J1TVVkNGhmTXNzUjhHSlExVmk3dFdGeFlGd3Uxa2xuQ3BwNk1BenVNcjR6UkJ0WGcwTndiMHZkQ2ktUzJHLTdwSVhhQzYtWjV2NjRqdnBfSUVSVWxqVnhfSE1HYnkxNnVHcGtQb1FKa29TcjV6RUlLNnczLVZubmNlZE5RTUhiNTg0REF1b1NhYU90LWs1RFFNVHB3TWpOYW1YY2J2Z3BHcmJydHpMVVotMUllZ0dJ?oc=5",
+     "resolu": true,
+     "source": "Le Figaro Santé",
+     "published": "2026-12-09",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u615270d2",
+     "title": "La ville mobilisée autour du handicap et de la santé mentale",
+     "url": "https://www.martinique.franceantilles.fr/actualite/vielocale/la-ville-mobilisee-autour-du-handicap-et-de-la-sante-mentale-1102403.php",
+     "gnews": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZmFGUlNOSzRaVTZhN2RLcmYzVGJXcElXV2s3NUc5MFhIMTdkak9XUFBHSEttTGEwclJqQTlqb2RmaG5fd21ESlBPY21IRnRWV0N0eHFVejlLUWFlSVZ2SHJFYS11RzBhVEdhcUdOTzVfWTNoZlBJbUVoeE0ycWJsY0ZFUGNEekNyb2lFQUZORDdXYzd2anI0dUVIN3dsSzZseUJ3N0VPb3JvSGZsYlBhWldla1JyLXpLemNSYlhaTXBFaGRrYmZjU2JoQzNyQQ?oc=5",
+     "resolu": true,
+     "source": "martinique.franceantilles.fr",
+     "published": "2026-12-09",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u8314b450",
+     "title": "Getting realist about online mental health forums: what works and why",
+     "url": "https://www.nationalelfservice.net/treatment/digital-health/getting-real-about-online-mental-health-forums-what-a-realist-evaluation-tells-us-about-what-works-and-why/",
+     "gnews": "",
+     "resolu": true,
+     "source": "nationalelfservice.net",
+     "published": "2026-12-09",
+     "summary": "A realist evaluation of seven UK peer online mental health forums explains how they help people, when they can cause harm, and what practitioners should look for before recommending one. The post Getting realist about online mental health forums: what works and why appeared first on National Elf Service .",
+     "feed": "elf-digital",
+     "categorie": "recherche"
+    },
+    {
+     "id": "u7be3c4d4",
+     "title": "Accès aux soins, santé mentale : le Grand Ouest Toulousain passe à l’action",
+     "url": "https://www.ladepeche.fr/2026/12/09/acces-aux-soins-sante-mentale-le-grand-ouest-toulousain-passe-a-laction-13693489.php",
+     "gnews": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcHFaMk9vN1Rfend2c2pSNVRkY09BdmRtNU9OS2JDMEZpTmhXaEpDcU5NNzRIUGpWNTVrRWt0Xzk0aFA0Y05jZmEtS29kY18yczh1czFrUEVvclRvY0V6WkVoeER0b1pLYVE4WTUtNzI5VUJveE5ad05aQUU5VkxPQkVBWTVPdTltZUJMdHU3Y3A4R0FtVU01dGRGSm85dHRaNktrYndhUV9MMGkzNG9za09qcGt0ZEFMOE1YOQ?oc=5",
+     "resolu": true,
+     "source": "ladepeche.fr",
+     "published": "2026-12-09",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u9036a752",
+     "title": "Jeunes en détresse | Le PLQ exige une Commission spéciale en santé mentale des jeunes",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-08/jeunes-en-detresse/le-plq-exige-une-commission-speciale-en-sante-mentale-des-jeunes.php",
+     "gnews": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQd010ZWVIQnhUUGNEN0VpWDBfbU5HR0NlSHlZTGdYbEJhVTVGSmFyV3FJOGo0ekJ3Mk90ME5Rc3ZfbU9VWFJuNVlIVUdyb2diaGFaYmRGRTVKV1ZrSWhXcTBOV0hFOVJMSzFfM202SzZ1TnFFbFQwTzhWS245ZDZIb0FhNzVQX1h2WFRkYUgzek5FdWxhbVcwb2YzRXZJM05vd2R1c0VBbjNIeXphLXB3eEFiTExMU0w1WXdONHlDUUhxUWJYRXg5TGlKQ05vR1lIZG1UQlRLMTRla1U?oc=5",
+     "resolu": true,
+     "source": "La Presse",
+     "published": "2026-12-08",
+     "summary": "",
+     "feed": "communication",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "ufdce33e5",
+     "title": "Une pétition pour mettre en place une commission spéciale sur la santé mentale des jeunes",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/une-petition-pour-mettre-en-place-une-commission-speciale-sur-la-sante-mentale-des-jeunes-73425",
+     "gnews": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOTVJS0o4RDRfVElId0JBZXBGS0VtT3Q5V0w0VWtmcjBfbXpTakE4NVVhTTJ0NmFFUXJsWGh5bGRTSDNRZkkwNFRTX280UTVfR0NwSUw0SXVLMGhESXFuaDVXZms5Z0pmdi00MUlGTlp5TWkyaTNFVGtYdzlBaHZwS3NHb0lSX0FHVmpmeFdnN0Q3NXpSS3FtRldKUFNLbTQwNXJsMXlSLWFucUg2cS1mcFBNVTdSOUU3ZlJFRTZMTF9nejU0TGE4aHJJUWFPeW1DemhfMWdBVGV4RWl1THRJ?oc=5",
+     "resolu": true,
+     "source": "Gouvernement du Québec",
+     "published": "2026-12-08",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "ua885b62f",
+     "title": "Ils ont voulu faire entendre leur voix sur la santé mentale : l’émotion des jeunes de Saint-Pierre-des-Corps primés",
+     "url": "https://www.lanouvellerepublique.fr/indre-et-loire/commune/saint-pierre-des-corps/ils-ont-voulu-faire-entendre-leur-voix-sur-la-sante-mentale-l-emotion-des-jeunes-de-saint-pierre-des-corps-primes-1796749480",
+     "gnews": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNZFFfZ1ZGMnE5dTFfQlpDMXpzOU9lMWN6MWM0MWVFVE9QdGp2VTBsaWgtUFRjYUEtWmxjNUlnYXI2TnhvODF2Rzl6cXBjRC0tRlFvSnRETGZZMHZLMTJmU1BfQTJ2WFN4c0pjVGp6VFUyc2x5MHFUT1NRd2w4NWZfd3JjTTNwLXVaY29NVkpIam9mOW1WbHdBSnVDeU5ZSFYwZWdOQk1IYnoyc0VXVHlFX1pBaUYxeVRtLUFISENQWGVvTHg5MnU5LXV3VU5mZEFlaDhvbGhMNnhhaEVZa3JLdDdac0M2ZVdlNFlqRzIyU3J3eUwtWktaV2hHU3Fxd2VDUkljdzhoeFh1ak5iZmFDZlRJZXBaUWdEZ19iaUxOcDBHcXkxeGozbmV6UFFGNU0?oc=5",
+     "resolu": true,
+     "source": "lanouvellerepublique.fr",
+     "published": "2026-12-08",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ub62433d5",
+     "title": "Meurthe-et-Moselle. Santé mentale des jeunes : le Département a un plan",
+     "url": "https://www.lasemaine.fr/politique/meurthe-et-moselle-sante-mentale-des-jeunes-le-departement-a-un-plan/",
+     "gnews": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaEdyaTVCbG5Xc2RiLUc2aDhBY0diSGE0djg4WHVVUnpCSmdFTnkxS2R6WWNnUUVOdW1ZV2o2ZUdfUl80UGthNm1JUzZNTWNnTjR6UEU0c25BUzAxUW5MT0FZUkFUdnlsM3JMQzBBdzVmc3UxUmluT0NQVHBOa2NZVTM5c3JLbUtqUmFuZ2h1MDZuS3BRSGVlRzdneU8xWk0wZkt2UDNSWQ?oc=5",
+     "resolu": true,
+     "source": "La Semaine",
+     "published": "2026-12-08",
+     "summary": "",
+     "feed": "communication",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "uf784805a",
+     "title": "When homophobia accumulates: cumulative association with mental health and suicidality",
+     "url": "https://www.santepubliquefrance.fr/sante-mentale/suicides-et-tentatives-de-suicide/article/when-homophobia-accumulates-cumulative-association-mental-health-and-suicidality",
+     "gnews": "",
+     "resolu": true,
+     "source": "santepubliquefrance.fr",
+     "published": "2026-12-08",
+     "summary": "Existing literature often uses binary measures to investigate the link between Experienced Homophobia (EH) and mental health. However, EH may be more nuanced than binary measures can show, whilst the resulting mental health effects may vary depending on the social context in which it occurs. We aimed to estimate a cont…",
+     "feed": "spf",
+     "categorie": "institutions"
+    },
+    {
+     "id": "ua11abd74",
+     "title": "Santé mentale des lycéens : 800 postes à temps plein supplémentaires, annonce le ministre de l'Éducation",
+     "url": "https://www.estrepublicain.fr/videos/sante-mentale-des-lyceens-800-postes-a-temps-plein-supplementaires-annonce-le-ministre-de-l-education-3f0fkkk",
+     "gnews": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaExOb1Q4YmRxMW0ycUxMOVZDLW9QM25WVXRpTTNTRUU4bV80Mm8zaGlHZG9YZlMyR0JtQ1ZNT3ZBdUlLZnpzcUZoSjU4Z2w4S1FqdHFXTHJyVXEyVlE5RG5hQ2czM0dCN2tXYmVPT19oUE9fOTFfVmxVRk5aSUxwVzFBM2pOd2lYeEZ0eW9UenZmMjBadTZNeW5uTmNZSmZwMjZOOHFOcVBHWDQwU2xoRllxVFRqTGNRVVlSYjVlTmo1SUdlNDh6QmxyS0k4bzBrMmxkbUxtc3NuNWp5R1Y4?oc=5",
+     "resolu": true,
+     "source": "L'Est Républicain",
+     "published": "2026-12-07",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ud8b405ce",
+     "title": "Attentat de Trappes : \"Le racisme a des effets bien réels sur la santé mentale\"",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261204-attentat-de-trappes-le-racisme-a-des-effets-bien-r%C3%A9els-sur-la-sant%C3%A9-mentale",
+     "gnews": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQemlhZnV2M2QyQm10bi10bFcwT1psaTZXTGo2ZE9VellCT3NCeFpGQmxDVlVVWTVhU3RUR1NZZERZbUdLYlRDUDNTREFHWGJYZHN5Z011cWVRWk5XZ3daTzZtQlVmR1pWOHpkbGMteGxZVEwzb3J2QVdncXhmbHgyWmxXcUFTbThWaTg1MjZLZkRxcGE5Z21GOVlhV0J6VVVzRC10QmZ0TllkWWg1UmE3QjJzSkN5Zjk0eVAzZExrVmRIQThWbjhxVnIyb3pqUQ?oc=5",
+     "resolu": true,
+     "source": "France 24",
+     "published": "2026-12-04",
+     "summary": "",
+     "feed": "communication",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u8d18a499",
+     "title": "Le Centre de psychiatrie communautaire des Montagnes rouvre ses portes à La Chaux-de-Fonds",
+     "url": "https://www.arcinfo.ch/neuchatel-canton/montagnes/la-chaux-de-fonds/le-centre-de-psychiatrie-communautaire-des-montagnes-rouvre-ses-portes-a-la-chaux-de-fonds-1429580",
+     "gnews": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZ2ZXQXdGTGFLaEwwdUsweHloRmw4VHhIa2FuaGhhbGdRMW04T0oxcDJTMXhFd0tTNUhFN0dSUWZIZU95S0Z5NFhnRkNJeHY0VnJkaTY0dThDeUgwOUNhTktBR1RHRmN2clN1SFRlSi14Um9HVi1oSkdSNHhKTUZzYzU1cjM1RFo2SmtMYU9EenVwcVgtODdKN1NMUkx5MkdlbHNkb0JHUzdqTG40eG1BZWZkTTM1QUN3NEliLVlmaExUU3dabHI1aThZMV9zQlVPalJSSlREenhvT19yTjRJQ0JFZU12YWFSOWpfZUJGY1NXaEdVb2didGF3?oc=5",
+     "resolu": true,
+     "source": "ArcInfo",
+     "published": "2026-12-03",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-etrangere"
+    }
+   ],
+   "collecte": "2026-12-09T18:16:33+00:00",
+   "sources": [
+    {
+     "cle": "politiques-soins",
+     "etat": "ok",
+     "retenus": 25
+    },
+    {
+     "cle": "stigmatisation",
+     "etat": "ok",
+     "retenus": 10
+    },
+    {
+     "cle": "droits-contrainte",
+     "etat": "ok",
+     "retenus": 4
+    },
+    {
+     "cle": "pair-aidance",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "societe",
+     "etat": "echec: HTTP Error 429: Too Many Requests",
+     "retenus": 0
+    },
+    {
+     "cle": "communication",
+     "etat": "ok",
+     "retenus": 10
+    },
+    {
+     "cle": "culture",
+     "etat": "ok",
+     "retenus": 19
+    },
+    {
+     "cle": "international",
+     "etat": "echec: HTTP Error 429: Too Many Requests",
+     "retenus": 0
+    },
+    {
+     "cle": "sante-mentale",
+     "etat": "ok",
+     "retenus": 8
+    },
+    {
+     "cle": "the-conversation-fr",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "le-monde-sante",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "guardian-mental-health",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "nyt-health",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "stat-news",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "science-daily",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-digital",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "elf-participation",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "elf-suicide",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "spf",
+     "etat": "ok",
+     "retenus": 13
+    }
+   ]
+  },
   {
    "date": "2026-12-08",
    "items": [
