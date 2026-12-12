@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-11T21:14:24+00:00",
+ "genere": "2026-12-12T19:57:52+00:00",
  "fenetre_jours": 7,
  "sources": [
   {
@@ -7,19 +7,19 @@
    "type": "google",
    "requete": "(\"santé mentale\" OR psychiatrie) (réforme OR financement OR pénurie OR \"feuille de route\" OR ministère OR \"agence régionale de santé\" OR hôpital OR \"secteur psychiatrique\")",
    "etat": "ok",
-   "bruts": 61,
-   "retenus": 25,
-   "hors_champ": 9,
+   "bruts": 63,
+   "retenus": 23,
+   "hors_champ": 12,
    "hors_fenetre": 0,
-   "hors_zone": 27,
+   "hors_zone": 28,
    "ecartes": [
     [
-     "aps.sn",
+     "lesaffaires.com",
      4
     ],
     [
-     "boursorama.com",
-     1
+     "aps.sn",
+     4
     ],
     [
      "fondation-fondamental.org",
@@ -30,7 +30,7 @@
      1
     ],
     [
-     "lagazettedescommunes.com",
+     "noovo.info",
      1
     ],
     [
@@ -38,11 +38,11 @@
      1
     ],
     [
-     "noovo.info",
+     "unite.ai",
      1
     ],
     [
-     "scidev.net",
+     "lereveil.com",
      1
     ]
    ]
@@ -52,18 +52,22 @@
    "type": "google",
    "requete": "(\"santé mentale\" OR psychiatrie OR \"troubles psychiques\") (stigmatisation OR \"idées reçues\" OR préjugés OR représentations OR \"regard sur\" OR tabou)",
    "etat": "ok",
-   "bruts": 35,
-   "retenus": 9,
-   "hors_champ": 5,
+   "bruts": 44,
+   "retenus": 13,
+   "hors_champ": 4,
    "hors_fenetre": 0,
-   "hors_zone": 21,
+   "hors_zone": 27,
    "ecartes": [
     [
      "aps.sn",
-     3
+     4
     ],
     [
-     "doctissimo.fr",
+     "enqueteplus.com",
+     2
+    ],
+    [
+     "leral.net",
      2
     ],
     [
@@ -79,15 +83,11 @@
      1
     ],
     [
+     "ledevoir.com",
+     1
+    ],
+    [
      "omnesmag.com",
-     1
-    ],
-    [
-     "lepelerin.com",
-     1
-    ],
-    [
-     "lefaso.net",
      1
     ]
    ]
@@ -97,11 +97,11 @@
    "type": "google",
    "requete": "psychiatrie (contention OR isolement OR \"soins sans consentement\" OR \"hospitalisation sous contrainte\" OR \"droits des patients\" OR \"contrôleur des lieux de privation\")",
    "etat": "ok",
-   "bruts": 9,
+   "bruts": 7,
    "retenus": 2,
    "hors_champ": 1,
    "hors_fenetre": 0,
-   "hors_zone": 6,
+   "hors_zone": 4,
    "ecartes": [
     [
      "my-angers.info",
@@ -114,14 +114,6 @@
     [
      "kohenavocats.com",
      1
-    ],
-    [
-     "doctissimo.fr",
-     1
-    ],
-    [
-     "zinfos974.com",
-     1
     ]
    ]
   },
@@ -130,10 +122,10 @@
    "type": "google",
    "requete": "(\"pair-aidance\" OR \"pair-aidant\" OR \"pair-aidants\" OR \"médiateur de santé pair\" OR \"savoir expérientiel\" OR rétablissement OR \"groupe d'entraide mutuelle\") (\"santé mentale\" OR psychiatrie OR \"troubles psychiques\")",
    "etat": "ok",
-   "bruts": 53,
+   "bruts": 52,
    "retenus": 0,
    "hors_champ": 0,
-   "hors_fenetre": 53,
+   "hors_fenetre": 52,
    "hors_zone": 0,
    "ecartes": []
   },
@@ -142,11 +134,11 @@
    "type": "google",
    "requete": "\"santé mentale\" (jeunes OR adolescents OR étudiants OR écrans OR \"réseaux sociaux\" OR travail OR \"intelligence artificielle\" OR \"grande cause\")",
    "etat": "ok",
-   "bruts": 88,
+   "bruts": 81,
    "retenus": 30,
-   "hors_champ": 3,
+   "hors_champ": 1,
    "hors_fenetre": 0,
-   "hors_zone": 3,
+   "hors_zone": 2,
    "ecartes": [
     [
      "ipsos.com",
@@ -154,10 +146,6 @@
     ],
     [
      "ifopgroup.com",
-     1
-    ],
-    [
-     "aoc.media",
      1
     ]
    ]
@@ -167,14 +155,22 @@
    "type": "google",
    "requete": "(\"santé mentale\" OR psychiatrie) (campagne OR sensibilisation OR \"prise de parole\" OR témoignage OR \"parle de sa dépression\" OR \"a révélé souffrir\")",
    "etat": "ok",
-   "bruts": 33,
-   "retenus": 9,
+   "bruts": 38,
+   "retenus": 8,
    "hors_champ": 7,
    "hors_fenetre": 0,
-   "hors_zone": 17,
+   "hors_zone": 23,
    "ecartes": [
     [
      "lesaffaires.com",
+     2
+    ],
+    [
+     "aps.sn",
+     2
+    ],
+    [
+     "leral.net",
      2
     ],
     [
@@ -190,19 +186,11 @@
      1
     ],
     [
-     "lavenir.net",
-     1
-    ],
-    [
      "helloasso.com",
      1
     ],
     [
-     "unite.ai",
-     1
-    ],
-    [
-     "zinfos974.com",
+     "lavenir.net",
      1
     ]
    ]
@@ -212,9 +200,9 @@
    "type": "google",
    "requete": "(\"santé mentale\" OR psychiatrie OR \"trouble bipolaire\" OR dépression) (livre OR essai OR roman OR documentaire OR série OR film OR podcast OR \"bande dessinée\")",
    "etat": "ok",
-   "bruts": 62,
+   "bruts": 60,
    "retenus": 21,
-   "hors_champ": 17,
+   "hors_champ": 15,
    "hors_fenetre": 0,
    "hors_zone": 24,
    "ecartes": [
@@ -231,19 +219,19 @@
      1
     ],
     [
-     "le-littoral.com",
-     1
-    ],
-    [
      "creapills.com",
      1
     ],
     [
-     "culture-rh.com",
+     "le-littoral.com",
      1
     ],
     [
      "fr.news.yahoo.com",
+     1
+    ],
+    [
+     "culture-rh.com",
      1
     ],
     [
@@ -257,12 +245,16 @@
    "type": "google",
    "requete": "\"mental health\" (stigma OR \"mental health policy\" OR \"mental health services\" OR coercion OR \"peer support\" OR \"lived experience\" OR \"media coverage\")",
    "etat": "ok",
-   "bruts": 71,
+   "bruts": 67,
    "retenus": 11,
    "hors_champ": 1,
    "hors_fenetre": 0,
-   "hors_zone": 59,
+   "hors_zone": 55,
    "ecartes": [
+    [
+     "bioengineer.org",
+     2
+    ],
     [
      "yahoo.com",
      2
@@ -281,10 +273,6 @@
     ],
     [
      "ohiocapitaljournal.com",
-     1
-    ],
-    [
-     "nhpr.org",
      1
     ],
     [
@@ -316,8 +304,8 @@
    "etat": "ok",
    "bruts": 25,
    "retenus": 0,
-   "hors_champ": 9,
-   "hors_fenetre": 16,
+   "hors_champ": 8,
+   "hors_fenetre": 17,
    "hors_zone": 0,
    "ecartes": []
   },
@@ -327,8 +315,8 @@
    "requete": "",
    "etat": "ok",
    "bruts": 20,
-   "retenus": 0,
-   "hors_champ": 20,
+   "retenus": 1,
+   "hors_champ": 19,
    "hors_fenetre": 0,
    "hors_zone": 0,
    "ecartes": []
@@ -339,9 +327,9 @@
    "requete": "",
    "etat": "ok",
    "bruts": 20,
-   "retenus": 2,
+   "retenus": 3,
    "hors_champ": 5,
-   "hors_fenetre": 13,
+   "hors_fenetre": 12,
    "hors_zone": 0,
    "ecartes": []
   },
@@ -430,235 +418,151 @@
    "ecartes": []
   }
  ],
- "nouveaux": 19,
+ "nouveaux": 12,
  "items": [
   {
-   "id": "u5661c821",
-   "title": "Un député réclame un hôpital spécialisé en santé mentale à London",
-   "url": "https://ici.radio-canada.ca/article/info/2306720/london-hopital-sante-mentale-dependances",
-   "gnews": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVVFKaU1XdE1KUzV2aUV5QUlBeUg1Z2YzdWxRcUk4TlhRVGlzV1R3bnVJYXg3Q3NqMmZkTUk2QWNzT0ZYd1FkQmdURVFwWmM5RDBwYm5OTHJGblVjanFENElkQmNXSVN6b3hpY2tKUnM3TXMtMUdMOTRib3doMG9icHZOMWRHOFBTSDl6ZDN3VFQtcTg?oc=5",
+   "id": "u8cb0511d",
+   "title": "Dunkerquois : une permanence psy hebdomadaire pour préserver la santé mentale des jeunes",
+   "url": "https://www.nordlittoral.fr/306779/article/2026-12-12/dunkerquois-une-permanence-psy-hebdomadaire-pour-preserver-la-sante-mentale-des",
+   "gnews": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQlN5Q0o2b01mZ211U0ZYTDB1S2pabWRPRTFwUHZobFVZWDlKcXh4bzJLdFlVQmpwbm9yMURPdzlSd0RoRHh4THBuODQtaHUyUHJCeU00M3dKTVVhR2ZRaE1od3FoVnZ0dGZHbmV4Q2xfbHZiTzgxdUx6REdtTkk2bFJZT0R5Q3otVlVBV3BrYVBrdENxLUk1eWVqQm4yb0cydkFjMTBiejNXWmtoMS1aVm1PY210ZThpbXdrTVJURm1UOTh3bUdhLVJDVmZYUQ?oc=5",
    "resolu": true,
-   "source": "Radio-Canada",
-   "published": "2026-12-11",
+   "source": "Nord Littoral",
+   "published": "2026-12-12",
    "summary": "",
-   "feed": "politiques-soins",
-   "categorie": "presse-etrangere"
+   "feed": "societe",
+   "categorie": "presse-regionale"
   },
   {
-   "id": "u56eba068",
-   "title": "CMHA HKPR launches ‘Hope Looks Good on Everyone’ holiday shirt to support local mental health services",
-   "url": "https://www.ptbotoday.ca/2026/12/11/cmha-hkpr-launches-hope-looks-good-on-everyone-holiday-shirt-to-support-local-mental-health-services/",
-   "gnews": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc3QxOXlsVFYzcTJWNWlReDlsV1Z2TWNmaV9FbzllT05TWTNGSWZyUmRlS3h0WjlmekdIODhaaE1CTEJWbkZyb3p5WXhwbmhPZENZaFFTZ1luUDl6a0lHX2JXaGFBQ18xak1XZldKYTVlSjNlZ3JxX01tZVVySmFtNHMwNTMzMlRwNXh3Zk9Bd2NfTXBjMFlPaHF6TlpDWTlvT2RVcnBWSzRQVzhKdXEtdEU3R3R3RVNIMmVDbUZ5MHBrV1JUVmVkZ19aSXV6UU5BSU9J?oc=5",
+   "id": "u59bd6777",
+   "title": "Décrocher de l’actualité pour préserver sa santé mentale : est-ce grave ?",
+   "url": "https://www.courrierinternational.com/article/reflexion-decrocher-de-l-actualite-pour-preserver-sa-sante-mentale-est-ce-grave_290646",
+   "gnews": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOU3pibmQ2T3cyV250QnF1Q3NrNlVLT21RYUtvelRtX3d2RXJ2R2dlTTV6R21BUzVBVzdRM0dJMjZMNm1jVnRyWDhrUzFWNExSZERQQ2t0NmYta056QVd3ZlZNQnY2bHpiU0ZoWWNTRUlyN0xpZE1MODRkODRKV2lSeVNuOTV5WWZ6N2dER1ExTmJ0cm9rX0RaUGZCUDAyVDhvdUpPX0JlblRPX092bEhIdUdsREZDbWN0Q2hsdWRSSmlJejg4QTFXdGhROHI?oc=5",
    "resolu": true,
-   "source": "PTBO Today",
-   "published": "2026-12-11",
-   "summary": "",
-   "feed": "international",
-   "categorie": "presse-etrangere"
-  },
-  {
-   "id": "u4e127bfe",
-   "title": "La Soirée des Miracles : Mode, Inclusion et Santé Mentale",
-   "url": "https://www.ilmattino.it/AMP/fr/la_soiree_des_miracles_mode_inclusion_et_sante_mentale-9945334.html",
-   "gnews": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa0tEalhhR2ZrV1ZoUzU3ZjE4a2Exemk5WUpnbnZoUVRPT3dSLWVlZVpnM3dCWnNwTVJCS3kxaERGQkpaTW9oLVUySmlLNXkwQkZUbE15OG12Ry1ja2JjTWhBLV9jbFZnUUJiZjFpaGV4THVhOUYwXzQyYkJ1VnpkTVlUWE5zWXRoRDBhdHhRWWF4RFJjSjcyb1FYR2Rnb0tE0gGgAUFVX3lxTE1rS0RqWGFHZmtXVmhTNTdmMThrYTF6aTlZSmdudmhRVE9Pd1ItZWVlWmczd0Jac3BNUkJLeTFoREZCSlpNb2gtVTJKaUs1eTBCRlRsTXk4bXZHLWNrYmNNaEEtX2NsVmdRQmJmMWloZXhMdWE5RjBfNDJiQnVWemRNWVRYTnNZdGhEMGF0eFFZYXhEUmNKNzJvUVhHZGdvS0Q?oc=5",
-   "resolu": true,
-   "source": "Il Mattino",
-   "published": "2026-12-11",
-   "summary": "",
-   "feed": "communication",
-   "categorie": "presse-etrangere"
-  },
-  {
-   "id": "u51502d38",
-   "title": "Le Barreau espagnol met en avant la santé mentale et la conciliation des jeunes avocats",
-   "url": "https://www.democrata.es/fr/tribunaux/le-barreau-espagnol-met-en-avant-la-sante-mentale-et-la-conciliation-des-jeunes-avocats/amp/",
-   "gnews": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUnQxdC1zYUE1bDRQMXhrR0ptYkpyOENxX0x6WkNBVjhmQmZJTjU0ckdwMDctdmdOZTljR0J3Q2lJQTVwS1hVeWFqdUstTFY3MWdLbnBZOHpGNl81Q3gwYjN2dThNNzg2V3hYYVJ0dXBnYWVPcWNUQXM3NTlRMEJHSlZCam1kell3cDI3ZmdiRnpxQXZCNkI1alR2TVRiWXlEeHRaOE5qZXB4YVYxcm5ZTE5HOWZfSEFDWDBOdnNraDhMODZJRE80NGpn0gHKAUFVX3lxTE9SdDF0LXNhQTVsNFAxeGtHSm1iSnI4Q3FfTHpaQ0FWOGZCZklONTRyR3AwNy12Z05lOWNHQndDaUlBNXBLWFV5YWp1Sy1MVjcxZ0tucFk4ekY2XzVDeDBiM3Z1OE03ODZXeFhhUnR1cGdhZU9xY1RBczc1OVEwQkdKVkJqbWR6WXdwMjdmZ2JGenFBdkI2QjVqVHZNVGJZeUR4dFo4TmplcHhhVjFybllMTkc5Zl9IQUNYME52c2toOEw4NklETzQ0amc?oc=5",
-   "resolu": true,
-   "source": "Demócrata",
-   "published": "2026-12-11",
-   "summary": "",
-   "feed": "communication",
-   "categorie": "presse-etrangere"
-  },
-  {
-   "id": "uce28f51d",
-   "title": "Dépression, TikTok et « Off Campus »… Jamie Miller se confie sur le succès de son tube « Babydoll »",
-   "url": "https://www.20minutes.fr/arts-stars/4269425-20261211-depression-tiktok-off-campus-jamie-miller-confie-succes-tube-babydoll",
-   "gnews": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZE9YTk96c25MLXJCWmJqU1Q4NzgydXNnZkQ4U2JUYWZCTkFTRmJXck1JaUZFUlFtVzkzaWpzUmtMWl8tMGZJRmxmMjZxLXdkWXNPNC1KXzdfWTdHbzhtYkE1UHRDU25FZExDYlpISXRnUFhQVkR2emprd2dJbTVvRU94MTZkbjkxczdzWktlUWRHYk9yaHlZZVd6UkRaMGlycHkzXzVXbGlmaGhqeXZ3cXpJYmxIb001NEU0eXZZYw?oc=5",
-   "resolu": true,
-   "source": "20 Minutes",
-   "published": "2026-12-11",
+   "source": "Courrier international",
+   "published": "2026-12-12",
    "summary": "",
    "feed": "culture",
    "categorie": "presse-nationale"
   },
   {
-   "id": "uc4625d6b",
-   "title": "Yoko Taro, créateur de NieR, estime avoir accompli ses rêves et continue de créer pour sa santé mentale",
-   "url": "https://big-n.fr/actualites/80876-yoko-taro-nier-reves-carriere-sante-mentale/",
-   "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZXZSS2RIdmN6aEJwa2RiT1dhNmlIWWtGRWdGcnJWTExwSHVKTXY4Wmw4bTN1YXNmQjBNMGxiUW1FSDkwOXoyNC1kODFkQTZrZlZVdlJxYmkyNzRnOFR4ZnVKMm1pcEhDM2YtNkEtcHFEdEx0QWNZdkJDeWFaQWF4OUF4WFY?oc=5",
+   "id": "uf32ec9e4",
+   "title": "US psychiatric group makes radical change to how personality disorders are diagnosed",
+   "url": "https://www.theguardian.com/us-news/2026/dec/12/american-psychiatric-association-dsm-5-personality-disorder",
+   "gnews": "",
    "resolu": true,
-   "source": "big-n.fr",
-   "published": "2026-12-11",
+   "source": "theguardian.com",
+   "published": "2026-12-12",
+   "summary": "Change to American Psychiatric Association’s DSM-5 moves 10 disorders into a single personality disorder category The American Psychiatric Association proposed a radical change in how personality disorders are diagnosed, moving 10 distinct disorders into a single personality disorder category in the fifth edition of th…",
+   "feed": "guardian-mental-health",
+   "categorie": "presse-etrangere"
+  },
+  {
+   "id": "u28ad8c80",
+   "title": "En Loire-Atlantique, ce centre médico-psychologique aide 470 mineurs par an mais une centaine de plus sont sur liste d’attente",
+   "url": "https://www.ouest-france.fr/pays-de-la-loire/guerande-44350/en-loire-atlantique-ce-centre-medico-psychologique-aide-470-mineurs-par-an-mais-une-centaine-de-plus-sont-sur-liste-dattente-7ba7a218-f54d-11f1-b219-3f5f3696a494",
+   "gnews": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQMmxrR0FxRnRsdUpZU3k3OW9xMzFObnRoVnctN3c5VGRsVUlib0owaGttODFGd3hfaGREaFVVdTRNNnd3bHdPR1pjSlU4dE1TSXhXcG52T1JOOVBQT0MxMU5MVFpwMHF0Uk5SZFJNNGJfSjFpMHJ5el9tZWh1VG5HODlwSkZLckZ3NDRNNFlhRnJ4ZTlFRl9ER1lNeEpDMFF1RFVDNm9fSk1GdnNGWVotRFFNbGpWVHdvSlY1b2o5T0xRTk5HTXIxcXc3UWRpbGVJU2VIajU4eGxDWXpwZ0xfRHlNaGNsNU0xdzYwbV9EQWZFVmFGNzFXcnZDNTlXTHVsd0ZOODIzNWtqUGhGWU40eVBoa0hsTTFZb1Fzci1nQzQ0bXFQMU41ZnQyRGVrVnZUSEZzVVVxTWdCemY5Z3MxMnZhNA?oc=5",
+   "resolu": true,
+   "source": "Ouest-France",
+   "published": "2026-12-12",
    "summary": "",
-   "feed": "culture",
+   "feed": "politiques-soins",
    "categorie": "presse-regionale"
   },
   {
-   "id": "uf542774f",
-   "title": "Santé mentale dans le poste de pilotage, le Canada doit-il réformer ses règles ?",
-   "url": "https://www.travelpulsequebec.ca/news/airlines-airports/sante-mentale-dans-le-poste-de-pilotage-le-canada-doit-il-reformer-ses-regles",
-   "gnews": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTjlxV2t1WExDN0NlVUZnUkhENTBaZ3lDMkk0TDJSNHhBb2xzc3JRUXpFbF9GUTlWSGR4emRYenpxR2IxcnlseWhqeFJoenJmb3ZBOE12WGRZTW1RaHdZOXJHQ0RjLUJuNG83ckx4cFVQTWVfX3F3WU5TbmphUGFNUmZNRUhBWG9kV09zVHhCc1E4Z1J6OUlvYjN5WGRqdTN4dFJCMzhPVWhLWmJyUEZ5UWxNX2w5ZjlySTFPUXoySVBKMnZSbWJ4aG81c0FQdw?oc=5",
+   "id": "u50014da0",
+   "title": "HC Sierre : Killian Mottet se livre à cœur ouvert sur son parcours, la santé mentale, son retour et une collaboration possible avec Fribourg",
+   "url": "https://www.swisshabs.ch/fr/article/hc-sierre-killian-mottet-se-livre-a-coeur-ouvert-sur-son-parcours-la-sante-mentale-son-retour-et-une-collaboration-possible-avec-fribourg",
+   "gnews": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZWNUTzgyYXV4RzdlTjJabXI0aEl2b2wtaDA4ME16N2NhQS01dUpxaTVNajZacHVFRUF4Yi1LUnNwamY4alBrNmloMEsyNWdqVEdmZkMxNEVLT3BtdjRBek1maVRlWlQyWUdiaEsxTU9XODJXdFJGZ2hXWExjZGxta1hCdFJyZ2hwZS1rSGZvN1ExRHlGMWRxakM4R0lEVXpJS2hzbFNnZUpJRnNLRnp2Y3dNdVJQS2JaT3VLVzMzSV9tNWVwSFVGSnloa3ZVa3Rnemc3cGF2MTVWT0dYR1hVUzF1M0hNYkpmblpCRVZFTnZ0V0IyMnhHNnFRWHkyLWY4WXFZ?oc=5",
    "resolu": true,
-   "source": "TravelPulse Quebec",
-   "published": "2026-12-11",
+   "source": "SwissHabs",
+   "published": "2026-12-12",
    "summary": "",
    "feed": "stigmatisation",
    "categorie": "presse-etrangere"
   },
   {
-   "id": "u647617a1",
-   "title": "\"Le Mal des Mères\" : derrière le bonheur de la maternité, le combat silencieux contre la dépression post-partum",
-   "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/le-mal-des-meres-derriere-le-bonheur-de-la-maternite-le-combat-silencieux-contre-la-depression-post-partum-3464765.html",
-   "gnews": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQcUZQS002SGZzakNTR2o5M1pHZjVzUXNFdktiNEFhY1hpbjJDQ19RZjRmWU1NdlU4aUNKVEVSWnVJMzJ6TFNyTGFaRU1uSXhlQjdFVlBNckFwUENud0M1eTRmLTFRdjQ0eERnMDNhdENyaVRrWTY4Rk1GaGQtdEV2YWQwS0NudGlCc1RJa1ZObEU1RExKMkpQUFpGeDFVaUkwUjIzOXM2eFlFNHU0bmVQdUk4UXlFNGkxOUNoVmR3R3NYTTl1Wmo5c01oeXRNWGZXdXFuTUNBNlR3dFhOdFpCVzBDa0xYNFJ1R1JHVGZHTEJLQXo0bUZZSmh1RV9mVDI5cFhNTHdFM2g5dThhRS1qWXh3?oc=5",
-   "resolu": true,
-   "source": "France 3 Régions",
-   "published": "2026-12-11",
-   "summary": "",
-   "feed": "culture",
-   "categorie": "presse-regionale"
-  },
-  {
-   "id": "u39297c33",
-   "title": "The Challenges of Peer Support: Recognition, Role Clarity, and Cultural Inclusion in Mental Healthcare",
-   "url": "https://www.madinamerica.com/2026/12/the-challenges-of-peer-support-recognition-role-clarity-and-cultural-inclusion-in-mental-healthcare/",
-   "gnews": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTVdzTUs4RWkzbkplbmZaSFYwWWY0cVAtaUVjU0xteW9tSGNrQlk1YUM0S21aUFo1Y3ByX19YaFVMcFlJay0xR3hrWVg5TjItWGZzMWlvd3pzemNmS0RtMHFUYlVZOWxLaFlJay0yR0tvTHpObG1yNnVzMjkwSVJ2a1pZUl9CS1NlWjRCUERENzJnVUtPVzZTdFJ4aU1KdzNEV0Z0ZVR5bEYtNHgycS1KOEhiZjVpaXdDNm11M3ZmMVJQendBcmtsOHRNdkNjcGVJaG9z?oc=5",
-   "resolu": true,
-   "source": "Mad In America",
-   "published": "2026-12-11",
-   "summary": "",
-   "feed": "international",
-   "categorie": "presse-etrangere"
-  },
-  {
-   "id": "ue75aebc7",
-   "title": "‘They moved the goalposts’: how UK plans to change immigration rules are putting lives on hold",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/11/uk-earned-settlement-lives-on-hold-limbo-immigration",
+   "id": "u84612ac1",
+   "title": "Le nutritionnisme, cette obsession pour le contrôle de son assiette : « Le moindre écart me donnait le sentiment d’avoir échoué »",
+   "url": "https://www.lemonde.fr/m-perso/article/2026/12/12/le-nutritionnisme-cette-obsession-pour-l-optimisation-alimentaire-le-moindre-ecart-me-donnait-le-sentiment-d-avoir-echoue_6821112_4497916.html",
    "gnews": "",
    "resolu": true,
-   "source": "theguardian.com",
-   "published": "2026-12-11",
-   "summary": "Shifting ground on permanent residency is taking a severe toll on mental health – forcing people to delay buying homes, starting families and planning futures People who are close to gaining the right to remain in the UK permanently say they are stuck in limbo, deferring putting down roots and having children due to pr…",
-   "feed": "guardian-mental-health",
-   "categorie": "presse-etrangere"
+   "source": "lemonde.fr",
+   "published": "2026-12-12",
+   "summary": "Calories comptées, protéines traquées, aliments triés et pesés… Le contrôle compulsif de l’alimentation, dont l’agroalimentaire et d’innombrables influenceurs ont su tirer profit, peut vite générer de l’anxiété, voire devenir un véritable trouble du comportement alimentaire.",
+   "feed": "le-monde-sante",
+   "categorie": "presse-nationale"
   },
   {
-   "id": "u34f43d53",
-   "title": "Darlington Mind’s festive fun run raises more than £6,500 for mental health services",
-   "url": "https://www.thenorthernecho.co.uk/news/26805537.darlington-mental-elf-run-raises-6-500/",
-   "gnews": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZEFXQmRPRWVVUmxHTkc1cWFnVGFPNVR3MTgwRExsVDFWYXZxbENFM0FWd1pyTGN5LVVsZ0Fkby1GRGw4aEFmMmE1MC1saUsxSWpreGV2MzBUMFdTem92cmhRMjRhU19IMXlOTTV3T0FkSTVOWUZUSEhnNzE2eU1NVkVrNHh6NGRSWHZXeE1aaGQ?oc=5",
+   "id": "ua600621a",
+   "title": "Caroline Mingaud Maistre Ambassadrice thématique Santé mentale",
+   "url": "https://attalpresident.fr/mon-equipe/caroline-maistre",
+   "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxdXczbVJuT2Y0LUhBV3o2alMwemN1WG1RU1NTelRncUFrcXVtUjdGblVLX01pU0ZSZFkzNDMwMlJHS05JTTJBcTdVVElOeFdNX2pQcklnQlAyMHRwRjBLN3I0aw?oc=5",
    "resolu": true,
-   "source": "The Northern Echo",
-   "published": "2026-12-11",
-   "summary": "",
-   "feed": "international",
-   "categorie": "presse-etrangere"
-  },
-  {
-   "id": "u5ac4b4eb",
-   "title": "Pénurie de psychiatres, box indigne, isolement : le pôle santé mental de l'hôpital de Thiers veut mieux faire mais manque de moyens",
-   "url": "https://www.lamontagne.fr/thiers-63300/actualites/le-pole-sante-mental-de-l-hopital-de-thiers-veut-offrir-de-meilleures-conditions-a-ses-patients-mais-manque-de-moyens_15105785/",
-   "gnews": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQR0g1Yi1JZWYzTUxKQkZ6N09HbUZxV0NlNVBOMDVnaFRQUVR6QnFHVHl0cmRrSnFiUlFuRVJYLUR4VzZwXzh0eXVMWTFPaUJ5T1R0alJ3TFEyQllrX2lUeGpyWGxUODM4dldEM3VZX2I4emxKZnlkMEZ5SWNLSUdFOXJhMTRrVEdZT3NhNjkxcWpTWFM2NVhVZjdfUmFRekhiVmRlRmVsUThZaGlVRnp3RFBtaHROSm0zNzVVM0ZUMXhVcnIteWkzMzkyZnYtbUU0VmRmYUFWQ2xkdnRxN2dRWWtJWkt2dFFOYklYWHJ2UnVDZVVzemN2MENRNjVobWVybzZIeFRrY3k?oc=5",
-   "resolu": true,
-   "source": "La Montagne",
+   "source": "attalpresident.fr",
    "published": "2026-12-11",
    "summary": "",
    "feed": "politiques-soins",
    "categorie": "presse-regionale"
   },
   {
-   "id": "uc0e9c898",
-   "title": "Pourquoi la dépression passe souvent inaperçue chez les jeunes ?",
-   "url": "https://www.arte.tv/fr/videos/131284-172-A/pourquoi-la-depression-passe-souvent-inapercue-chez-les-jeunes/",
-   "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSUNOMXhJdkVoRTdveENPejVYcVl0SWdjUE93Q3lmd3pPTDhNa1NGbjAyVGVBZlVya1dEV0p3Wkh0SksydHk4VGhTZm9pbEFkWF9UVGFsdzY1V2dqeHM0MjVUVTAwTEdUQXdNRVk5Z1Y2LTFqMFE3T1VWYTZfVzRWUGcyZkp1WDN0dVk2NWR2Wjh4SWxqeTBvb2YwSUxoa2FYbDNYYW9lVTBkUQ?oc=5",
+   "id": "ua2ca5eba",
+   "title": "Comment allez-vous vraiment ? Faites le point sur votre santé mentale grâce à ce test",
+   "url": "https://www.psychologies.com/actualites/sante-mentale/comment-allez-vous-vraiment-sante-mentale-test-583622",
+   "gnews": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS3NSVXlQaUh6M2JLem9PR0VJNXpsanliS3lhMTlScW1EZHlRajBBVXNVZERWTFhwTkQyS084ei10eVdodDlSVy1DX3BFX2pGbmRLY1J1c3F6UzNFNVl4cm1aaXJtakR1cVdBaWJQZFFDeU5TSkwyc1JIanh1TFZKczJQYTdkQ3RYZVhNdzNlT3ZjYl9KMGQxN2stZ2k5RVc5SGpLRnV6TVMxZEU?oc=5",
    "resolu": true,
-   "source": "ARTE.tv",
-   "published": "2026-12-10",
+   "source": "Psychologies.com",
+   "published": "2026-12-11",
    "summary": "",
-   "feed": "culture",
+   "feed": "stigmatisation",
    "categorie": "presse-nationale"
   },
   {
-   "id": "u4bd641e9",
-   "title": "Première en France : un dojo ouvre ses portes à l’hôpital psychiatrique de Rennes",
-   "url": "https://ici.rennes.fr/actualites/2026-12-10-premiere-en-france-un-dojo-ouvre-ses-portes-a-lhopital-psychiatrique-de-rennes/",
-   "gnews": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdlZveDVpSzhCVkIzRFNTRW5hZFppTlE2YVJiRUpCcEYtVjNiZk93SnJPYTdpWFl0eGc2YkNNUTZnLUFCQjlBcDhiZy1IZFJrSzlLc0Z5SlNjRDhvQk94bXZjeU5ZSVZzSEdpSUZadXFLWHkwTEJ5RDNsTnZFNFI1TGt5SjVyTVFvN3BUNXFOM3RXamhBajV2T0NHVFZ0SDl0bWtzXzNYY3NWT1M5T1o3MHhXeUdXSkFVd1FUZTMxR3M?oc=5",
+   "id": "ubd509de9",
+   "title": "Santé mentale : une matinée pour briser les tabous à Olivet",
+   "url": "https://www.sweetfm.fr/sante-mentale-une-matinee-pour-briser-les-tabous-a-olivet",
+   "gnews": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbDF3Mm9YdEsxZHAzN0pYWVZKWmdqYkkzb0dTa2piS0FWbTliSzdrUFJsNS1HV2drcUZhVGM3TmR2aDFTdDlDeXlNX3R5amtiZ1NwVm5hMzY4OENoYlc4X3plRFYwNlNnMk8tSnpsNmhueDF6TUItbTNmY1FUa3Mxc3UtdUtVU0k?oc=5",
    "resolu": true,
-   "source": "ICI Rennes Métropole",
-   "published": "2026-12-10",
+   "source": "SWEET FM",
+   "published": "2026-12-11",
    "summary": "",
-   "feed": "politiques-soins",
+   "feed": "communication",
    "categorie": "presse-regionale"
   },
   {
-   "id": "u80112d5d",
-   "title": "Santé mentale des enfants et des adolescents : le professeur Bronsard fait salle comble au Faou",
-   "url": "https://www.letelegramme.fr/finistere/le-faou-29590/sante-mentale-des-enfants-et-des-adolescents-le-professeur-bronsard-fait-salle-comble-au-faou-7176828.php",
-   "gnews": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPaFl3aG9LZUxZcklMaEs2VU1nYi1lc1VkODQ2S0lodkRPcmVnWGpYeElaMGtJN0M0d3ZzbFFDbFcwZER0Rm1VMUQ1WkxQdUxYc2dtYUkwUEE1SXI5X3dFVjFzNmdUUWI0S1ZSUkdVVkxaQkQ2RHZLRm00NjFQMldmaTBoZG00UEE1a0tmYkExNGVWRl9rT3hNTEo0aFFIeEZuM2VpZTF6Y1htLXdNUVBiM18teWwxSEV2QktsMEJEYjBWSWZZdGNFQUJQcDRWTldHaEl1NTUtZ1JSbGIxRDg4eU9ONmx6QTh0cDNwVjBR?oc=5",
+   "id": "u3cd6f506",
+   "title": "On a tous une santé mentale",
+   "url": "https://www.santepubliquefrance.fr/sante-mentale/depliantflyer/a-tous-une-sante-mentale",
+   "gnews": "",
    "resolu": true,
-   "source": "Le Télégramme",
-   "published": "2026-12-10",
+   "source": "santepubliquefrance.fr",
+   "published": "2026-12-11",
+   "summary": "Ce flyer illustre les habitudes de vie à adopter pour prendre soin de sa santé mentale et renvoie vers le site Santé Mentale info service.",
+   "feed": "spf",
+   "categorie": "institutions"
+  },
+  {
+   "id": "u1192e040",
+   "title": "Grand reportage : au Liban, avec les psys itinérants",
+   "url": "https://www.marieclaire.fr/liban-sante-mentale-psy-bus-embrace-aide-libanais-crise-guerre-reportage,1520031.asp",
+   "gnews": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdkpzNThYNmI0eVpVRDRYRlYybEo4cG9ZZ0J1d3JkeFR0SzJxNjJGVjRzNTRmMklRR21pZEVDc0RrNTMwYm5fWlRWN3h0QnZfZG5XZGl4SndqX3NwYmZVVXYySkVHRnc1d0RaTjRfUjZfYmdNbDJWbkhQdm95UWJ5azBYVlg4V0xlelg0aV92bUZiY1pDSE5hMk9OVHV1VVhicXBLaUl2WGhTZXBqZ0RaNQ?oc=5",
+   "resolu": true,
+   "source": "Marie Claire",
+   "published": "2026-12-09",
    "summary": "",
-   "feed": "societe",
+   "feed": "stigmatisation",
    "categorie": "presse-regionale"
   },
   {
-   "id": "u7f956036",
-   "title": "Handicap chez l'enfant : l'impact sur la santé mentale",
-   "url": "https://informations.handicap.fr/a-handicap-chez-l-enfant-l-impact-sur-la-sante-mentale-40124.php",
-   "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd3V0ekFYRFhyNFhmVFo1SlNiRi04TE84SlZEMk1tZkRXUGpnSzQ3aDgxLWNWTHJTV1YzdThPUFlSRmEwNmNGMXZQNXZZUUFYeW16Z2tPalB6R1pWeGJtb3hHemRLMngxNmdReGd6dmxqbGdRQTFYUnE4dWgxS1Qtbms0VXVrMWtWNjQwT1dNZG40a09GcG50TEVhVXJJZw?oc=5",
+   "id": "u5f8f60c2",
+   "title": "Dents, santé mentale: de plus en plus de Belges francophones renoncent à des soins",
+   "url": "https://www.7sur7.be/belgique/dents-sante-mentale-de-plus-en-plus-de-belges-francophones-renoncent-a-des-soins~a50e2bd0/",
+   "gnews": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRTdaQnFxUlUxcTJMMk51TEhNWVlUaHpoc3NPaUtHanBURUhEUzZCbWt2cHpqUzFGVThtam04b1ZmOWpDN1VEblVFQWdXajlpLTlSd2ZCUVdzOXg0ZlhGYThndjFNTUpGUXkyVkxWaG5PNDA0NmhydDdsNTRkOEM2enR2VGN6QUJYdFV3ak1vTUhFWjNuU005ZjFlS2owWWpxTlBaVVRKdlZWTnBhLTU2azNUQlRBcVpVcjZFZw?oc=5",
    "resolu": true,
-   "source": "Handicap.fr",
-   "published": "2026-12-10",
-   "summary": "",
-   "feed": "societe",
-   "categorie": "presse-nationale"
-  },
-  {
-   "id": "u96dd1e3a",
-   "title": "La santé mentale doit devenir une priorité politique au Québec, réclame l’AMPQ",
-   "url": "https://www.indexsante.ca/nouvelles/2394/sante-mentale-priorite-politique-quebec-2026.php",
-   "gnews": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWjgwWkpoSFYyc094dU1yYkdxM1RhQm5LNHpwcVliQVdDUDIxdzdNQWlrUHc5dXMzQjRtREdnT2NfT3VqczNqOEZkZGg1ckVXVHd2Rm02dlZRbUFSVE16R0FaY1Nyb3M2SjlMU0hJYnAyZUhHVnlkcGxzemVjWloya1JETTJxUDIyODJ6TUd1emJydG8?oc=5",
-   "resolu": true,
-   "source": "Index Santé",
+   "source": "7sur7.be",
    "published": "2026-12-09",
    "summary": "",
    "feed": "politiques-soins",
    "categorie": "presse-etrangere"
-  },
-  {
-   "id": "uf3fb6027",
-   "title": "Santé mentale des adolescents",
-   "url": "https://www.ac-nantes.fr/sante-mentale-des-adolescents-129596",
-   "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RZWtmSHJkNjhoaW9GT3dmcVczajJhd2pBMnNiVllNYkxtd0pYQ2F4UHUxd2RUUmw4MUdSbTVKQ01GNE8wajVyVzNQdmZKbU5COFNBeEtWRm1ZeHFjRGlIUWJIR3Z0cHRLaVBkMmdn?oc=5",
-   "resolu": true,
-   "source": "Académie de Nantes",
-   "published": "2026-12-08",
-   "summary": "",
-   "feed": "societe",
-   "categorie": "presse-regionale"
-  },
-  {
-   "id": "u430957b5",
-   "title": "Charlieu : la collaboration MJC et PAEJ pour renforcer la santé mentale des jeunes",
-   "url": "https://www.le-pays.fr/charlieu-42190/actualites/charlieu-la-collaboration-mjc-et-paej-pour-renforcer-la-sante-mentale-des-jeunes_15102683/",
-   "gnews": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNd1JublE3V3pnSHNZQ3dlazFfVzBWWmd2dnpCZnltWC1VQ2tUay1rOFBpUlIzMnJ5NUFUblNMVGRGTnZ5ZUdnUzV6aExnLTAwRFowTHJCZmhTNVRBZGJBR3JWa2ZQa210bGhQYl9fS1Nva3VFSkhFWlBvRl9kZkt4N0dzOFFHeDhGbHNGWk5tREppMjZYSlpZTzV3TFBXT2dHcGNTRnN2OUtCWTlPNjNsclY5ZDkxVDdEaWE1RDRjaTMzeGRnQWM0TV85YktxUHBJM3M2R0Fn?oc=5",
-   "resolu": true,
-   "source": "Le Pays Roannais",
-   "published": "2026-12-08",
-   "summary": "",
-   "feed": "societe",
-   "categorie": "presse-regionale"
   }
  ]
 }

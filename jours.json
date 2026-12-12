@@ -1,9 +1,256 @@
 {
- "maj": "2026-12-11T21:14:24+00:00",
- "jours_couverts": 48,
- "total": 1124,
+ "maj": "2026-12-12T19:57:52+00:00",
+ "jours_couverts": 49,
+ "total": 1136,
  "liens_non_resolus": 1,
  "jours": [
+  {
+   "date": "2026-12-12",
+   "items": [
+    {
+     "id": "u8cb0511d",
+     "title": "Dunkerquois : une permanence psy hebdomadaire pour préserver la santé mentale des jeunes",
+     "url": "https://www.nordlittoral.fr/306779/article/2026-12-12/dunkerquois-une-permanence-psy-hebdomadaire-pour-preserver-la-sante-mentale-des",
+     "gnews": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQlN5Q0o2b01mZ211U0ZYTDB1S2pabWRPRTFwUHZobFVZWDlKcXh4bzJLdFlVQmpwbm9yMURPdzlSd0RoRHh4THBuODQtaHUyUHJCeU00M3dKTVVhR2ZRaE1od3FoVnZ0dGZHbmV4Q2xfbHZiTzgxdUx6REdtTkk2bFJZT0R5Q3otVlVBV3BrYVBrdENxLUk1eWVqQm4yb0cydkFjMTBiejNXWmtoMS1aVm1PY210ZThpbXdrTVJURm1UOTh3bUdhLVJDVmZYUQ?oc=5",
+     "resolu": true,
+     "source": "Nord Littoral",
+     "published": "2026-12-12",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u59bd6777",
+     "title": "Décrocher de l’actualité pour préserver sa santé mentale : est-ce grave ?",
+     "url": "https://www.courrierinternational.com/article/reflexion-decrocher-de-l-actualite-pour-preserver-sa-sante-mentale-est-ce-grave_290646",
+     "gnews": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOU3pibmQ2T3cyV250QnF1Q3NrNlVLT21RYUtvelRtX3d2RXJ2R2dlTTV6R21BUzVBVzdRM0dJMjZMNm1jVnRyWDhrUzFWNExSZERQQ2t0NmYta056QVd3ZlZNQnY2bHpiU0ZoWWNTRUlyN0xpZE1MODRkODRKV2lSeVNuOTV5WWZ6N2dER1ExTmJ0cm9rX0RaUGZCUDAyVDhvdUpPX0JlblRPX092bEhIdUdsREZDbWN0Q2hsdWRSSmlJejg4QTFXdGhROHI?oc=5",
+     "resolu": true,
+     "source": "Courrier international",
+     "published": "2026-12-12",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "uf32ec9e4",
+     "title": "US psychiatric group makes radical change to how personality disorders are diagnosed",
+     "url": "https://www.theguardian.com/us-news/2026/dec/12/american-psychiatric-association-dsm-5-personality-disorder",
+     "gnews": "",
+     "resolu": true,
+     "source": "theguardian.com",
+     "published": "2026-12-12",
+     "summary": "Change to American Psychiatric Association’s DSM-5 moves 10 disorders into a single personality disorder category The American Psychiatric Association proposed a radical change in how personality disorders are diagnosed, moving 10 distinct disorders into a single personality disorder category in the fifth edition of th…",
+     "feed": "guardian-mental-health",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u28ad8c80",
+     "title": "En Loire-Atlantique, ce centre médico-psychologique aide 470 mineurs par an mais une centaine de plus sont sur liste d’attente",
+     "url": "https://www.ouest-france.fr/pays-de-la-loire/guerande-44350/en-loire-atlantique-ce-centre-medico-psychologique-aide-470-mineurs-par-an-mais-une-centaine-de-plus-sont-sur-liste-dattente-7ba7a218-f54d-11f1-b219-3f5f3696a494",
+     "gnews": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQMmxrR0FxRnRsdUpZU3k3OW9xMzFObnRoVnctN3c5VGRsVUlib0owaGttODFGd3hfaGREaFVVdTRNNnd3bHdPR1pjSlU4dE1TSXhXcG52T1JOOVBQT0MxMU5MVFpwMHF0Uk5SZFJNNGJfSjFpMHJ5el9tZWh1VG5HODlwSkZLckZ3NDRNNFlhRnJ4ZTlFRl9ER1lNeEpDMFF1RFVDNm9fSk1GdnNGWVotRFFNbGpWVHdvSlY1b2o5T0xRTk5HTXIxcXc3UWRpbGVJU2VIajU4eGxDWXpwZ0xfRHlNaGNsNU0xdzYwbV9EQWZFVmFGNzFXcnZDNTlXTHVsd0ZOODIzNWtqUGhGWU40eVBoa0hsTTFZb1Fzci1nQzQ0bXFQMU41ZnQyRGVrVnZUSEZzVVVxTWdCemY5Z3MxMnZhNA?oc=5",
+     "resolu": true,
+     "source": "Ouest-France",
+     "published": "2026-12-12",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u50014da0",
+     "title": "HC Sierre : Killian Mottet se livre à cœur ouvert sur son parcours, la santé mentale, son retour et une collaboration possible avec Fribourg",
+     "url": "https://www.swisshabs.ch/fr/article/hc-sierre-killian-mottet-se-livre-a-coeur-ouvert-sur-son-parcours-la-sante-mentale-son-retour-et-une-collaboration-possible-avec-fribourg",
+     "gnews": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZWNUTzgyYXV4RzdlTjJabXI0aEl2b2wtaDA4ME16N2NhQS01dUpxaTVNajZacHVFRUF4Yi1LUnNwamY4alBrNmloMEsyNWdqVEdmZkMxNEVLT3BtdjRBek1maVRlWlQyWUdiaEsxTU9XODJXdFJGZ2hXWExjZGxta1hCdFJyZ2hwZS1rSGZvN1ExRHlGMWRxakM4R0lEVXpJS2hzbFNnZUpJRnNLRnp2Y3dNdVJQS2JaT3VLVzMzSV9tNWVwSFVGSnloa3ZVa3Rnemc3cGF2MTVWT0dYR1hVUzF1M0hNYkpmblpCRVZFTnZ0V0IyMnhHNnFRWHkyLWY4WXFZ?oc=5",
+     "resolu": true,
+     "source": "SwissHabs",
+     "published": "2026-12-12",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u84612ac1",
+     "title": "Le nutritionnisme, cette obsession pour le contrôle de son assiette : « Le moindre écart me donnait le sentiment d’avoir échoué »",
+     "url": "https://www.lemonde.fr/m-perso/article/2026/12/12/le-nutritionnisme-cette-obsession-pour-l-optimisation-alimentaire-le-moindre-ecart-me-donnait-le-sentiment-d-avoir-echoue_6821112_4497916.html",
+     "gnews": "",
+     "resolu": true,
+     "source": "lemonde.fr",
+     "published": "2026-12-12",
+     "summary": "Calories comptées, protéines traquées, aliments triés et pesés… Le contrôle compulsif de l’alimentation, dont l’agroalimentaire et d’innombrables influenceurs ont su tirer profit, peut vite générer de l’anxiété, voire devenir un véritable trouble du comportement alimentaire.",
+     "feed": "le-monde-sante",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "ua600621a",
+     "title": "Caroline Mingaud Maistre Ambassadrice thématique Santé mentale",
+     "url": "https://attalpresident.fr/mon-equipe/caroline-maistre",
+     "gnews": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxdXczbVJuT2Y0LUhBV3o2alMwemN1WG1RU1NTelRncUFrcXVtUjdGblVLX01pU0ZSZFkzNDMwMlJHS05JTTJBcTdVVElOeFdNX2pQcklnQlAyMHRwRjBLN3I0aw?oc=5",
+     "resolu": true,
+     "source": "attalpresident.fr",
+     "published": "2026-12-11",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ua2ca5eba",
+     "title": "Comment allez-vous vraiment ? Faites le point sur votre santé mentale grâce à ce test",
+     "url": "https://www.psychologies.com/actualites/sante-mentale/comment-allez-vous-vraiment-sante-mentale-test-583622",
+     "gnews": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS3NSVXlQaUh6M2JLem9PR0VJNXpsanliS3lhMTlScW1EZHlRajBBVXNVZERWTFhwTkQyS084ei10eVdodDlSVy1DX3BFX2pGbmRLY1J1c3F6UzNFNVl4cm1aaXJtakR1cVdBaWJQZFFDeU5TSkwyc1JIanh1TFZKczJQYTdkQ3RYZVhNdzNlT3ZjYl9KMGQxN2stZ2k5RVc5SGpLRnV6TVMxZEU?oc=5",
+     "resolu": true,
+     "source": "Psychologies.com",
+     "published": "2026-12-11",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "ubd509de9",
+     "title": "Santé mentale : une matinée pour briser les tabous à Olivet",
+     "url": "https://www.sweetfm.fr/sante-mentale-une-matinee-pour-briser-les-tabous-a-olivet",
+     "gnews": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbDF3Mm9YdEsxZHAzN0pYWVZKWmdqYkkzb0dTa2piS0FWbTliSzdrUFJsNS1HV2drcUZhVGM3TmR2aDFTdDlDeXlNX3R5amtiZ1NwVm5hMzY4OENoYlc4X3plRFYwNlNnMk8tSnpsNmhueDF6TUItbTNmY1FUa3Mxc3UtdUtVU0k?oc=5",
+     "resolu": true,
+     "source": "SWEET FM",
+     "published": "2026-12-11",
+     "summary": "",
+     "feed": "communication",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u3cd6f506",
+     "title": "On a tous une santé mentale",
+     "url": "https://www.santepubliquefrance.fr/sante-mentale/depliantflyer/a-tous-une-sante-mentale",
+     "gnews": "",
+     "resolu": true,
+     "source": "santepubliquefrance.fr",
+     "published": "2026-12-11",
+     "summary": "Ce flyer illustre les habitudes de vie à adopter pour prendre soin de sa santé mentale et renvoie vers le site Santé Mentale info service.",
+     "feed": "spf",
+     "categorie": "institutions"
+    },
+    {
+     "id": "u1192e040",
+     "title": "Grand reportage : au Liban, avec les psys itinérants",
+     "url": "https://www.marieclaire.fr/liban-sante-mentale-psy-bus-embrace-aide-libanais-crise-guerre-reportage,1520031.asp",
+     "gnews": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdkpzNThYNmI0eVpVRDRYRlYybEo4cG9ZZ0J1d3JkeFR0SzJxNjJGVjRzNTRmMklRR21pZEVDc0RrNTMwYm5fWlRWN3h0QnZfZG5XZGl4SndqX3NwYmZVVXYySkVHRnc1d0RaTjRfUjZfYmdNbDJWbkhQdm95UWJ5azBYVlg4V0xlelg0aV92bUZiY1pDSE5hMk9OVHV1VVhicXBLaUl2WGhTZXBqZ0RaNQ?oc=5",
+     "resolu": true,
+     "source": "Marie Claire",
+     "published": "2026-12-09",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u5f8f60c2",
+     "title": "Dents, santé mentale: de plus en plus de Belges francophones renoncent à des soins",
+     "url": "https://www.7sur7.be/belgique/dents-sante-mentale-de-plus-en-plus-de-belges-francophones-renoncent-a-des-soins~a50e2bd0/",
+     "gnews": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRTdaQnFxUlUxcTJMMk51TEhNWVlUaHpoc3NPaUtHanBURUhEUzZCbWt2cHpqUzFGVThtam04b1ZmOWpDN1VEblVFQWdXajlpLTlSd2ZCUVdzOXg0ZlhGYThndjFNTUpGUXkyVkxWaG5PNDA0NmhydDdsNTRkOEM2enR2VGN6QUJYdFV3ak1vTUhFWjNuU005ZjFlS2owWWpxTlBaVVRKdlZWTnBhLTU2azNUQlRBcVpVcjZFZw?oc=5",
+     "resolu": true,
+     "source": "7sur7.be",
+     "published": "2026-12-09",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-etrangere"
+    }
+   ],
+   "collecte": "2026-12-12T19:57:52+00:00",
+   "sources": [
+    {
+     "cle": "politiques-soins",
+     "etat": "ok",
+     "retenus": 23
+    },
+    {
+     "cle": "stigmatisation",
+     "etat": "ok",
+     "retenus": 13
+    },
+    {
+     "cle": "droits-contrainte",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "pair-aidance",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "societe",
+     "etat": "ok",
+     "retenus": 30
+    },
+    {
+     "cle": "communication",
+     "etat": "ok",
+     "retenus": 8
+    },
+    {
+     "cle": "culture",
+     "etat": "ok",
+     "retenus": 21
+    },
+    {
+     "cle": "international",
+     "etat": "ok",
+     "retenus": 11
+    },
+    {
+     "cle": "sante-mentale",
+     "etat": "ok",
+     "retenus": 6
+    },
+    {
+     "cle": "the-conversation-fr",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "le-monde-sante",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "guardian-mental-health",
+     "etat": "ok",
+     "retenus": 3
+    },
+    {
+     "cle": "nyt-health",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "stat-news",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "science-daily",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-digital",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "elf-participation",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "elf-suicide",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "spf",
+     "etat": "ok",
+     "retenus": 13
+    }
+   ]
+  },
   {
    "date": "2026-12-11",
    "items": [
