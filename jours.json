@@ -1,9 +1,268 @@
 {
- "maj": "2026-12-12T19:57:52+00:00",
- "jours_couverts": 49,
- "total": 1136,
+ "maj": "2026-12-13T19:22:57+00:00",
+ "jours_couverts": 50,
+ "total": 1149,
  "liens_non_resolus": 1,
  "jours": [
+  {
+   "date": "2026-12-13",
+   "items": [
+    {
+     "id": "ua42a2814",
+     "title": "Rennes. À Guillaume-Régnier, le judo ouvre un nouvel espace dans le soin psychiatrique",
+     "url": "https://unidivers.fr/rennes-guillaume-regnier-dojo-solidaire-judo-psychiatrie/",
+     "gnews": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVlUwSjZrZmRtRFR1MlpmTHY5WnRFWFI3d0lVRFQ4a0hCY3I5YzZQUWw0cUsxb3YwSnJmck9UZmp1UWxJYXN2cnNrRWpCTjV0YkI1MEZKX05lM2hkQ3RQYnVWZ3dUMFQtMWlDVGxYZzQ3dkxVZUQ2X0xMQmdlN2ZQYktNSFM?oc=5",
+     "resolu": true,
+     "source": "Unidivers",
+     "published": "2026-12-13",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "uf90271e2",
+     "title": "Montbard. Collège Pasteur : l’art pour changer le regard sur la santé mentale et favoriser l’inclusion",
+     "url": "https://www.bienpublic.com/societe/2026/12/13/college-pasteur-l-art-pour-changer-le-regard-sur-la-sante-mentale-et-favoriser-l-inclusion",
+     "gnews": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPM0dRajFOR2dhcWhUTF8tZk1QZGJuNXJvOUxSOGJRTVlqRl9DUURzcVRlQldTWkhZMXVKV0RwT3ZENXd6NFFrZmc0aXltaVUxeDV6ZHN2bTVqZTFNTWY3YzVRR1psdzJpNHJiRnBubEYyc3VNaWFjWDdacFJRbVFSWjhiT2RxSUs3eUVfX2daQ2N5TWNrQUQydDdmSVRkUkNCWnB2VTB3SXBnNUVId3FCRndvakpYbUtjamhBUTVIZ1V0eG95Q2xHSGNxUWM5M3VRVnc?oc=5",
+     "resolu": true,
+     "source": "Le Bien Public",
+     "published": "2026-12-13",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u29b9339e",
+     "title": "« Un conseiller municipal à la santé mentale, ce n’est pas si fréquent » : que peut faire la ville de La Roche-sur-Yon sur le sujet ?",
+     "url": "https://sante.ouest-france.fr/sante-mentale/un-conseiller-municipal-a-la-sante-mentale-ce-nest-pas-si-frequent-que-peut-faire-la-ville-de-la-roche-sur-yon-sur-le-sujet-5e6b3048-f47b-11f1-9da8-b471bf7a4477",
+     "gnews": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQVVdkVmttREhhdVNIOUt5NmF3UUx6bVdSeGtMSFg3ZXZaRU45eGROYVhwTlNGZTdDVHlYVW45Y3F4QzFYWlhNOTA5bDhGUjFFRFNLa01Za2hpWFFsT0VoRTcweEtDRGF0enBkOFdNZ3RQREFfVDRHTGRudWhMbzcwYks1VG45TzRzQWhBRUVfZXFBdkEtbHd1MzZYb0xEYTV5bUhWRlZYUG1iTEg3d2R5VHNrZGtFVmFET0NJNEVsYWF3RnZZUm15aGt4ZElINnZEUERWTGZqN25aMjFhODByelkzUWZ1YWpaTTFzWXJyTVhhR1BzRmRYcXpGaGFNOTB0RFJKNV9UOEdlMGpRWjVmdnY3XzI2WnQzSFdiSmxCeXBuckFmLWdwZXQzdFk?oc=5",
+     "resolu": true,
+     "source": "Ouest-France",
+     "published": "2026-12-13",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u7f0bf8b3",
+     "title": "Slash: 15 guitares aux enchères pour la santé mentale",
+     "url": "https://karlobag.eu/fr/musique/slash-et-la-vente-aux-encheres-caritative-de-15-guitares-de-sa-collection-privee-puxh4/",
+     "gnews": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRkc5Rk1hZFhrdmR1NWdlVVN6dDV4TVQyY242dVZKUzMyTkotV2YzYXF1Q0NvdXhIa1FJSTVtRmNXMndXbEhtNXRzWDZTRmdubkVfWU1hMTNpT3IwaWRwRlV5Rmh4bi1HSHNnWUExdnFEcTJ5R3JFODA4Y1lnNE80RFN5WGF0Tk00Vm9JelNlVHFYSVZTSVQ3MkVkQWdaRFo1NzVKUV9CaEs3RlBnbFEyQjUxWGs2VXhHNHc?oc=5",
+     "resolu": true,
+     "source": "KarloBag.eu",
+     "published": "2026-12-13",
+     "summary": "",
+     "feed": "communication",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "ufaf1c3cf",
+     "title": "\"Une pratique d'un autre siècle\" l'hôpital psychiatrique G.Marchant de Toulouse renonce définitivement à la contention mécanique",
+     "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/une-pratique-d-un-autre-siecle-l-hopital-psychiatrique-g-marchant-de-toulouse-renonce-definitivement-a-la-contention-mecanique-3464738.html",
+     "gnews": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQNHNPMHotSERwWTZiS3daRGxyWUxTOERfQUVyY1MtRFRPNl9YdURfLWRPMmNXYzBmS0Y4ZTVkeWZELWdxVlBwcVNtOGdQVndqZUJRMnBKR0NXMUxwSXRrN3hSUFFPVk9HTG1PdFJTejdfUWJubXp0UkJoMGpSSkFjYWhBWXBxX2tPYWpPaVFjYVlnVkFGMFZVRUpydFZSazQ4RDhYem5yeUhqRk55Y2NXNXFiZ1E5NmhCdWpDNl93bEYzVXUyd0JSWE5KV3BrN1NJdF9OcU00SHVmc1lyTzd2aENWa0thQXpXbTR6dWtFcWUxQm96dXUxcENuQmhwOHVIVHEwT0pRMVk3WFA1VGZkX3I5N2FLMWpRY01uY2ZLZ1BjTmtMUC1ZejVOWktmSmhrcm90SQ?oc=5",
+     "resolu": true,
+     "source": "France 3 Régions",
+     "published": "2026-12-13",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u28a62f86",
+     "title": "Ax-les-Thermes. Parlons santé mentale : un pari réussi face à une salle pleine",
+     "url": "https://www.ladepeche.fr/2026/12/13/parlons-sante-mentale-un-pari-reussi-face-a-une-salle-pleine-13700915.php",
+     "gnews": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNlVoTWtqbW5aYmF1QjFsNlpKX0ZpUmJwNHZKYWhyVnN3QVpIUDdEUFBRdThxeXhraXlTY1BRcVRIQThhZk9zdVlXWUdfVDFkUWcxZW41a3ljeUstOGxkTURuQ2ZZcTZGcUxHYWJMVHFDNm4xLUxFc1ZQLTM2amtaS0dHcl9OOWF1RF9VMEJTdmROSm9VYno1MGpUYmhRTi1hSFR1YmRZaDFuNlY4Qnc?oc=5",
+     "resolu": true,
+     "source": "ladepeche.fr",
+     "published": "2026-12-13",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u568f3b95",
+     "title": "\"Un bouclier mental\" : cette habitude réduit de 35 % le risque de dépression, selon une nouvelle étude américaine",
+     "url": "https://www.psychologies.com/moi/problemes-psy/deprime-depression/habitude-risque-de-depression-selon-une-nouvelle-etude-americaine-617630",
+     "gnews": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUFk5M2taMGw4T3VQT2JJQWR6T0ltTHd5WjhWaU5jdGlyVXJpSEYyejQwQ0w3Y3psMGk2UHNDVW9LakJ6UXRUMW0wVlM5bnpJVUtvSDNuNWJackNPSGhsTU0xLVVFSkloVl9YZkVzWDdCQ01OX1BOQjRUWTFiLVVjY1NsS2hHT2lQMm1SZlFWS1lObGk0a3hCYTI0Z1hjejl0VEgxc1VISWY1cEhOR2hGMC1NMzZPa2RmU3VxVFdZdDBMS2ppN3BBc01Xem1IbnRtUnlmTw?oc=5",
+     "resolu": true,
+     "source": "Psychologies.com",
+     "published": "2026-12-12",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u803d5af",
+     "title": "Le droit à la vie psychique des bébés, des enfants et des adolescents",
+     "url": "https://www.santementale.fr/evenement/le-droit-a-la-vie-psychique-des-bebes-des-enfants-et-des-adolescents/",
+     "gnews": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONy1TaV9aZDZFSjI1RWdLaTFZQkczS0JLdjNFQXNZWXVTaG4zVW5TTUF2dHlNdm4tT2FPZG9GRW5NQXd2cGRPZEZYMVI1dU93Q01XYl9EdUxvMW1OMEJKelM2SFlUajlHbkl6R1BCWGVTbmtGajZQZi1YMVhGa0VieUZZUmFrZkNZMmpFNlltMFNaSlkwelRESEZJWjBacGRKclRkSDlubGJGQUU?oc=5",
+     "resolu": true,
+     "source": "www.santementale.fr",
+     "published": "2026-12-12",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "uc8e3059e",
+     "title": "Santé mentale des dirigeants de l’ESS : comment prévenir l’épuisement ?",
+     "url": "https://www.harmonie-sante.fr/sante-au-travail/prevention-risques/sante-mentale-dirigeants-less-comment-prevenir-lepuisement",
+     "gnews": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZFAyaEotOTNvc0xDeC01S3hVaXlrdEtmWkNXeXNNdEdGUTZHNjMtWGNMQ0s3ZkFGY29hcENOQVU0bUdqdl9kdXVJLW15NzFYSjh6eERBSnBtUTlTaG01RlRUTzNFUUxfSjdjNW80TDZuSXpUZUZvaDc3MkRLRlBXcWVFYU1HMlhHLUp0Mk5DcU52bDlKTWxwcjFuOXU4UzJKVElWU0U1czJMWVR4ZmZFNDV0OUZQRWNEcFJLRkxsWGJXdw?oc=5",
+     "resolu": true,
+     "source": "Harmonie Santé",
+     "published": "2026-12-10",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u20a254aa",
+     "title": "MJC de France et l’ANPAEJ affermissent leur engagement en faveur de la santé mentale des jeunes",
+     "url": "https://www.artcena.fr/fil-vie-pro/mjc-de-france-et-lanpaej-affermissent-leur-engagement-en-faveur-de-la-sante-mentale-des",
+     "gnews": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdDRzOFJ2b1RKRjhQTnBHZjZ6RXo3WElrN0t0aGJ1RHBIanJndnFMTHg0LUM1TUpJUnJ5Sm1NX2N6U0s5V0E1Nm5EOHRnZFZ4TDNEZGl2aGgwdUR6YjNqVU1odGNLN2xFV3NsaGFMX3Qzcm5Yenl0NnJKU0pXQnBJQW0tVnY2X044ZWJyWTNiWllKOVYyY1B0MUFPSkNMX0dmV05LRl85Q3dGb0E5TDR4SFlEcVpFLWhDMG9DU1ROVQ?oc=5",
+     "resolu": true,
+     "source": "Artcena",
+     "published": "2026-12-09",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ua3dd7cdb",
+     "title": "Santé mentale au Cameroun : Retour sur une démarche de formation fondée sur la co-construction",
+     "url": "https://www.usherbrooke.ca/psychologie/actualites/nouvelles/details/60031",
+     "gnews": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoVnYwNmx2VTdpVEVGaWRCVXMwSElPSlFtcjBlQnN3SVBIWkZIYWpQZ01JeDRPWmtOcEp0U2tSNjB6RnMwSmNKd0pqbG1kd0MydW8yZ2lRVVIzd1hoSXlFX3NlZ1Y1ZGlGTlItT2h6LVAtaXpxVTBQajVLMDFVUQ?oc=5",
+     "resolu": true,
+     "source": "Université de Sherbrooke",
+     "published": "2026-12-09",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "ud35f6b42",
+     "title": "Fermeture de l’unité psychiatrique de l’hôpital de Pontivy : les élus vent debout pour garantir le service",
+     "url": "https://actu.fr/bretagne/noyal-pontivy_56151/fermeture-de-lunite-psychiatrique-de-lhopital-de-pontivy-les-elus-vent-debout-pour-garantir-le-service_65148956.html",
+     "gnews": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPYlJTejNwTjc5a0VZb1d2amhCNkdPckZkZjJDNXB6Rm9BNjZwMmpwRG5PR0hFc0NDSDY0RFZUQ3NrbHYyc2tkMUgycVFWVG8ycHlfbnE4N2EtRGwwUnM1MEpvamRGWlUxc1pPTmltUzE5ZEZrOGhVVWRpcEN6TWhySGFBbE1EcE5MT2dhQ3g1cmVFRExTUGR0Q1FsUXppTW82c09DT3piYkNNVTQtSkR4NU5rd0hLU3FxaVBWNERNV3dTLVRyOGxjWlhIN3pvaTJXQVBmWEtBVDBPbWY4bEwwVm9yMnhEYlpYVExMRHZQc0xNWU0?oc=5",
+     "resolu": true,
+     "source": "Actu.fr",
+     "published": "2026-12-07",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "udd3cd48",
+     "title": "«Je veux briser le silence autour du deuil et de la santé mentale» : Laura Morin, lauréate du concours Déclic Jeunes avec son solo de danse",
+     "url": "https://www.ouest-france.fr/pays-de-la-loire/treize-septiers-85600/je-veux-briser-le-silence-autour-du-deuil-et-de-la-sante-mentale-laura-morin-laureate-du-concours-declic-jeunes-avec-son-solo-de-danse-51d6b218-f097-11f1-92a4-d1a3d49e8576",
+     "gnews": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQVmZuV0dDRURkOGtWNHlSaEFHekt3WURKcENGUTBoY1p5RXlORWlJbkhZOUEteW1hMmh0a3pDbGdKZENSY2FsLW15MHQ3TjBuMDJkcEpqRkl1NUtWcWZFbGgwa1NLTVZMaDRFNHlZc0t0U2dkd29YQnAxeW5GZWxLcUwtOEg1VnlhTm5kaHJqd3N2X0JKQzRLUFVfTVR2bFF6NmtTV0doRkdjYnl4Zzd3QW9sdWpFN0hmVGUwNENJNFM5VzVndi05U2NlWjRsNTNpZDFESVZ0SU1xTGw5SEhPSFpXaVFhOWlTdHhINEJuODZLSW5BOHA5emNOVXFqRzZsd1N0OUdDX1d5em9GZDFvZW5mWDc4QkRJMnZqeWF5cXB2UXpjQW51ZURzVnpQdTdzNTNGLVFza2VDVlU2RVNBaXRyYVZZazc3R1NTVC1lN25xMWZEUG5kRGF3?oc=5",
+     "resolu": true,
+     "source": "Ouest-France",
+     "published": "2026-12-07",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    }
+   ],
+   "collecte": "2026-12-13T19:22:57+00:00",
+   "sources": [
+    {
+     "cle": "politiques-soins",
+     "etat": "ok",
+     "retenus": 27
+    },
+    {
+     "cle": "stigmatisation",
+     "etat": "ok",
+     "retenus": 12
+    },
+    {
+     "cle": "droits-contrainte",
+     "etat": "ok",
+     "retenus": 3
+    },
+    {
+     "cle": "pair-aidance",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "societe",
+     "etat": "ok",
+     "retenus": 30
+    },
+    {
+     "cle": "communication",
+     "etat": "ok",
+     "retenus": 10
+    },
+    {
+     "cle": "culture",
+     "etat": "ok",
+     "retenus": 21
+    },
+    {
+     "cle": "international",
+     "etat": "ok",
+     "retenus": 10
+    },
+    {
+     "cle": "sante-mentale",
+     "etat": "ok",
+     "retenus": 6
+    },
+    {
+     "cle": "the-conversation-fr",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "le-monde-sante",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "guardian-mental-health",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "nyt-health",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "stat-news",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "science-daily",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-digital",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "elf-participation",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "elf-suicide",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "spf",
+     "etat": "ok",
+     "retenus": 13
+    }
+   ]
+  },
   {
    "date": "2026-12-12",
    "items": [
