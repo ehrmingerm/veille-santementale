@@ -1,9 +1,400 @@
 {
- "maj": "2026-12-13T19:22:57+00:00",
- "jours_couverts": 50,
- "total": 1149,
- "liens_non_resolus": 1,
+ "maj": "2026-12-14T21:25:12+00:00",
+ "jours_couverts": 51,
+ "total": 1173,
+ "liens_non_resolus": 2,
  "jours": [
+  {
+   "date": "2026-12-14",
+   "items": [
+    {
+     "id": "ue67ebbe5",
+     "title": "Is Telehealth an Answer to Military Mental Health Stigma?",
+     "url": "https://www.psychologytoday.com/us/blog/alpha-blog-charlie/202005/is-telehealth-an-answer-to-military-mental-health-stigma",
+     "gnews": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2xxbGdPMkIwN0pWdzVKcThHaS1UY1dPbXpsS1piVlBFN3hKWU54Mm9VdUV1ZHJYajJVRnlkaWFyN19SNU9zZkliOUNNQjNMVXFyTEl1UmF1TjdHb0FPanVKaFNSQ2NISTNJeUJENm9SWUxwMFB2a3JFX3hGd2NNZXFfd2poZW44bUhVekxHRThETjVkcTBtVEg2Wl9LN1hxZVRhT09UQW8tVmhQU1JqWVZPaE5VcHFPSEpQQkhGMA?oc=5",
+     "resolu": true,
+     "source": "Psychology Today",
+     "published": "2026-12-14",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u3e32c999",
+     "title": "Santé mentale : 43 % des jeunes en situation de mal-être se sont confiés à une IA",
+     "url": "https://www.cbnews.fr/etudes/sante-mentale-43-jeunes-situation-mal-etre-se-sont-confies-ia",
+     "gnews": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOXpDdEdQM01aVUxldGt2QzRTS3dFc3B2cGpFNjJJLWtXVXFoWXdNR1ZGOVU2MG1oNF9lXzM5Rk04WmludjZ0YlIwYmtSYUxKQ1dvNFp0TmxwWjZnUDNGV2UwamJuNjg1VGI0eXAwNWhURVJYclpoYUlSV2xjY2RRVnNwLUt4LVIxNTczUXR2TGdkaVBv?oc=5",
+     "resolu": true,
+     "source": "CB News",
+     "published": "2026-12-14",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u3a4d3e0",
+     "title": "« On parle de la même chose mais pas avec les mêmes mots » : le livre d’un psychiatre et une prof de yoga pour améliorer sa santé mentale",
+     "url": "https://www.ouest-france.fr/bretagne/lannion-22300/on-parle-de-la-meme-chose-mais-pas-avec-les-memes-mots-le-livre-dun-psychiatre-et-une-prof-de-yoga-pour-ameliorer-sa-sante-mentale-6d6178ca-f7d0-11f1-aaa2-a0a3a7f8bdc8",
+     "gnews": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPNjJPaDVQODMxaFF0eFJIMTdmRVppZDRWR3U1aTBsbHRfN1VQODU0SWN4dHF5MEVSTV9PcVE1dlh6SW1wYUk2b1o1bTd6aTlrTE5LNS05UkY0T0tKdjRiMXRydExYWWQ2MFhxNm1YZlZUWHVqbUtZLXU2S0VwZjFfTm1zQTZXeENLTFgyRU1WRXg2RHZaeGdyTXpkeTVKelFNNUpkSnpoOFNuN25tX2RJOFhKWTlNMHQycS1OY20tNGpOWUVDcUZxSlBhYjNueC02UzNhejJLQV9LWHhaanY1R01sYi1SQU5tVUpHQzdMQ0dvTFNwa2F4VmlOOTdHbC1MdXZTN3N3LWlqT0VQSExXQ1JMRXZ1cjlOR0txVGliNmh0SnEwSlg4RkZvLUU0YzR6Z0x0clFCcFQtNE0xcmFF?oc=5",
+     "resolu": true,
+     "source": "Ouest-France",
+     "published": "2026-12-14",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ub528c275",
+     "title": "« La santé mentale des jeunes est un enjeu fort » : Une permanence de la Maison départementale des adolescents va ouvrir à Bellevigny",
+     "url": "https://www.ouest-france.fr/pays-de-la-loire/bellevigny-85170/la-sante-mentale-des-jeunes-est-un-enjeu-fort-une-permanence-de-la-maison-departementale-des-adolescents-va-ouvrir-a-bellevigny-1fb9893c-de85-11f1-a62b-776e3051b0df",
+     "gnews": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNd1VvRFFqc1lYdzU0NWg0bXlPUVM4UGdZcjgtMElOMGdKTVlIMVMzRjVxQnl3azBtazBKd0JvWDlVRnBqTHRFWGxVX0lnZ21DSVBMZVJad3pRV3VzQmpKRGdFR1E4a1daTnp2Z1F2VkZNdWNiM1FDVDJadWNsYktzelV0dFhFb1d0MTRlNVZFeEsyRjFrU1I2QTBiaVM1akRpRUdHYXZsR2cybldJbzczVnpUTkhIUFBITExIUk1XcFItRWltU0pmdlBEQjhLQWFlNkJIaV9BQlowXzNkSWh6ZFBDU3dyY0VvVW53R3JzVHpBTWNmWHZ6RTZhdE5nVmFTeG5oNUFZSTQyM1pWY1BVSEZlMVZZeWpnSWxTaGZic09NMVNqVzF6a2cxQ2dyaERJZmc4Rnp0eTd4dVM5RS1taDZkemUxNkplQmc?oc=5",
+     "resolu": true,
+     "source": "Ouest-France",
+     "published": "2026-12-14",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u80ebd521",
+     "title": "Thônex (GE) : incendie à l'hôpital psychiatrique de Belle-Idée, 24 personnes évacuées sans blessés graves.",
+     "url": "https://www.20min.ch/fr/story/thonex-ge-incendie-dans-un-hopital-psychiatrique-une-unite-evacuee-103685437",
+     "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUnpGTzZUaEVfbUFudUNSVjJSX09HMG1nbmljVmZaSE9GNXJJQWxCeFA5bDJOdHpZTFZtQ0FFdUxURHBTN3JlLXlnZzJFNElKTzBrV2JUaVAxWlVITUxESHo3ZU1aWTRmbmw5RXdPNkloZEN4WEsxZ01rX2ExS2g3ZGJJVjc2RXZKRkZ6aGpyLWtzRXNvZEk1RFpJeTZzYzBTZmN4YjJJOFNSdw?oc=5",
+     "resolu": true,
+     "source": "20 Minuten",
+     "published": "2026-12-14",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u4c46064e",
+     "title": "\"Je regrette l’absence des sujets autour de la santé mentale dans les débats à la présidentielle\" : Alain Rousset salue le travail de son conseil régional des jeunes",
+     "url": "https://www.lanouvellerepublique.fr/deux-sevres/je-regrette-l-absence-des-sujets-autour-de-la-sante-mentale-dans-les-debats-a-la-presidentielle-alain-rousset-salue-le-travail-de-son-conseil-regional-des-jeunes-1797261158",
+     "gnews": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNdnBibHZ0ZnVUSGJ3V2xKNXk3LVRQaWtJT1ZMNXNva3JFbGVJYjl0eDU4amFRaWpyRzJzaUtRMXc3eTMtb2VJa1JuRUlUZFZHSElTeWxodmszN0RCQjVGU2xDUnczRHNXN2ttWnE4elpqVHV4WE5Uby03R015MFFNd0R1amFLZ1ZhU0Vxb3U1ZXhLTEpTODh5MlJ2aURDNVBUQzAzTjFTNFNaYmdHSE1ETU12Mmg3MzZ6M2tiTjZXbEo1cndPb3dSNWVvZUluSUNuSnd5RUlPSlZZLTNsbnVaLS1JNTNXWmotS1lLVkNqNFp6X3FrXy1XN2RDMTJQSkd3N2pSckcwVklCMlg0eF90dEdEaXh2enI5SVdIcnNseVN5QmJwang2bjJabm9qVDRiRHg5SHMzcUx2ZzMwaDZMUHZn?oc=5",
+     "resolu": true,
+     "source": "lanouvellerepublique.fr",
+     "published": "2026-12-14",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u4dd57911",
+     "title": "PSOE, PRC et Vox demandent un Plan Directeur pour faire de Liencres une référence en matière de santé mentale",
+     "url": "https://www.democrata.es/fr/cantabrie/psoe-prc-et-vox-demandent-un-plan-directeur-pour-faire-de-liencres-une-reference-en-matiere-de-sante-mentale/",
+     "gnews": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaEk4ckduODE5TXNDQTh4NnJuaUtSc3gtOFBDTGdkbEs5eGJpS3Nzd09mWWZkaVVkNFdYUWpJTUNxQkJocHpaREppSEVoWHBoa0hGQmdyLXlXYk9PbnpfVnRFVzVONjhzU2hBeGtrdnM3VXVyUmlheU1JblNiNTR2SHVmVGVFa3cwQmoyemRwRnhjX0x0M2hobjdHVGtUc3NHWlBQWmV2amdPSldsRkN2QUxNNTdXYndkNWtmdUl3SkhmNklsZ0JLTGQyTXRXSWVFSnEzUkdHYm9SdmVObHJ1etIB5gFBVV95cUxNN0V6QV9ReTJiWTJZcjZDUEZtam5ObU9WaEI1T0dKaEE2VDFlRFY1YjJHX0w3Q2FEbjNfQVlfWWl3dGxPT2xnV0pObXFlckwwVms1Q0J3N3pDVExQdzF4MXRaWHF3TW1aSUNBT21senVvamZ0ZGRqbElmVV9PaVJoRGV6aU5ZWU5kd3pqRWx6SXVONVRiVmVDajUzYVV5RjR5NVVmanV5eUNaS21wbWZodHhYNWxBbno2cGZiaXR4RU1IUGx2WnhoM2JULWVhMHBBRS1RRUQ1Q1J3Vk1EZnloNF85dmJ6UQ?oc=5",
+     "resolu": true,
+     "source": "Demócrata",
+     "published": "2026-12-14",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u20e96895",
+     "title": "« Santé mentale au travail, organisation et transformation du travail »",
+     "url": "https://www.santementale.fr/2026/12/sante-mentale-au-travail-organisation-et-transformation-du-travail/",
+     "gnews": "",
+     "resolu": true,
+     "source": "santementale.fr",
+     "published": "2026-12-14",
+     "summary": "Ouvrage coordonné par Mélanie Dufour-poirier et Jean-Paul Dautel, Presses de l&#8217;Université du Québec La santé mentale au travail est-elle une priorité réelle ou un simple ... Lire la suite L’article « Santé mentale au travail, organisation et transformation du travail » est apparu en premier sur Santé Mentale .",
+     "feed": "sante-mentale",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "ubbb23993",
+     "title": "Zéro contention en psychiatrie en 2030 : les travaux sont engagés",
+     "url": "https://www.santementale.fr/2026/12/zero-contention-en-psychiatrie-en-2030-les-travaux-sont-engages/",
+     "gnews": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQelJQWWw0dVFjTW5fQWJTNjhULTE3MWwxU3BjX0xyT3pkQkVaeEtoem15Wlg0NHZtU2I4dC1SNlhDOUViTmJydHZXWG9ISnRlZVMxRUtYbWg1N0h4SVRGbU16SXVPRVppY011YTl4SFRiRFl5bDAtNHpjSXFKWldxaWlVUk1feTI3QU5qWGhRMEI0UDEwYkFmb1h0TnV5OHh5bGc?oc=5",
+     "resolu": true,
+     "source": "Santé Mentale",
+     "published": "2026-12-14",
+     "summary": "",
+     "feed": "droits-contrainte",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "ud7f6cec4",
+     "title": "La psychiatrie demande des garanties sur l’injonction d’examen",
+     "url": "https://www.santementale.fr/2026/12/la-psychiatrie-demande-des-garanties-sur-linjonction-dexamen/",
+     "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMkNFTWt4Z1U0Ql9sZzc3N01VX2wyQzFKck5ydllzdHlkMVRjY0ZPTVRWZENEMmVmblU2WklsZlVvRlVESTd0bW5iVW9RUkNvdmdMMmFLbTYtR3pkVWU5ZkwyYzdXd3J6Ulp0LUZUendpVnk0UHVHaVNMRkxlM1QxaWxqUVpvc2JvYjNfbDhfVmNtcnpDdjhwVFdGSllWQQ?oc=5",
+     "resolu": true,
+     "source": "Santé Mentale",
+     "published": "2026-12-14",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "uf5065551",
+     "title": "Injonction d’examen psychiatrique : l’inquiétude des soignants et des usagers",
+     "url": "https://www.santementale.fr/2026/12/la-psychiatrie-demande-des-garanties-sur-linjonction-dexamen/",
+     "gnews": "",
+     "resolu": true,
+     "source": "santementale.fr",
+     "published": "2026-12-14",
+     "summary": "Les professionnels de terrain, les usagers, les chercheurs et les experts souhaitent unanimement exprimer leurs préoccupations concernant le projet de décret d’application de l’injonction d’examen ... Lire la suite L’article Injonction d’examen psychiatrique : l’inquiétude des soignants et des usagers est apparu en pre…",
+     "feed": "sante-mentale",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u3d3585c2",
+     "title": "Cet hôpital psychiatrique toulousain abandonne la contention mécanique",
+     "url": "https://www.20minutes.fr/sante/4269945-20261214-toulouse-plus-camisole-plus-grand-hopital-psychiatrique-occitanie-abandonne-contention-mecanique",
+     "gnews": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMkF5RnJnOWFRekRKVnNrRHZzY0xJangzNVhqZGhqNmdfV21KN1lQN0dlQThJWFBXcndYNEZweWJXd2dWM0Flc1lkZ1Y1Y1RFV1l0cC1qRkVSM2Q4X3hoOFppUld1ZEZhWGFKMUxSaWNsTktneWF6YjlRVFhTNzJpT2Z4SXRCWFZQam9EUE8wekUxNmhpTlR5QU16ZmVXZnJRZGs4T0RkV1JGTS1PS0RYSU1kbndzX0JTZHN6RDV1LVVVM1hlbEpmcExhSlJQNkVhYnpmanRnRndRNHRr?oc=5",
+     "resolu": true,
+     "source": "20 Minutes",
+     "published": "2026-12-14",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "ud5ec44d9",
+     "title": "343 000 personnes sont sans domicile fixe",
+     "url": "https://www.santementale.fr/2026/12/343-000-personnes-sont-sans-domicile-fixe/",
+     "gnews": "",
+     "resolu": true,
+     "source": "santementale.fr",
+     "published": "2026-12-14",
+     "summary": "Selon une enquête de la Drees et de l&#8217;Insee, au printemps 2025, 343 000 personnes, dont 110 000 mineurs, sont sans domicile en France métropolitaine. ... Lire la suite L’article 343 000 personnes sont sans domicile fixe est apparu en premier sur Santé Mentale .",
+     "feed": "sante-mentale",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u868ae6b9",
+     "title": "Santé mentale dans la Drôme : voici les six grandes priorités qui viennent d'être signées pour aider les patients",
+     "url": "https://actu.fr/societe/sante-mentale-dans-la-drome-voici-les-six-grandes-priorites-qui-viennent-d-etre-signees-pour-aider-les-patients_65175727.html",
+     "gnews": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRmV2aHg2aFZxSGF0OXRnb1ZUYmhlZi1pRnZTZUFwNHZjVnE0c2l4MGRoY3Z2N3pwT2x4YTlmZVhnNzNfdTZuY2dCR0xZT2FwaGtocnJWdUFTZjRhRU96ZUUwNUtZVlB2Z0NxdTkySXpraWNOUXB0NlktNnpOaUZUY01BMFNRamF6MERsYkVlbFVhLVBLMXo5TWNjcG1FRmJwemVSaktSZmNyVnptQjQ3UHI1X1I3bDlNNFlvM0VNbEg5T2V0MGdBS3NwT2hIZVNoSFBlckw0eUpjOHo4Zk1KNVFVQQ?oc=5",
+     "resolu": true,
+     "source": "Actu.fr",
+     "published": "2026-12-14",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u3da00a67",
+     "title": "Une mini-forêt pour rafraîchir une Maison d’Accueil Spécialisée",
+     "url": "https://www.santementale.fr/2026/12/une-mini-foret-pour-rafraichir-une-maison-daccueil-specialisee/",
+     "gnews": "",
+     "resolu": true,
+     "source": "santementale.fr",
+     "published": "2026-12-14",
+     "summary": "La Maison d’accueil spécialisée (MAS) Le Hameau de la Pairette portée par l’EPSM de Vendée Georges Mazurelle, à La Roche-sur-Yon, accueille désormais une forêt de ... Lire la suite L’article Une mini-forêt pour rafraîchir une Maison d’Accueil Spécialisée est apparu en premier sur Santé Mentale .",
+     "feed": "sante-mentale",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "uc18ce475",
+     "title": "Les conditions d'exercice des directeurs hospitaliers pèsent plus que leur profil sur leur santé mentale",
+     "url": "https://www.aefinfo.fr/depeche/761530-les-conditions-dexercice-des-directeurs-hospitaliers-pesent-plus-que-leur-profil-sur-leur-sante-mentale",
+     "gnews": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNGd4UkRBb3I0WUNuU2RJX094cFV3LWR3bWNEMTFOeV9oZEJUbEE4VDc3d3J0S2dRbGcwNm53WUpnOWFvTDNoYkdVSmtROHQ5VjcyMHN2dTl3cFM1Nmd4NjlaMVo0dVMyN1Ftb1UxRjNqc21HWkhlTEtMOE05aEh6LW5Bc3pSUDhWam80ZmJkdksyc21McTJ2NHRLRzV0RlAyLU4tSUxLcmlmdG9ZMFlVREplYmY5VmZpUFBSNFV3OGthXzAxMi1Za2E2VFVTaEl6NzU1Q0hQOUM?oc=5",
+     "resolu": true,
+     "source": "AEF info",
+     "published": "2026-12-14",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u8ffb39c3",
+     "title": "Pédopsychiatrie : des « menus ados » élaborés avec les jeunes patients",
+     "url": "https://www.santementale.fr/2026/12/pedopsychiatrie-des-menus-ados-elabores-avec-les-jeunes-patients/",
+     "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONTJHY2dCWEs5WlNhYldPNUJSbmtHWDRfNjZsa0c4VWFhTzlJZkRFSFNEZDNoMlYyanE5N081cHVNUklPTFowaGY0dHgtVWc3M0txX1l2eHpiTWoyUUpGM25aNlpSczRBNzBfeHBxNG9GamNoamdGcmlHRmM0T21pQUtneGpfeGd1Z3pfdy1jcHJzcldobHAtQlEwV1Y0SFJwVjJV?oc=5",
+     "resolu": true,
+     "source": "Santé Mentale",
+     "published": "2026-12-14",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u1b1e4674",
+     "title": "Dre Suzanne Filion remet 16 000 $ à l’HGH pour soutenir les services de santé mentale",
+     "url": "https://le-regional.ca/2026/12/14/dre-suzanne-filion-remet-16-000-a-lhgh-pour-soutenir-les-services-de-sante-mentale/",
+     "gnews": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRjg0blQ0VWdFUnNmcWJ5VXZINm1hMUVjaUhjenBTZEdoMzFUYm9waWZYYWlJOFk0N0ZsRlBDUE5ISlVTNWhWcGFhSEsycmxrNmpPejBSOVNKZkNSdVE1VFBaaC1pZFIyMzgwTFZSc3ZCRkhZWlBnc2xvWTJ6bzVsMnFyUVQzY0VHWTFMa0ctcDlmZFI3RmRVZmYwb25HY3ROUC1HR0tZNjZJUGZ6d3VzTVQ1Ri1kUktR?oc=5",
+     "resolu": true,
+     "source": "Le Régional",
+     "published": "2026-12-14",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "ubcab4725",
+     "title": "Santé mentale : dans le Sud-Corse, des réseaux pour mieux informer, orienter et accompagner les habitants",
+     "url": "https://www.corsematin.com/article/sante/13567571141689/sante-mentale-dans-le-sud-corse-des-reseaux-pour-mieux-informer-orienter-et-accompagner-les-habitants",
+     "gnews": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdUNNR3RUMTRVandDMHdrdy1hQU95QzQ5Sk83Y0xFamZRSFdxbnFjQTFjODEyMHVxM1YzU0lRanc0N3FRQkEzekM2NHg2aDc1SnpFdkZ3enpESWxpYUpZMF9oR0xpQUZXcjdxc0VTY3hJRXhFRlY4UkVuR3d3dVozNlJvUWRqQXhDTE1aRS1oVFljdHFSa1ZUVTdiOHdDUzg3QWxTeWR3OVF6NVk3YVhUdERYWHVGN3RGeGtIYU50bEx0dllrbzJXNEpnZ0xBM0VCQmN2b3hvQ01mWm54MHZJQmRKTXBMUXVIUXduXzVR?oc=5",
+     "resolu": true,
+     "source": "Corse Matin",
+     "published": "2026-12-14",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u803f6707",
+     "title": "Adolescents, réseaux sociaux et santé mentale: la théorie du smartphone nocif remise en question",
+     "url": "https://www.levif.be/societe/sante/adolescents-reseaux-sociaux-et-sante-mentale-la-theorie-du-smartphone-nocif-remise-en-question/",
+     "gnews": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdFZHWktSck9wUVVxSU4yTnkxVURqZlcwMlRHYkQzYmMwSzRrVktaWVpzQ1E4SkFVLUkzWTI4VlJVaTJnbjZXYTBLb1Vqczg3RVE3WXh2bWE5enE5clVpWjgxTWdlTUczU05WUFRiam5GWHBvNXh5c3NvQ1R4aWk5OGxqVEtVcjVBcWVjOUJEQ3EzdThUV19YRmZ4dHdqaFNqRDk2SVNLcjFxQlFoSXFkUC12azEzbHpSVVRyNGhuemE5UkliNWN0R05B?oc=5",
+     "resolu": true,
+     "source": "Le Vif",
+     "published": "2026-12-14",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u9478179c",
+     "title": "Laurent Michaud prend la tête du Service de psychiatrie de liaison du CHUV",
+     "url": "https://www.medinside.ch/fr/laurent-michaud-prend-la-tete-du-service-de-psychiatrie-de-liaison-du-chuv-20261214",
+     "gnews": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVWJQdVRiT212UFdLME9JRU1KZ1lsUkJYeHZfTnJSYzMzZXRxRDZXRmxLRDk3TkFzRm1GTWdBM003U0lIczJOdXhvQVRESjU1OHVZR053NkFRcnU5TkdqckVMNTlWcmRFbWZwWWRuQWJPZlRyYV9sNzJUb3NRVmc4akFET2Q5SFM3TGFleFE3ZGY3ZVpYNXZlelNqZ2dHZFFzOUdEaWhxR0xUMnYzV0doTA?oc=5",
+     "resolu": true,
+     "source": "Medinside",
+     "published": "2026-12-14",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u63cc82c8",
+     "title": "Santé mentale des joueurs d’e-sport : une étude révèle de fortes vulnérabilités",
+     "url": "https://www.lesoir.be/788296/article/2026-12-13/sante-mentale-des-joueurs-de-sport-une-etude-revele-de-fortes-vulnerabilites",
+     "gnews": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZEhNUnJraDVLM2lFekxXVTFRZjRBNGxfMUZTdHVZbzc4alczcHEta1V2NDF3TmFCVjRvQ3ptUGlVNG9HZFVPNlVWSVg0bkFCWXVhYWU1UnZKQ2RkYjJYZG5uaVNEQTZtYmdidGxOUEMtZmtfbWduWEd5RFJRUVZYa3kxQ3pXVUo1ajF3b0I1VzVCbVFmTmpuTGM3WG4zOHFOS01xWi1tajkwWmxYVHFOX2w3TXZDd1dhdTItZU41a2xPZw?oc=5",
+     "resolu": true,
+     "source": "Le Soir",
+     "published": "2026-12-13",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u975da3e8",
+     "title": "From Stigma to Support: Changing the Conversations on Mental Health",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBoT3NyaWdiZ05aN3Q2TnpWd3dZNjJ1dWE1YmRMYl9tc2VqbHN6MjZqeWZYM0pXWHR5Ui1CUUQ0X0M4UQ?oc=5",
+     "gnews": "",
+     "resolu": false,
+     "source": "YouTube",
+     "published": "2026-12-10",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u521e7745",
+     "title": "Selon une enquête, créer de nouvelles relations dès la rentrée pourrait protéger la santé mentale des jeunes",
+     "url": "https://www.psychologies.com/moi/moi-et-les-autres-moi/amitie/creer-de-nouvelles-relations-des-la-rentree-pourrait-proteger-la-sante-mentale-des-jeunes-639292",
+     "gnews": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVmpuVDhkaS1NVDhOMjdzWHEwUVpUOXJYRWtiUjZkbUt3dVRCMzBHWk1tX2NGRm5aUFhvcHQwWnZfRnBJWHdTVDBkQXVYMUw0VS1QYXZ6S3M1R202cmtDdjlYTXpXZTE1SHZqXzVKRFFrWmZsZ1J4SXlmWDVqMjgxQmVrNjRIRmFMNjliczFBTTRycV9CLXNHbmszeE9iZ1NlX3ZPWXFncWViMFpObG5Ca0dxc2RIM2poQVA1UmQ3U3JmVFg2OUNwUnFJMlhzd2k5WTRZRHJKbUlFdE5YaEtXaXhhUXNrMDNKTUpxeFZyVQ?oc=5",
+     "resolu": true,
+     "source": "Psychologies.com",
+     "published": "2026-12-09",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-nationale"
+    }
+   ],
+   "collecte": "2026-12-14T21:25:12+00:00",
+   "sources": [
+    {
+     "cle": "politiques-soins",
+     "etat": "ok",
+     "retenus": 26
+    },
+    {
+     "cle": "stigmatisation",
+     "etat": "ok",
+     "retenus": 12
+    },
+    {
+     "cle": "droits-contrainte",
+     "etat": "ok",
+     "retenus": 3
+    },
+    {
+     "cle": "pair-aidance",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "societe",
+     "etat": "ok",
+     "retenus": 30
+    },
+    {
+     "cle": "communication",
+     "etat": "ok",
+     "retenus": 13
+    },
+    {
+     "cle": "culture",
+     "etat": "ok",
+     "retenus": 18
+    },
+    {
+     "cle": "international",
+     "etat": "ok",
+     "retenus": 11
+    },
+    {
+     "cle": "sante-mentale",
+     "etat": "ok",
+     "retenus": 8
+    },
+    {
+     "cle": "the-conversation-fr",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "le-monde-sante",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "guardian-mental-health",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "nyt-health",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "stat-news",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "science-daily",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-digital",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "elf-participation",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "elf-suicide",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "spf",
+     "etat": "ok",
+     "retenus": 13
+    }
+   ]
+  },
   {
    "date": "2026-12-13",
    "items": [
