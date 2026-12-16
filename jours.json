@@ -1,9 +1,316 @@
 {
- "maj": "2026-12-14T21:25:12+00:00",
- "jours_couverts": 51,
- "total": 1173,
+ "maj": "2026-12-16T00:38:28+00:00",
+ "jours_couverts": 52,
+ "total": 1190,
  "liens_non_resolus": 2,
  "jours": [
+  {
+   "date": "2026-12-16",
+   "items": [
+    {
+     "id": "ue3d4d057",
+     "title": "Les services de santé mentale sont menacés",
+     "url": "https://www.lesoir.be/788668/article/2026-12-15/les-services-de-sante-mentale-sont-menaces",
+     "gnews": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWW1vblE2bE9NSUJfTnBRUmlnT1NWNFVSZURncjZnR1Q1S05CS3Uzay1NSTNlR3FTbTNaZEMyYnpLVGNOS29DVjZnMXlVVG1iRm44RDJHYkdkbDc4alBKMkM1ZlpveEpxNlE5cUw2N0pHUEU1NW1jNl9BY291Nm5yMmZFeS1hTVEtcU90VzRxWVZjTTRZ?oc=5",
+     "resolu": true,
+     "source": "Le Soir",
+     "published": "2026-12-15",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u1bb034df",
+     "title": "Opération coeur à coeur en soutien à la santé mentale des jeunes",
+     "url": "https://www.rts.ch/play/tv/19h30/video/operation-coeur-a-coeur-en-soutien-a-la-sante-mentale-des-jeunes?urn",
+     "gnews": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOS3Blc0t4bmlnUjE0Wk84enRvUlRPb09pby1RTVE4UGhsOUFmN1dxZnRlbnNBQTVYeHh2ZExReGk1emVjX1NIbHhDQUp0TGt3ejNoUmg4UjdKSHBiUVdnMkhibWRXdmtPQ0UzTTZBVmtzZm5yZ1dTZ1N3b3NkaGNEa0pJY3JVSmQzWUpvaEpVLVA5UDIxcV9OTFc5Nkx5LUR6ckwyUGRTVzJhc2g1ay05eFdSUGJfdktyTHVNdkI3dXc1NFJxQ21lVDREQnoxeGVxcnRDTi1MUkpyN0tPcDdpbG9vY3BYYTJ5Zkx6Z05ZRQ?oc=5",
+     "resolu": true,
+     "source": "rts.ch",
+     "published": "2026-12-15",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u10f82cef",
+     "title": "Témoignage : \"Bipolaire, je vis un enfer\"",
+     "url": "https://www.marieclaire.fr/sante/sante-mentale/bipolarite-enfer-20254-01a26d85-cf14-7a1a-8ff1-af0b2aada524",
+     "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWUV5NVNNUGhPdTRBOFlDbTAtWUFZN2R5dlVtcjNvdW9YZmNBSk4zZ0l5NzRNSTI2NmxCVFE2a1FtckViTnZNRjRsZTRXR3pzMG1JU0F0Y2l1eXhmVFNmNzZzQTdPYXIwQXBBZlRwWmozMkN1OFNvVFI5ZUtZVWhRSW40eVB1STk4OUEydlVpMXN4NlNsM0lVdWp2bU9KTFVEc1FVbnR3Zkhudw?oc=5",
+     "resolu": true,
+     "source": "Marie Claire",
+     "published": "2026-12-15",
+     "summary": "",
+     "feed": "communication",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u2cddd65e",
+     "title": "Soutenir la santé mentale des jeunes dans nos collectivités en cette période des Fêtes",
+     "url": "https://mcmillan.ca/fr/actualites/soutenir-la-sante-mentale-des-jeunes-dans-nos-collectivites-en-cette-periode-des-fetes/",
+     "gnews": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS1JHMEFQajUyY2djWnYzU09vdGtndnVOZDc1R1RvN0w0RXdFV1JUcmV0aXV2T0NDWU1uWFYydjdYNlgzdDZBek5fVEh5cjBLRUlpajRBWHhYU1IyaUdUZzI1LXJWSURFYVNkSHV0UjRHbURZUU9TSzVXVGtMS2dUZHYzb3dxVmZGNkhNU0ZnaGdxYnhPR2pVSnd6UnFDLU1oYjZJZ2dzQl9YX3E2TkxJbVlHdWF4eWtMWmFmcGhR?oc=5",
+     "resolu": true,
+     "source": "McMillan LLP",
+     "published": "2026-12-15",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "ub944761b",
+     "title": "Au CMP, l’IA s’invite en entretien infirmier",
+     "url": "https://www.santementale.fr/2026/12/au-cmp-lia-sinvite-en-entretien-infirmier/",
+     "gnews": "",
+     "resolu": true,
+     "source": "santementale.fr",
+     "published": "2026-12-15",
+     "summary": "Face à une charge de travail croissante au CMP pour adultes d&#8217;Arles, Fabien Carayol, infirmier, a intégré L&#8217;intelligence artificielle à ses entretiens. Retour d&#8217;expérience sur ... Lire la suite L’article Au CMP, l’IA s’invite en entretien infirmier est apparu en premier sur Santé Mentale .",
+     "feed": "sante-mentale",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u8fb11efc",
+     "title": "Droits des âgés : des discriminations persistantes !",
+     "url": "https://www.santementale.fr/2026/12/droits-des-ages-des-discriminations-persistantes/",
+     "gnews": "",
+     "resolu": true,
+     "source": "santementale.fr",
+     "published": "2026-12-15",
+     "summary": "Dans un avis publié au Journal officiel le 13 décembre, la Commission nationale consultative des droits de l&#8217;homme (CNCDH) dénonce la banalisation des stéréotypes liés ... Lire la suite L’article Droits des âgés : des discriminations persistantes ! est apparu en premier sur Santé Mentale .",
+     "feed": "sante-mentale",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "ue72f8962",
+     "title": "Assistant public d’IA en santé : le rapport de cadrage est remis, les travaux sont lancés",
+     "url": "https://www.santementale.fr/2026/12/assistant-public-dia-en-sante-le-rapport-de-cadrage-est-remis-les-travaux-sont-lances/",
+     "gnews": "",
+     "resolu": true,
+     "source": "santementale.fr",
+     "published": "2026-12-15",
+     "summary": "Stéphanie Rist, ministre de la Santé, des Familles, de l’Autonomie et des Personnes handicapées, a reçu le rapport de la mission de cadrage sur l’assistant ... Lire la suite L’article Assistant public d’IA en santé : le rapport de cadrage est remis, les travaux sont lancés est apparu en premier sur Santé Mentale .",
+     "feed": "sante-mentale",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "ub5fda552",
+     "title": "\"Je me sentais seul, sans aide, sans rien\" : un champion du monde 2018 reproche le manque de soutien de son ancien club pendant sa dépression et évoque une rencontre qui l’a \"libéré\"",
+     "url": "https://www.ladepeche.fr/2026/12/15/je-me-sentais-seul-sans-aide-sans-rien-un-champion-du-monde-2018-reproche-le-manque-de-soutien-de-son-ancien-club-pendant-sa-depression-et-evoque-une-13704294.php",
+     "gnews": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOLXg4Z2dneEZQalAxV0xieVdnWnFMWTNtTmE1UWdaeXJjMlh1UlhQQmpqcG1kRmE2aUctMjZmUlZQV1kxWm5iUkg5X25rR1haUWRTZjRaUmtxUU15WFl4NHdOd3I0M0J1TDF1aEhWZEFvNC1JSDd1Q1dhMFN5Z0JWb0NKV01wWjdfQ2tPUjVsWE9MbWJTdzNRMFlqeWJRQU43QnY0U3J4ek9aNF8zV1lvZ1RacVBMdEdYSVVnNFRMeV9OZGFVNW1LZUFkQnk5ZDFQcldYNksyQ2xlc0ZOcF9vMXF4RXVXZGt1aWZ3cmFkVUowMFJITUtjdDdtVy1DaHRZUkxjVmVYYjRZMVBxaUdua3F6NlNkNElBZENPUGt1MDQ3RGZI?oc=5",
+     "resolu": true,
+     "source": "ladepeche.fr",
+     "published": "2026-12-15",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u9ab5bd40",
+     "title": "Santé mentale : un café rencontres à La Seyne le 18 décembre",
+     "url": "https://presseagence.fr/la-seyne-sur-mer-sante-mentale-un-cafe-rencontres-pour-briser-la-solitude-le-18-decembre/",
+     "gnews": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVTFuVl81RDdQbXFJSjUza25MZjB0dHByemh0ZmNuMkNQUV9iQ3JOUU54bUJoNHZQM2p0QmtvcmNHb1J3ZTdkd1QxLUtpWklHWGRlSXFCTVNCUWdWVmlneHRDY1BIUzRfVUEweE9WWC1JS3VWTGJBVjBKVWJSSExQM1h6Q1ozdHBCZWJtVkZLZThDTFJ3S0g3T1JsSG5WWklhTm9CZksxUmM4NDl2TTlYX04xQQ?oc=5",
+     "resolu": true,
+     "source": "Presse Agence",
+     "published": "2026-12-15",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u23058f43",
+     "title": "À Limoges, des élèves infirmières lancent une étude sur l'impact des soirées étudiantes sur la santé mentale",
+     "url": "https://www.ici.fr/emissions/l-info-d-ici-ici-limousin/limoges-des-etudiantes-infirmieres-lancent-un-questionnaire-sur-le-lien-entre-sante-mentale-et-soirees-etudiantes-4036297",
+     "gnews": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQTFFrTDB3cjVhV1hoVlFlVEZSeWpNVnFScWNrdDlHNThfOFF6anZMZjJQOFlKak9xYkRicklXM2d1ZnEwMlVJV21aNEkzTkNxVkZ1UmIxM1BjZld4Vkw1c3hSME9mTXNvMFJ0VVc5T2o0MHdpdHQ5enhlRDZzYWRnS1NrVkRaeUl0Y2ltM29WT3JweHBmMHRrYTRXRm5lYU9jRHk1M2VLYV9GMWVvTHFDZ2ZWR3NUNF96bDRlbHlPalljbHA4eXM3NHc3NmRNeGRHMDdTSFN2Wjg1eUdLY29heTA0UVh1cUhoSzFQWlZIOE0xUDBMVmlzNG9SMFJDZEU5dDl1S3g4aw?oc=5",
+     "resolu": true,
+     "source": "ici.fr",
+     "published": "2026-12-15",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "uad236877",
+     "title": "« Ils se sont brouillés depuis de nombreuses années » : la chanteuse Cher ne veut plus être la tutrice de son fils interné en psychiatrie",
+     "url": "https://www.leparisien.fr/culture-loisirs/musique/ils-se-sont-brouilles-depuis-de-nombreuses-annees-la-chanteuse-cher-ne-veut-plus-etre-la-tutrice-de-son-fils-interne-en-psychiatrie-14-12-2026-BTS55MWVPNAJXMC6ET4QMS2VDM.php",
+     "gnews": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOazhUNnhNNHBaSEYzaEY2all2SjNURVNuNnNYT0xlajVNeUMxbkRYcGNyb09RbUNGX1AteEQyU0d3NjdnQ1ZudFdnUmMwYW5XZXhJNkpuNnRrdzQ4LWwzTmMzY1B2RkcteUxmRzRDbUpUZ3M3WERBeHJLVFl3cEc3ZU5lRDcxci1kLUF1S1hUVnVNSmJsS1NVMm05cFFIeVFrVkRxczVxV0dNdGFiTUc2c3hQVUw4QVlVTEhlUUxHNmNRem96WjhvWHYxa1pZRUlqVFZWMHhGS0tqbUxyYkNtU0FWUjVyUmVOckQ3TnNTV3k0aWZNMlV5bXNZQUZWaUNsWUZScW5mX1dVRm9heERINzZNcTI4b01JZ0Q5YkliSVF6eXYxbTkzRGNKSHRiSUxVWjVtcDZYQkVLVE5xRjhndXZVb1RqZw?oc=5",
+     "resolu": true,
+     "source": "Le Parisien",
+     "published": "2026-12-14",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u33970281",
+     "title": "\"J'ai pensé à me suicider\" : cette chroniqueuse de Cyril Hanouna sans tabou sur ses idées noires, \"J'étais en dépression profonde\"",
+     "url": "https://www.melty.fr/people/jai-pense-a-me-suicider-cette-chroniqueuse-de-cyril-hanouna-sans-tabou-sur-ses-idees-noires-jetais-en-depression-profonde-2369060.html",
+     "gnews": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWlMxam9UV0p0V3RoclREMDA0WnNSR2tXYTN2TnhEdTlOVXJFRE9tWEllbzBGLXAwZWcyOGRCVnhPck5Xdy1ta3JUUDFwTXg0TDFLV1NxTVlqWm04UG9qdXZVc0VWYzZEZGloWGNjWWVFdnhSUVYxelFqbTJaeFd0c1NNZEg5UkVhd3FNT09XTjZjTWd3M0xySjdXWHFEVXFEa0huTWQtSVBUR2kxamdMc3ZvMlBxMC1VRTR4dFNqM3lodHRTaUMtNlFYd1BoZDVEd1FQai1oNUs3SE0wMzYzbkJwSmc2Y0RXQUFsQ2xyVUQ2cWM4?oc=5",
+     "resolu": true,
+     "source": "melty.fr",
+     "published": "2026-12-13",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u1d120254",
+     "title": "Les personnes qui ont du mal à se séparer de leurs objets ne sont pas forcément désordonnées : un psychologue nous éclaire sur leur rapport affectif aux possessions",
+     "url": "https://www.psychologies.com/Moi/Problemes-psy/personnes-se-separer-leurs-objets-forcement-desordonnees-psychologue-eclaire-rapport-affectif-possessions-140806",
+     "gnews": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVWR5QkxtNW5oWVpNYUdXc0RRMEpQYzFwUFd4WWdFLW5hUUs3SmFHbHRfZndhWktrWDhXV2FlckYwQ1NES1JpeEVVQlhuRlBWRkRZbWJpdFktMFNlRGZSbUluaXhlRktreW1rWnlaUEdjd05wZmtWelFVVUNhaGdHbDhRQk1CaTBIZV9adno2RmtkcXR3NmZ1ZkhFeGNFdXA3ZjhnSXRzeWJHVl9CNWx5M0VIVUpGVXVIOXpSbE40VXZLN3BrNndpV1U0OGV5OGU1VXNYYnItdUl4aVdvQzRjZGg3aGJvLVp4bnI5cjRQMDk?oc=5",
+     "resolu": true,
+     "source": "Psychologies.com",
+     "published": "2026-12-12",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u1f52a861",
+     "title": "Saint-Étienne. La santé mentale, cause commune de trois établissements scolaires jésuites",
+     "url": "https://www.leprogres.fr/education/2026/12/12/la-sante-mentale-cause-commune-de-trois-etablissements-scolaires-jesuites",
+     "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdHNaSTFLYjl1SktKOXFkbDVXcG5YTVpSTEJjdzBxOTNnclNlUXBOenFqandmRE9QckxNOTNLbXMxektJTE1zS3F2Ml8xbTJFcE9SWTduY2FrN0NlVUpvanJjSzhtU1NQeGxqWlRTT2VtUGRwUFctV0NIZExwMFo1VDNHSk1SSVZPT1VIeFZLZmIzdWVCRzAzd1NYZGxSUUxza0wyYlo3WnN6Ri00MWYyTlU3Tk1BRWxLc0VJ?oc=5",
+     "resolu": true,
+     "source": "Le Progrès",
+     "published": "2026-12-12",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u32df7d7a",
+     "title": "Santé. Le CHU a collecté plusieurs dizaines de milliers d'euros au profit de la santé mentale",
+     "url": "https://www.bienpublic.com/sante/2026/12/11/le-chu-a-collecte-plusieurs-dizaines-de-milliers-d-euros-au-profit-de-la-sante-mentale",
+     "gnews": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObldzMjdrdThfWklpU2FqZlFISFdfRUdENkJxa3ozUHdvWjI5dDdkZ3lZbDdNMXcxV1NHNVdNNHJJTmhrcjFDUThnY2tETzc2ZlgtTHdwZnpMYmZKa0E5Z0VJN0R3VzM5b0tBVXBMUDQtRk5kQUU4TllKRTlyUWhicFBQcGtmVDI2Ui1DbDZOZThQMmg3aXpIdlphbzJCMkNOTnVqWjFMYVh3TTEtUmlXcmNySXAyREcwcXYxZzE0Q2NtMHgxWVhkM2Vn?oc=5",
+     "resolu": true,
+     "source": "Le Bien Public",
+     "published": "2026-12-11",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u2c42600d",
+     "title": "Montfort-sur-Meu. Une soirée de cinéma pour parler autrement de santé mentale",
+     "url": "https://www.ouest-france.fr/bretagne/montfort-sur-meu-35160/montfort-sur-meu-une-soiree-de-cinema-pour-parler-autrement-de-sante-mentale-45d8329b-63a1-4676-bf67-32b5b0f5f72e",
+     "gnews": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNWnlkdmNXSFoyOUxtdVM0VlVPTVNjYjRqSDZ4dUdsSk41WmFGYUhiMThXNWFfRWo4R0x1YktBajF5R2lPWHNxZGVkaHJzUXJMRVVZRU9meHhfM0tBTXlQbXJ1SVdGOWlfSjE4ZHlYcmhzU28wREN0ZTJkR3YxSVI4aFBQM1lHakNkTzFyNzJncDhGTUdzeE5HRVlWdWhJWnktNzFNNzFJdm53VF9nY0RpWnR3Ml9BNHlYTnViZEVMYVhEN25rVUxyeURFMnRWQVNqUVpPeUpPcTZ6cDdSQXZnUUQyenktUEJZMmtoUEJ4ZVFuLUdfSmkxSnFwTUkta3VuMEE4?oc=5",
+     "resolu": true,
+     "source": "Ouest-France",
+     "published": "2026-12-11",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "uaf92aebc",
+     "title": "Santé mentale des jeunes : à Helsinki, les écoles secondaires misent sur la 'pédagogie de l'espoir'",
+     "url": "https://www.rtbf.be/article/sante-mentale-des-jeunes-a-helsinki-les-ecoles-secondaires-misent-sur-la-pedagogie-de-l-espoir-11826289",
+     "gnews": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd2VMVzc0ODVwb1dORmJ6RWMxX0Q0WFl4bGdHdjU5VFNPakdGMkhXdnNtVkVkUVEtczQ5SHBaRUZacVJKb0c0RERMeG1ENkdZd1Y2dS02LWl6MUJocDJQRFcyelNvOFpCT25tSHlyQjY2WWd1aXVCaUZJZGVfbFVDTnVncG5jU05iaU00eHJmTWRvWElncjBrbG5uQlNCUzdDeDJfSklEbUFxbDFSckptUnBqWjdNNFdlc180S011VGZZclI1UXpNNHdnTQ?oc=5",
+     "resolu": true,
+     "source": "RTBF",
+     "published": "2026-12-10",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-etrangere"
+    }
+   ],
+   "collecte": "2026-12-16T00:38:28+00:00",
+   "sources": [
+    {
+     "cle": "politiques-soins",
+     "etat": "ok",
+     "retenus": 29
+    },
+    {
+     "cle": "stigmatisation",
+     "etat": "ok",
+     "retenus": 11
+    },
+    {
+     "cle": "droits-contrainte",
+     "etat": "ok",
+     "retenus": 4
+    },
+    {
+     "cle": "pair-aidance",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "societe",
+     "etat": "ok",
+     "retenus": 30
+    },
+    {
+     "cle": "communication",
+     "etat": "ok",
+     "retenus": 12
+    },
+    {
+     "cle": "culture",
+     "etat": "ok",
+     "retenus": 15
+    },
+    {
+     "cle": "international",
+     "etat": "ok",
+     "retenus": 8
+    },
+    {
+     "cle": "sante-mentale",
+     "etat": "ok",
+     "retenus": 9
+    },
+    {
+     "cle": "the-conversation-fr",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "le-monde-sante",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "guardian-mental-health",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "nyt-health",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "stat-news",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "science-daily",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-digital",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "elf-participation",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "elf-suicide",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "spf",
+     "etat": "ok",
+     "retenus": 12
+    }
+   ]
+  },
   {
    "date": "2026-12-14",
    "items": [
