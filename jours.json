@@ -1,9 +1,316 @@
 {
- "maj": "2026-12-16T15:33:55+00:00",
- "jours_couverts": 52,
- "total": 1202,
+ "maj": "2026-12-17T11:10:50+00:00",
+ "jours_couverts": 53,
+ "total": 1219,
  "liens_non_resolus": 2,
  "jours": [
+  {
+   "date": "2026-12-17",
+   "items": [
+    {
+     "id": "u7122b4e2",
+     "title": "Priorité santé - Jeunes migrants : comment prendre soin de leur santé mentale ?",
+     "url": "https://www.rfi.fr/fr/podcasts/priorit%C3%A9-sant%C3%A9/20261217-jeunes-migrants-comment-prendre-soin-de-leur-sant%C3%A9-mentale",
+     "gnews": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNk92bllDMkdnWTVONTFSTWhPb3lJQlBndVN4NWhxMWN4OS1ZQXZiNWlBRmVwb3FPaF8wU21DMnZSMTgxNjVxYUtVTzBsOGVmRmVoVTdLbVRKRGozS0dURXZVWG9sYlRhUFlXa2YwMDFCTFJnRzZNSzV0cFVnVlNwX1dmMVdudEdubFRYSzFPbHZ3ZVhXdFY5UEZqa285R0ZRSHFBNFJpSUdOeDM2YkZZam1PeGU2Sk1URkYxVXZQd0hYRkdPd2ln?oc=5",
+     "resolu": true,
+     "source": "RFI",
+     "published": "2026-12-17",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u37ea2c17",
+     "title": "\"Pauvres fous !\" : une matinée pour sensibiliser à la santé mentale et la précarité",
+     "url": "https://www.telesambre.be/info/societe/pauvres-fous-une-matinee-pour-sensibiliser-la-sante-mentale-et-la-precarite/84830",
+     "gnews": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOWV2NEVLa09fRzhSWnI1SWlJVHBNMmdYejQ4OUhqSkVZR2gtZVlCZEpVWUZrVVlmVG5DVzRvTFNHOEZhdXJWOW15cjhpUXRiQk5QWU51cUNoaDNBT3Jha3h6cWVNaHd4b1R1aVhrSVlVVTBvWXRsNHJTeWlRVmNGNUg2Q3pfaDZPRmNhYXRzUjdtT0ZBZXB6ek1UYm9xa0dBN3FBNk5OclJEcE5ySUQ1SUJMZ1JSQzJRX0hSdw?oc=5",
+     "resolu": true,
+     "source": "Télésambre",
+     "published": "2026-12-17",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u6f5c2c9f",
+     "title": "Rhône. Grève à l’hôpital de jour AddiPsy à la suite d’une rupture de contrat",
+     "url": "https://www.leprogres.fr/sante/2026/12/17/greve-a-l-hopital-de-jour-addipsy-a-la-suite-d-une-rupture-de-contrat",
+     "gnews": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVVpOVFRreHlYdU9ZN0dOU1BDUWg5STh0dVMtR3R6SC1qZEwzVFdkMmpjOWJiRFJScU9LQk94eHh4ZkU4MEJSUWhxZ0VCRVVqTFh2QTM1ODNhVXRZOHJ6bkIzYlp4OV9lR1Q2eXNLQmMxQ0RLZzVHdW1vc0piREtrR3hTNEpHTDFCU2hpdVVkUkQwNEYydklVZDZwN0d0bUtJV3N6UG91ZS1ZLUJ5XzJLdA?oc=5",
+     "resolu": true,
+     "source": "Le Progrès",
+     "published": "2026-12-17",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u9a97ba57",
+     "title": "Il raconte la mort de Roxanne pour éviter d’autres drames en psychiatrie",
+     "url": "https://www.latribune.ca/actualites/sante/2026/12/17/il-raconte-la-mort-de-roxanne-pour-eviter-dautres-drames-en-psychiatrie-HO5FOL6MGVANXHH45T24GFXKC4/",
+     "gnews": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNT0Izc3RWZkozR0ZwMFhLbVJKSklvWUxJOVE4THBUTTNWQ0hRS3pfSXhveFVDNGE5ZVNaU0JNcDJaYlNYTGlNVkVUeGZOekxJQWFOQXZmWWs2dEdWVGhKbHVYWHBEdmtrUjlMOUNGdU5DSGdsY191N1FVRVh4SmFnblZPNl9LUGxiem90UnhiY2N6ZXNwbW03c3FvLXcxMzdDdDBHQkEtV01KUXVwel9mRHlpS3FLSmxPTmR0MGtRdTlkdlhjT2NVaTV5ZnpTTzhFNURyNnlGbDQ3dV9KWkV2YmptdVBjVVU?oc=5",
+     "resolu": true,
+     "source": "La Tribune",
+     "published": "2026-12-17",
+     "summary": "",
+     "feed": "communication",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u5dcbdff4",
+     "title": "SARA BAREILLES TRANSFORME LA TOURNÉE EN UNE INITIATIVE DE SOUTIEN À LA SANTÉ MENTALE ET FAIT UN DON DE 1 MILLION DE DOLLARS US",
+     "url": "https://versionstandard.fr/2026/12/17/sara-bareilles-transforme-la-tournee-en-une-initiative-de-soutien-a-la-sante-mentale-et-fait-un-don-de-1-million-de-dollars-us/",
+     "gnews": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZlR5YjlKc2piQTlaaG11UlVDM254RVJVRUJ2M1FTd29fNDk3em13aEZrTVdVUzJtdjNqUjFoRVdnUjl3STY5RThCTTBhX2VPWHlmQzhwOTFlZjE1cHpnMUpBelNLaXlQSS1vSEd1S0haSUZsc2xzN0UzQnFxRUh2WmtFTWRMX29LTk0tSk9uVjYxSEdId2k2VE53RW9KTjFIWEhTVFVuZ1pzbjYteEhzb1M1SEsyd3NrT3hJeWlSang3X2hiZmNCcHczc2JGcHhQU2lvVVVtMVo0ak9vZVUtcjhBTHhNNkFXUDdTU0JWUE1zOEt4MGJGdw?oc=5",
+     "resolu": true,
+     "source": "Version Standard",
+     "published": "2026-12-17",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u341dee13",
+     "title": "\"J'irais voir un professionnel de santé si c’est nécessaire\" : Shana Mendes, Miss France 2027, libère la parole sur la santé mentale et adresse un message fort aux jeunes - exclu",
+     "url": "https://www.femmeactuelle.fr/actu/news-actu/j-irais-voir-un-professionnel-de-sante-si-cest-necessaire-shana-mendes-miss-france-2027-libere-la-parole-sur-la-sante-mentale-et-adresse-un-message-fort-aux-jeunes-exclu-2214167",
+     "gnews": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOaW9rWnl1OWtMQndkSnZZc2dMaTc1OHFta2FuT0g5WE83YUp5OG9KckRLMjZPVkxWd0FOeGpJZ0dvTFRSNGNidl9GWTI1V01rNGFHc2plUGdzWnB6akg2N1lVNVUyRFVOckR6S3JrQ0t2aVZOMG0tbUdhVTFWaElaNkpzV0RsbFRYSnpkNDE3akdyLU15cDVVVTR2dFkzeF9YOFJBcDljRVZzbldBVVMxT0RySm9qdElEbmxyY1luRXQwWkVNUnBBT2ZpYlI4ZDVIRmZXdWFzUWR3S095X2E5VllTVk8zekR3clpRcWxSOFVmbEYyY2VXMURqZ1I3Y2hBRldOVzFSLWU5NXlzSTVaLVpyN1RBVEMzYjRueHRCWUt4MmpYY1RDdERwNXVjZ1A4cjh3bnJoRDhHd0dDdUx2dzBEdw?oc=5",
+     "resolu": true,
+     "source": "Femme Actuelle",
+     "published": "2026-12-17",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u8d597eb1",
+     "title": "La fermeture de l’unité de psychiatrie de l’Hôpital de Thetford annulée",
+     "url": "https://ici.radio-canada.ca/article/info/2307874/maintien-services-hospitalisation-psychiatrie-thetford-mines",
+     "gnews": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZUV3UDBCa0l4NzVyaHpIaHNlWFI3aDhFY2QzM0tkcFFxX3k1RjhmbXdEeWozSHpMdnBsd1VQdlhJNGZEN2dsVHliX1J5T25GSDdCUEJ6Zi0xZFRmVXZOT1JvNkx3U3ozZ2pzR0xjODVXR2QtczM2OHlDN1NZdDc2cmc4SHYtV2I2WmFQeXVZUFBHUmNNVHZBU2x0NlQ4andEanRfV3FvUEFfbFIzMmc?oc=5",
+     "resolu": true,
+     "source": "Radio-Canada",
+     "published": "2026-12-16",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u2a7a7001",
+     "title": "Les hospitalisations en psychiatrie seront maintenues à Thetford Mines",
+     "url": "https://www.courrierfrontenac.qc.ca/actualites/les-hospitalisations-en-psychiatrie-seront-maintenues-a-thetford-mines/",
+     "gnews": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRkhPLTJVWEl1ZG94UHl4TlJvTmRzQUNEWUVEbmRYcFNUOVZYN3pSbXZkM0ZaRjV3dFVGSUc4TjNJRGY5bmp0djVSQ0c5VC11aUpjcXM3OEFleUhvLUY2LWdkNnRQTV9FZEFoQ1RZTnJPaVh3YTRYSFBzY1pmdXhVakk1d0pyQVVoMVFvRTByUEpEd01fSFhiOEMtNXgyRkJ5dGJSTHctQkpwWURZMW5PRkFpQjRlUDgyckE?oc=5",
+     "resolu": true,
+     "source": "Courrier Frontenac",
+     "published": "2026-12-16",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u94093572",
+     "title": "Décès d’une femme en psychiatrie | À quand des changements dans les protocoles et mesures de contrôle?",
+     "url": "https://www.fm1077.ca/audio/822636/A-quand-des-changements-dans-les-protocoles-et-mesures-de-controle",
+     "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeXJuYlRNcGdRRENEdjR1Mm1ZcHI0Vjl0Q0xTTFFLanhydUJnRTFHNF81eEc0Qzc2d0RLV0VnNGJMSERiRE5hX1BOSGpPQzZxblVnOEtYNXNILVVvTnJWNDRIOTVyR0w5WUVDclZ3SGt5WHpJa21sbEgzU1ZfU3I5MmN0V250eDMyOWN5UUkwVFRXa25NXzh3X1VOaFc5SUo0dVE0?oc=5",
+     "resolu": true,
+     "source": "107.7 Estrie",
+     "published": "2026-12-16",
+     "summary": "",
+     "feed": "droits-contrainte",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u1834f8e7",
+     "title": "Consommations en soirée et santé mentale : participez à une enquête ! - Service de Santé Etudiante - SSE",
+     "url": "https://www.unilim.fr/sse/2026/12/16/consommations-en-soiree-et-sante-mentale-participez-a-une-enquete/",
+     "gnews": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNC1XTVlHcVVCaURGOVE0THZKWmpQdXNYWThqekJvZ0JXTGlsVGJOZExxTlVjeTQwLUU5SVlaMllUREo3a3FiLWpqS2twQ0pDQm55WjRUaFZXbkFackhPZ1BwQTFhSmJoTmpwQllpTGN1SXltNlNsb2pVamdzb05YRlp2bjJ5V3l0YnRnZDZ5N0dBVndEVjFOZVFKUC13Tlp4cm9HTFlB?oc=5",
+     "resolu": true,
+     "source": "Université de Limoges",
+     "published": "2026-12-16",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ubb8c3654",
+     "title": "Le Parlement réclame au Gouvernement une unité de santé mentale à Eivissa pour les Pityuses",
+     "url": "https://www.democrata.es/fr/illes-balears/le-parlement-reclame-au-gouvernement-une-unite-de-sante-mentale-a-eivissa-pour-les-pityuses/",
+     "gnews": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcEZsNVpERWVGMDN2S29CR2tVQWptejBwOExCMHJ4X3Zkd1BXYmI4TnFDOXlxeVp6MmVCVFVXWTVGeDBqWmJpSnNpc3VTTkRVVEppTi1La3hpX1lZVmRBYl9SMFR5cHBvNXdPemFIV1ZwQmVOdXhmRFMzOTRIZHNiTXRONmowZzR5LVdXSmEzSmM0Nko4X2hjZjdfazRic0NPQXF3R1ZTaEFVRDBZQy00UkU3Nmg1NUlrUkJMQ20tTDkwZjBLQ0tZZXNCVUJIcWvSAdQBQVVfeXFMTkRac0s3bk9jNm1MeFN4SzFJdVh1R3ZNWlV3WnI5dVJzMm53Y01hZlhZMUFmbDgtTUNDY2E2Tmx4R21lbTJCTkF1aUJLS1E2NDJqalA4TUVzaWZjRm50TnFDWkswY0txQ19tYS1RWmhUeVdvcnJ6QXdMSlNZa0tCV0JVZldPOHJMaHZaNEpySUpGZnl1OUxEczhiX2hwWEtXSDdyTFYwSjUwbzdtQXdoa0dLUkNKMFV0czhWcGVKRklROHJCWTdqWDcwR3lHanZYaTZVU3U?oc=5",
+     "resolu": true,
+     "source": "Demócrata",
+     "published": "2026-12-16",
+     "summary": "",
+     "feed": "communication",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u7e7cabf1",
+     "title": "Des titres marqueurs d'une époque en transition",
+     "url": "https://www.santepubliquefrance.fr/sante-mentale/article/des-titres-marqueurs-dune-epoque-en-transition",
+     "gnews": "",
+     "resolu": true,
+     "source": "santepubliquefrance.fr",
+     "published": "2026-12-16",
+     "summary": "Les articles publiés dans La Santé en action entre 2016 et 2026 illustrent l'évolution vers la place croissante accordée à la promotion de la santé en France. Des thématiques sont devenues aujourd'hui centrales, comme les 1 000 premiers jours de la vie de l'enfant ou la santé mentale. Les dossiers ont témoigné de l'éme…",
+     "feed": "spf",
+     "categorie": "institutions"
+    },
+    {
+     "id": "uf08520d8",
+     "title": "« Il y a un lien entre santé mentale et cadre de vie » [Interview]",
+     "url": "https://www.santepubliquefrance.fr/regions-et-territoires/ile-de-france/article/il-y-a-un-lien-entre-sante-mentale-et-cadre-de-vie-interview",
+     "gnews": "",
+     "resolu": true,
+     "source": "santepubliquefrance.fr",
+     "published": "2026-12-16",
+     "summary": "En Île-de-France, l'observatoire régional de santé (ORS) se distingue par son ancrage au sein de l'Institut Paris Région, qui lui permet de renforcer une approche très transversale de la santé. Par sa connaissance fine des réalités locales et du dynamisme partenarial, il participe à la mise à disposition de connaissanc…",
+     "feed": "spf",
+     "categorie": "institutions"
+    },
+    {
+     "id": "u4ba1cb97",
+     "title": "8 idées reçues sur la schizophrénie",
+     "url": "https://www.marieclaire.fr/sante/sante-mentale/idees-recues-schizophrenie-01a26ee6-0169-70ac-b094-c2629ada29f8",
+     "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX29QdU5VNlh4anJrSWFOcGhmWlBBbndCNHhhS2NmRWtkbFVFU3VYakR0dmxWWGpuYnhlVDIyTVhQZUtLWXZVeExpcWhiRXA2cFE2QzJxNE9KSVhGNUlwazZCOXphYWxXZG84SjIzbVIyNTJxUEo3dVkzeDAyeFZyZm4tS21oTUpMQmJNWFk1LVZfT01ONVlUaGpleHZqcFBxNHlJRGpQd21BcHFGVjJB?oc=5",
+     "resolu": true,
+     "source": "Marie Claire",
+     "published": "2026-12-15",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u37022c5",
+     "title": "Cinq employés suspendus après le décès d’une patiente en psychiatrie",
+     "url": "https://www.lavoixdelest.ca/actualites/sante/2026/12/15/une-patiente-decede-en-psychiatrie-a-lhotel-dieu-IDWESOO6KVFLHKS53WBOEYWCNE/",
+     "gnews": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPY2V3bmRyb0YxRlNvRWRDYTAzNTJERDV3OHBWMWVqSFNjTU5IMUNZWmI1ejdYb002WEJMQ21pUXZFRC1kRGdtTDVPV3dIdGtDejBGcWx5WW1FaW9qUTZ3VGNHSERJZE5VTG5BeGdnNDZiVEJHOE5hZXoyMnNiOHNFSGFHTE1sX1U2SkUtdDFhTnpKckJzamFUWXdxdVBWQ3R0WUdJcFJ0aTRqZDN4OHVZa2gtTjRXamlCaXR2Ty1KTG5SNHAwMHRQdUNXT3Y?oc=5",
+     "resolu": true,
+     "source": "La Voix de l'Est",
+     "published": "2026-12-15",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u6e4014f2",
+     "title": "Opération Cœur à Cœur à Neuchâtel pour la santé mentale des jeunes",
+     "url": "https://www.rts.ch/play/tv/12h45/video/operation-coeur-a-coeur-a-neuchatel-pour-la-sante-mentale-des-jeunes?urn",
+     "gnews": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbmJ5cU1EY0FFSXRSbWo3SHBVWjR4WWJmQlpMOVgyakljNXB2VmxtSXZMZ002OVluODA2cFdyT0FwUDlhUHFEMEsyRjlPWkZSV1lTWjZjalJiX3B4RHJJLUlnbnh5VXRsOW5wYVQ3S05WU1FGZEdWU0VHR3pPYTZFNFdoQURBOWp0UzJnN2hOZ0xtNTVmbzdteUxoaWlUbk9QZFpDMDl5bVMxb0hVWGJ5M2R4ZUwwM2EzcHl3aEUtV3p0dThJUzZrZFJTWFdjTUY4MDRvbGstc0NKNTN5WUdwbFFnWVFaRzQwYkJ6aEdSeExqTUV5?oc=5",
+     "resolu": true,
+     "source": "rts.ch",
+     "published": "2026-12-15",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u47321aa2",
+     "title": "Harcèlement scolaire, santé mentale, discriminations : la Maison des Jeunes de Comines-Warneton lance son podcast pour briser les tabous",
+     "url": "https://www.sudinfo.be/id1239430/article/2026-12-12/harcelement-scolaire-sante-mentale-discriminations-la-maison-des-jeunes-de",
+     "gnews": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPS2d5Um00Q0h4ZjFDUmdqOXdjQTk1OU5PNWVrXzJOa2d5Z2hGcHYxY1c0NEFPeWNYUGlNVThzWWpvSVVEMTZ4UW5jakpXU21ram1IQXJqYnRqSGdSS05IcXJfTGxpVUwySU1uYzBMSzNJd2lQdjAwYUZQdGc5eWNDeG9LalRuVDlvOF9pR2RLS25LUFQ0bEJRUkQwRWlLWjM3ZHRXUGVramlmRllnaUlwTjJab213X2syTm9Mb2NIWWRsZF9F?oc=5",
+     "resolu": true,
+     "source": "Sudinfo",
+     "published": "2026-12-12",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-etrangere"
+    }
+   ],
+   "collecte": "2026-12-17T11:10:50+00:00",
+   "sources": [
+    {
+     "cle": "politiques-soins",
+     "etat": "ok",
+     "retenus": 25
+    },
+    {
+     "cle": "stigmatisation",
+     "etat": "ok",
+     "retenus": 9
+    },
+    {
+     "cle": "droits-contrainte",
+     "etat": "ok",
+     "retenus": 4
+    },
+    {
+     "cle": "pair-aidance",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "societe",
+     "etat": "ok",
+     "retenus": 30
+    },
+    {
+     "cle": "communication",
+     "etat": "ok",
+     "retenus": 11
+    },
+    {
+     "cle": "culture",
+     "etat": "ok",
+     "retenus": 16
+    },
+    {
+     "cle": "international",
+     "etat": "ok",
+     "retenus": 6
+    },
+    {
+     "cle": "sante-mentale",
+     "etat": "ok",
+     "retenus": 9
+    },
+    {
+     "cle": "the-conversation-fr",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "le-monde-sante",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "guardian-mental-health",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "nyt-health",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "stat-news",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "science-daily",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-digital",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-participation",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-suicide",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "spf",
+     "etat": "ok",
+     "retenus": 14
+    }
+   ]
+  },
   {
    "date": "2026-12-16",
    "items": [
