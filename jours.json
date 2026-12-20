@@ -1,9 +1,148 @@
 {
- "maj": "2026-12-19T10:14:35+00:00",
- "jours_couverts": 55,
- "total": 1252,
+ "maj": "2026-12-20T10:19:43+00:00",
+ "jours_couverts": 56,
+ "total": 1255,
  "liens_non_resolus": 2,
  "jours": [
+  {
+   "date": "2026-12-20",
+   "items": [
+    {
+     "id": "udd0c9084",
+     "title": "Dépression Diane : le point météo",
+     "url": "https://www.tf1.fr/lci/la-matinale-618/videos/depression-diane-le-point-meteo_xt-20261220-2898.html",
+     "gnews": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZmo4bXdZVktVTGVFN2xRV3pkZWRBLTNyZERqN0VuUUszZm1oanMtR3FwS3RRN2JwMFRZR1VwR1F0bTNic1ZBSnF6dGgzYUVmZ0FsWjd1cVQ0Zk1NaGNIdVZBd3VtX25YaUc0R1JHeHdtM0VwWnQzUzRuSWU5QXI4YXZybHQtQTVDNl9QYVh2VjRRLVRhbW9YdUpqMy14Ulh1?oc=5",
+     "resolu": true,
+     "source": "TF1+",
+     "published": "2026-12-20",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u9f3692fa",
+     "title": "« Baudelaire s’y baladait pour soigner sa dépression » : les galeries couvertes de notre pays regorgent de secrets bien gardés",
+     "url": "https://www.rtl.be/actu/magazine/culture/baudelaire-sy-baladait-pour-soigner-sa-depression-les-galeries-couvertes-de/2026-12-19/article/810509",
+     "gnews": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM0ZueFNocDNycGVTMlpuWnlTWGk5MnZYU0hmck4zc01veVA1LTdnRkMzNWN0NHByMDFmTnAzcW5vVzNHVzk3Rm5vLVdjbGswTm8yS29xbjZFc3FTYkt3aXpnLWFkSFpsR1MyVDEybUVOTllwS3RNRnVoTlFiTEN0QnhwTXMtUnpKcjROc3dQSDVldFRaeE4tSmZBRllua0t0eTlDdkxxRHdEYVFwSF92RUxQeWdOTU53V0NNUHdnV1AteTNVcDA4LTJvWDh3cUpSd3o4OFdtOG9nZw?oc=5",
+     "resolu": true,
+     "source": "RTL Info",
+     "published": "2026-12-19",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u570cc3c1",
+     "title": "Comment créer de l’attractivité pour les soignants en psychiatrie ?",
+     "url": "https://www.santementale.fr/2026/12/crise-de-la-psychiatrie-publique-attirer-les-soignants/",
+     "gnews": "",
+     "resolu": true,
+     "source": "santementale.fr",
+     "published": "2026-12-18",
+     "summary": "« Comment créer de l’attractivité et maintenir les soignants en psychiatrie publique avec nos moyens actuels ? » Emylie Lentzner, interne en psychiatrie, répond aux questions ... Lire la suite L’article Comment créer de l’attractivité pour les soignants en psychiatrie ? est apparu en premier sur Santé Mentale .",
+     "feed": "sante-mentale",
+     "categorie": "presse-nationale"
+    }
+   ],
+   "collecte": "2026-12-20T10:19:43+00:00",
+   "sources": [
+    {
+     "cle": "politiques-soins",
+     "etat": "ok",
+     "retenus": 24
+    },
+    {
+     "cle": "stigmatisation",
+     "etat": "ok",
+     "retenus": 9
+    },
+    {
+     "cle": "droits-contrainte",
+     "etat": "ok",
+     "retenus": 6
+    },
+    {
+     "cle": "pair-aidance",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "societe",
+     "etat": "ok",
+     "retenus": 30
+    },
+    {
+     "cle": "communication",
+     "etat": "ok",
+     "retenus": 7
+    },
+    {
+     "cle": "culture",
+     "etat": "ok",
+     "retenus": 12
+    },
+    {
+     "cle": "international",
+     "etat": "ok",
+     "retenus": 3
+    },
+    {
+     "cle": "sante-mentale",
+     "etat": "ok",
+     "retenus": 9
+    },
+    {
+     "cle": "the-conversation-fr",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "le-monde-sante",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "guardian-mental-health",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "nyt-health",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "stat-news",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "science-daily",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-digital",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-participation",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-suicide",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "spf",
+     "etat": "ok",
+     "retenus": 13
+    }
+   ]
+  },
   {
    "date": "2026-12-19",
    "items": [
