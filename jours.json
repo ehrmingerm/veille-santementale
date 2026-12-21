@@ -1,9 +1,328 @@
 {
- "maj": "2026-12-20T10:19:43+00:00",
- "jours_couverts": 56,
- "total": 1255,
+ "maj": "2026-12-21T12:12:19+00:00",
+ "jours_couverts": 57,
+ "total": 1273,
  "liens_non_resolus": 2,
  "jours": [
+  {
+   "date": "2026-12-21",
+   "items": [
+    {
+     "id": "u6d3a8b0d",
+     "title": "Impact IA santé mentale travail : l'alerte d'Anaïs Roux",
+     "url": "https://www.lebigdata.fr/impact-ia-sante-mentale-travail-anais-roux-teale",
+     "gnews": "https://news.google.com/rss/articles/CBMifkFVX3lxTE15RnlJbW40QUNiUG1DTTFuVEQyQVRlWmRJaWtha1Rickd4ZmluRXVGb19jbldTazQ5bnN0YTlNZ2xKblo5WjYtUmVIbmlyZGJKZ3NXNWZiODlJd0w0d05VX0ZNVi1ad3pDeFhxcVFQRjk5YThucXoxb3VsamdVdw?oc=5",
+     "resolu": true,
+     "source": "lebigdata.fr",
+     "published": "2026-12-21",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u6c5b8bc3",
+     "title": "STAT+: 3 psychedelics issues to watch in 2027",
+     "url": "https://www.statnews.com/2026/12/21/psychedelics-fda-approval-3-key-issues-2027/?utm_campaign=rss",
+     "gnews": "",
+     "resolu": true,
+     "source": "statnews.com",
+     "published": "2026-12-21",
+     "summary": "Next year is expected to be a major turning point for psychedelics. Here are the issues we'll be watching.",
+     "feed": "stat-news",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u30e37e66",
+     "title": "« #MeToo de la psychiatrie » : l’étouffement d’un patient choque la Croatie",
+     "url": "https://www.courrierdesbalkans.fr/metoo-de-la-psychiatrie-letouffement-dun-patient-choque-la-croatie-104242/",
+     "gnews": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaU8zQWE3b1hFaEZsS2tRSjJWS1d5ODhMX3pVNk1Fd2RZenBfSnFkQ0RkakhtRE84blRuZkUyTk5wWVZtWWh6WVlrVW94cVhwVDdEWEtpVXlwblVhRm5SXzJDMUNOY0ozVjhYbVQ5Mk1zcXVvZ09RUW01TmlySGpabEkwT21qNHp0b0YzcDFNQkRUVzRVTW9HVDNsbk1LZWtSajhSRHFnTUMzbmwz?oc=5",
+     "resolu": true,
+     "source": "Le Courrier des Balkans",
+     "published": "2026-12-21",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ua13f4cc1",
+     "title": "Angèle Malâtre-Lansac : « En dix ans, le sujet de la santé mentale, qui était tabou, s’est imposé dans le débat public »",
+     "url": "https://sante.lefigaro.fr/social/sante-publique/angele-malatre-lansac-en-dix-ans-le-sujet-de-la-sante-mentale-qui-etait-tabou-s-est-impose-dans-le-debat-public-20261221",
+     "gnews": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOeDkyWG9tU0NlWUkzQThobzRNZ0R5T0lTY3lROXpmYk1LUGZTVkxrSVRkbmNpc1VIQUhGV3Y3RjRIcEltOHU3V3RrSC13Z1BWa2Q1NXlWY3JzaE5MdXNnbmtKWjVWZVhPSDY2NlhMZHMtbXJ4N21IQW95b0ZWSlhROEMtSjk0UXVLbXVmdVlqWkZGUHhEaWJWLTUxUnctMzBqOXQ0akJ2SzQ0dHN0NWotU21vS0pVZElxdnBxRUNiZVMxWkFvZnVoNElmZU9RYXU1QXNzNlRvdzd1R3VjUks1SUc1Ml9PZUJidVVVVkdKTzl2VHBKTnh6TXdQV2c?oc=5",
+     "resolu": true,
+     "source": "Le Figaro Santé",
+     "published": "2026-12-21",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u4e38a880",
+     "title": "NHS Forth Valley most complained about health board for child mental health services",
+     "url": "https://www.thecourier.co.uk/fp/politics/5642957/nhs-forth-valley-mental-health-complaints/",
+     "gnews": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZG0tdnpfRkVMa0JORVlKVC1Fc1dPLUVrZk5ScWRQMWxyR2hnY1dFemh1T3ZPVkVGX1lLRmhKYzFaS1lZaE96TlZydDkyaUJONzk4OVRoUEpnY3Z1cklBYWhiSnJ4Mm1lSV85amRDYVFrMGhubGRaZHdNU3lsVTI3ck5JM0JmMHZnSVIydTBPQ0F2N0lFVkE?oc=5",
+     "resolu": true,
+     "source": "The Courier",
+     "published": "2026-12-21",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "ua8f65918",
+     "title": "Over 1,500 attendances since mental health group formed in Ulverston",
+     "url": "https://www.nwemail.co.uk/news/26794172.ulverston-andys-man-club-proud-difference-made-far/",
+     "gnews": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd0FicnRrQ3F4VHlRWGttWHFFREczdkRqcUlOU3F4bEgybFZlc3RDZ3R2dmI3Ry1rVEdMOVN3Wkl6RlJKZ2RDd0hFUW9RZV9SdWMtWDA0MFNfLWlmbkhGNVRUTWt5QXkzSzg1eHJ0U21WSWloZWgwYmNYVmdhNkFYU1FORXBNRjFLUzk2Nmhma0ZtaFdHcWc?oc=5",
+     "resolu": true,
+     "source": "NW Mail",
+     "published": "2026-12-21",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u141b0f35",
+     "title": "Hôpital de Lavaur : le déficit a baissé, mais les travaux en psychiatrie restent à financer",
+     "url": "https://www.economiematin.fr/lavaur-hopital-deficit-investissements-2026",
+     "gnews": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCcTJnTHZnSE41STJzaXpkN01zM25pZFdXNC1lalhoXzhzTll5eDZhYnBMREdSM1dOc0pUMFZiMjdkTTk3dDk4V1lGQVpRbDRjYWNhcVB0UlNtcGJ4WHVhVVVJOF82NjNwUzM1LUlNY3MxRmdxYkNkUzUyNEE?oc=5",
+     "resolu": true,
+     "source": "Économie Matin",
+     "published": "2026-12-21",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u62e8ab6e",
+     "title": "Amilly : le Cham et ses partenaires unissent leurs forces pour améliorer la santé mentale dans le Loiret",
+     "url": "https://www.larep.fr/amilly-45200/actualites/amilly-le-cham-et-ses-partenaires-unissent-leurs-forces-pour-ameliorer-la-sante-mentale-dans-le-loiret_15114782/",
+     "gnews": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYTRBbHlNeHFkVG5oSENsZmhXSmtFcWpFdnBJSWM0VzhNV1BaVUpFR01DRXhTYVFyV3NZMW1OWFpTOVdNUWI1SUZuVHZsUVRSdktybVNwWl9ZdkFaYlBibTFick84RG5jUU83U1ZpZXV5Y3Azal9qaEtZOHhMem1MOE5TTy1tZ2t5aFliZWttN0VBaGNGWVZuQkU3UzRibVE1cEdqbGhnck1CQ3J5SHpBOG1udTRBMDFDZVNLN1g5V0dSSmpMUVRWSnJxdGlZSWwxcGYyazliQlV1UFp3Wmt2MXBjQ2hsSlBySXFQMWlB?oc=5",
+     "resolu": true,
+     "source": "La République du Centre",
+     "published": "2026-12-21",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u7ee5bf04",
+     "title": "Faire face à la solitude du deuil périnatal : « Il faut qu’on parle davantage de ces décès. Cela permettrait de légitimer la souffrance ressentie »",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/21/faire-face-a-la-solitude-du-deuil-perinatal-il-faut-qu-on-parle-davantage-de-ces-deces-cela-permettrait-de-legitimer-la-souffrance-ressentie_6823910_3224.html",
+     "gnews": "",
+     "resolu": true,
+     "source": "lemonde.fr",
+     "published": "2026-12-21",
+     "summary": "En Seine-Saint-Denis, Empathie 93, structure unique en son genre, propose un accompagnement médico-psychologique aux familles touchées par la mort d’un enfant juste avant ou juste après la naissance. Une manière de les aider à briser le silence qui, souvent, accompagne ces décès.",
+     "feed": "le-monde-sante",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u8442a6fe",
+     "title": "Are you emotionally hoarding? How to let go of what keeps you stuck in the past | Leanne Schubert",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/21/why-we-struggle-to-let-go-emotional-hoarding-relationships-modern-mind-mental-health",
+     "gnews": "",
+     "resolu": true,
+     "source": "theguardian.com",
+     "published": "2026-12-20",
+     "summary": "Old resentments and past betrayals can shape how we approach relationships and everyday life. Recognising what we’re holding on to can help us move forward The modern mind is a column where experts discuss mental health issues they are seeing in their work Most of us have homes full of items we struggle to throw away.…",
+     "feed": "guardian-mental-health",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u9039fe01",
+     "title": "« J’ai tenté de me suicider, je dormais avec un couteau » : la dépression profonde de Miske, cheffe de Nogent-le-Rotrou",
+     "url": "https://actu.fr/centre-val-de-loire/nogent-le-rotrou_28280/jai-tente-de-me-suicider-je-dormais-avec-un-couteau-la-depression-profonde-de-miske-cheffe-de-nogent-le-rotrou_65195279.html",
+     "gnews": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNR0pjWHo2al9oSmkxaW9iV0ppMVBDNzY1WXFRUzA0S0NJOUlXSldkUjNrd1ZXdHp3ajJaZ1c1N281RWRkLTJMRWVCTUl0U1RhSFZIT0EzRXc4Ym9ZNzFPWTY4TTNIZmZ3c0YwZEl5NGJPV0pkNmVQQjd1eGI1TXpyODh0WkNUUzNPUGV0a3ZJTExKSGFMWmhTVkVTbDNmaEpwb21acHBWbWFfV0FmVFNzeE5uWjNPOVFpN2hDY1E0ODVxWktsTmVEN0lqOFFHN1JYd2E0c1FHUzlhYTZRd1QwZVA0V2lzaVdSZ29GSVVzMkhBN2RWUlZKQXBSSnlLOGdOV0RqOWZtNWlOVmhoY2xJUg?oc=5",
+     "resolu": true,
+     "source": "Actu.fr",
+     "published": "2026-12-20",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ue31c8890",
+     "title": "L'art laisse des traces émotionnelles dans nos cerveaux qui sont bénéfiques pour notre santé mentale",
+     "url": "https://www.moustique.be/notre-epoque/2026/12/20/lart-laisse-des-traces-emotionnelles-dans-nos-cerveaux-qui-sont-benefiques-pour-notre-sante-mentale-I65J75QVDND25ABDATSJQPRYFU/",
+     "gnews": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPM3M1OHZNUzVUQTkxb2FUNnVjVndYOTdHaHdhUkFua0Z4SlJaTko1NUdhM1B3d3FjSWthaXdfSTlQX3JWT2hPMEJqeTM5NHZzeGhDWm1qTXlydDdZcW9LbE5GM0U5SnRjUkx5cFpqU0ZRRktHLVlZb3Vxd1ZPM2JPSTBKTjlXNTlVRXZIeTNRRWczQnlueFU5WXpTRTR4R2dSRHh5dWY2UGxHSzE5RVVQT0d4NXI3NDdDM2xyVk5WQjVPdXZLSXhiSjdrZ0NPNThsazRPejJxOF9RMkRLbEpvbGFsUUhtdGdlbnRYYjQ2U2lPNHI4SWg2VjdQOXlna2UwXzMybTAybw?oc=5",
+     "resolu": true,
+     "source": "Moustique",
+     "published": "2026-12-20",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "ued514aaa",
+     "title": "Wainwright : Ottawa couvrira les soins de santé mentale des pompiers civils",
+     "url": "https://ici.radio-canada.ca/article/info/2308627/mcguinty-soutien-psychologique-pompiers",
+     "gnews": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRW9Sb2s1VDRKdFFMVXp3TzRJSXg3OE1BY2R1aG9abFM4akVvNW5YbHlMMXhUeWZPNUtyaFBmNXQ5aGY4SUlCUkdfRVdXNjYyVXRSZEJOWEdzQU9UdU96S1JrdU02OGM1TkdvUTVOdzRqM0Z6SnoxVUlVSGNRYUh5RW8yeDFobkJqZGY5bVN3cWZZQQ?oc=5",
+     "resolu": true,
+     "source": "Radio-Canada",
+     "published": "2026-12-19",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u7f39ad0a",
+     "title": "Grosses vagues, manifestations annulées : à quoi s'attendre dans le Sud-Ouest à l'approche de la dépression Diane",
+     "url": "https://www.ici.fr/nouvelle-aquitaine/grosses-vagues-manifestations-annulees-a-quoi-s-attendre-dans-le-sud-ouest-a-l-approche-de-la-depression-diane-3371449",
+     "gnews": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRWFYUnF2VW50YnJqVkhkci02TTZaVHQzX1FDZGZLMmExVDUxeVdGUmNGNTV3X0sxc05aZnFqTDZqdXFZWkVzVGYtS3BUN0N4d3h3NXB6TDFYcUJiSUg2SEJDT1lvdDI5RlRVTUtLZEJBMmZlMzIxUnVUVDhwTEFWQjVYVVFsbjJ3TndxMHFVQ2xaT25mZG1EZGtCYVlxOG9DYWRMazZUZHZtUmc1QnNGRVIyaElVUkFnNzdUXzYxbnZydEc4UF9IVjVBZ1poM2l5aDN3OWh3ckVHY29Bcml4R2R2V2lyMWNvR0lpUg?oc=5",
+     "resolu": true,
+     "source": "ici.fr",
+     "published": "2026-12-18",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ub60ea604",
+     "title": "Grossesse : une étude alerte sur la hausse de l'utilisation des psychotropes chez les jeunes femmes",
+     "url": "https://www.france24.com/fr/info-en-continu/20261218-grossesse-une-%C3%A9tude-alerte-sur-la-hausse-de-l-utilisation-des-psychotropes-chez-les-jeunes-femmes",
+     "gnews": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZWNONzlVa1FHTjZLd1hzcVdiSkt2SFVNRUlsYXBMNUpIS045TDJXbHh5VjJtZXhwdGZLNVhjSE1FVnBhYnJrVFRFWGR4TGpLWjFqNFNRU0tETDlvZmZfdF84WGh0VTgwZUFfdFp0c1NZeVBGUW9aTHRIZDBENTgxNmNGZ2JLNXpHTTY1VDFrcEJEWnVmam9YTDF2SGoxMTZMM0VOYU92MUFlZGdlaThzNzN0UUxFVVZpUUd0Sk94Z3ZpNGI5bnI1eUcwanF4ckduSDY4T25ULWxsSXRIR0U5UjZPcVdjMmZUeVJ3?oc=5",
+     "resolu": true,
+     "source": "France 24",
+     "published": "2026-12-18",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u94bd75e7",
+     "title": "Depression-related stigma and help-seeking attitudes in five European countries",
+     "url": "https://www.nature.com/articles/s41598-026-84688-5",
+     "gnews": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PUk5qeThvenJvdGpMeEhCUFdTZUhtcmh4anJKRkRPZ01ZRE5IdnlISjdOM0c2SjIwb1dwWkJ1OU9FVENfQ2lfUUdzd1JxZzhWa2k1cXNidXlqR2RCTEZR?oc=5",
+     "resolu": true,
+     "source": "Nature",
+     "published": "2026-12-18",
+     "summary": "",
+     "feed": "international",
+     "categorie": "recherche"
+    },
+    {
+     "id": "u184a52d",
+     "title": "La Fondation Tel-jeunes reçoit le plus important don de son histoire : 500 000 $ de la Fondation Sophie Desmarais au profit du bien-être et de la santé mentale des ados",
+     "url": "https://www.newswire.ca/fr/news-releases/la-fondation-tel-jeunes-recoit-le-plus-important-don-de-son-histoire-500-000-de-la-fondation-sophie-desmarais-au-profit-du-bien-etre-et-de-la-sante-mentale-des-ados-892866043.html",
+     "gnews": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQVTQ2QXptMEYyc1dJT0l4VGNXcm5ac2plWmtKVl9CU2ZjM1U4aW9IWE5jLUFJLV9CcEd0aGFvdXhlamd0ZW9RRjZ4YUYzZW80TGJic25VLTNoMkxvS0ZGWS0wbEp0WFVSWGkwTkR1OUpZRW03U01pWGZmcXVGNURZYzlZT0lGN29wV0E0MklzQlVtVWJmYjhEUjFwUXFMc1JZeExRMVJLRVR1a29mekFFRXFUdllIUEZlWEU2MHYwd0RaMnNHMzh0aVp1bDFwbmtnQXpWdEVZbTdkQVNnNFZSaUlGSHR2VTVnMXo2NzZkZnJXLVJzRXRIVmIxR3dIQzVtblBVOGlQY1NKVF9ZaUt1QVdMS1VnZ2poQWpHT1l6UmFLRDl1WnBEczY4TUZWNTBVN01KSXB5YVhkRTF1RjlacUpR?oc=5",
+     "resolu": true,
+     "source": "PR Newswire Canada",
+     "published": "2026-12-16",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "ue1e94c4d",
+     "title": "« Je me suis senti seul, sans aide, sans rien » : Samuel Umtiti raconte sa « dépression » à Barcelone après ses blessures",
+     "url": "https://www.leparisien.fr/sports/football/equipe-de-france/je-me-suis-senti-seul-sans-aide-sans-rien-samuel-umtiti-raconte-sa-depression-a-barcelone-apres-ses-blessures-15-12-2026-4CVVNXLOC5AP3KGJC2VGZCGSHA.php",
+     "gnews": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNTm43bGl2OC1vazZ2SDh4ZFdRQ285WTdRdi1NMXRBM2pyeFFOTTlWZkE2dGsxbHVFSWZjbDE0b0FabVZoRzlNdEdjQVFxRi0yUXNDRVlmM0I2ZXdPaTdwWUh4M2dOLXJtV0JGUTJDMm1kVDRLV21ycW9UX0JSd252ZzVibkMtcTN6Unk0X0pJUVZVSlIybkgtRFNCRG0tcUhZOUpMZ09HWmJyU3ZHbEhkZE9QWXVTVTEwRUpSay1GWThOVlF2MXZuWUs2VDEtUHhtQjloVVR4aGpMT0NVbXdnTnBjUzZUU2dBRmxhdjR1V09tTlZZTXBfMlVHTWlpZHRNSXdQbVRFd2xxVng2bE10N010MkF4TkxUV205MzUwRm5MSEJkOEpZZGxMbzIzcGt0bHVuRQ?oc=5",
+     "resolu": true,
+     "source": "Le Parisien",
+     "published": "2026-12-15",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-nationale"
+    }
+   ],
+   "collecte": "2026-12-21T12:12:19+00:00",
+   "sources": [
+    {
+     "cle": "politiques-soins",
+     "etat": "ok",
+     "retenus": 24
+    },
+    {
+     "cle": "stigmatisation",
+     "etat": "ok",
+     "retenus": 7
+    },
+    {
+     "cle": "droits-contrainte",
+     "etat": "ok",
+     "retenus": 4
+    },
+    {
+     "cle": "pair-aidance",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "societe",
+     "etat": "ok",
+     "retenus": 30
+    },
+    {
+     "cle": "communication",
+     "etat": "ok",
+     "retenus": 6
+    },
+    {
+     "cle": "culture",
+     "etat": "ok",
+     "retenus": 13
+    },
+    {
+     "cle": "international",
+     "etat": "ok",
+     "retenus": 6
+    },
+    {
+     "cle": "sante-mentale",
+     "etat": "ok",
+     "retenus": 9
+    },
+    {
+     "cle": "the-conversation-fr",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "le-monde-sante",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "guardian-mental-health",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "nyt-health",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "stat-news",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "science-daily",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-digital",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-participation",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-suicide",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "spf",
+     "etat": "ok",
+     "retenus": 13
+    }
+   ]
+  },
   {
    "date": "2026-12-20",
    "items": [
