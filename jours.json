@@ -1,9 +1,448 @@
 {
- "maj": "2026-12-22T11:57:44+00:00",
- "jours_couverts": 58,
- "total": 1288,
+ "maj": "2026-12-23T11:44:28+00:00",
+ "jours_couverts": 59,
+ "total": 1316,
  "liens_non_resolus": 2,
  "jours": [
+  {
+   "date": "2026-12-23",
+   "items": [
+    {
+     "id": "u480ade48",
+     "title": "Horley man who spent years in secure mental health services recognised at charity awards after transforming his life through independence",
+     "url": "https://www.sussexexpress.co.uk/news/people/horley-man-who-spent-years-in-secure-mental-health-services-recognised-at-charity-awards-after-transforming-his-life-through-independence-9523965",
+     "gnews": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPMGR3dHNja0p5QnFGMUEzcnhxbUdzMnJ4cEhuUVVYem9BOERzUE5wb3hmaWVxcUQ1UGtnRXVOS1NIcjZMdFVTWU5wQUEyU2pzV3NFOGtnOHptYVN0UG1MbTZfNmxlbXRUcnctcnplSjRCbnNUSnl2eUNlMFBiOUFSTjc1dlJ0b0V3RS04UTlxLTlnUnlaQVJfdzVBQW9UVklXRjJPaUs5RmpqUDlPbEhqUDVvdU9meXRET01INF9DX2xDYW5COGhTaV93cjZadFdDSzREbzRMeGZGdWNYSTBfcVgzYk1VdmY3ZXJhMHZRbDlHWmdNem1MZDlOWjhCMS0yQThCbEdRV2lrZE13UTAxRzIxY1RyLTgt?oc=5",
+     "resolu": true,
+     "source": "SussexWorld",
+     "published": "2026-12-23",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u214781be",
+     "title": "‘Crying and panicking’: inside an ICE facility where pandemonium hindered efforts to save a man’s life",
+     "url": "https://www.theguardian.com/us-news/2026/dec/23/jesus-molina-veya-death-georgia-ice",
+     "gnews": "",
+     "resolu": true,
+     "source": "theguardian.com",
+     "published": "2026-12-23",
+     "summary": "Exclusive: Georgia investigation records obtained by the Guardian reveal moments surrounding Jesus Molina-Veya’s suicide death in one of the deadliest US immigration centers One of the country’s largest and deadliest immigration detention centers was overcrowded, understaffed and underprepared for a self-harm emergency…",
+     "feed": "guardian-mental-health",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u41fee0c3",
+     "title": "« Plus un tabou » : l’urgence de parler de la santé mentale des personnes noires",
+     "url": "https://ici.radio-canada.ca/article/info/2305991/sante-mentale-tabou-communautes-noires",
+     "gnews": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS1Rlb1JnVFUxM3BxcDdUaEhQLWVqNFFtY1hyYVV0ME14T2JUUkNYMDF1cXJHcVlUeS1nTG5SMG9jREdIVnZzN01tdVRJbGRnSUNyeW1Kempra2tlNHRNalFTMkpERDlNZnRPZjhmZng2WXVnbGNlVmd5S1hVYjRfVnZ0clJtNW52OWJqV2JBOTA?oc=5",
+     "resolu": true,
+     "source": "Radio-Canada",
+     "published": "2026-12-23",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "ube024de",
+     "title": "« Les Agitées » : du post-partum aux internées, la santé mentale des femmes au cœur du roman de Camille Zabka",
+     "url": "https://www.lavoixdunord.fr/instant/1766294/article/2026-12-23/les-agitees-du-post-partum-aux-internees-la-sante-mentale-des-femmes-au-coeur-du",
+     "gnews": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSDVjbVQ5T01xU0tEODBUZnRCWVR6cEl3RkFuRXN3Z3UtdzdTQkVJb3p4dlhTUE8tUGg5ZEtMYU8yLV9MdXVNTzZBc2Y0WjdZZ19uc05MTkR3N3YzQ04tV2xRWFFYbHhyYk4tZG9rSTFQeWRsNmswTXY1SGFoTC1GNFRTVW8td1llMTcwQ3NiRnhmNHg0N2JqWFhScnVpM19WZ0VvNW5HeHNOb2FPc0RFd01xSXM4MzlIeHdlZmJSaEJ3QXhyV0F4dS05QnVGSFlxUEVoRjVfb2o2Q1k?oc=5",
+     "resolu": true,
+     "source": "La Voix du Nord",
+     "published": "2026-12-23",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ua9964385",
+     "title": "‘What has been achieved is remarkable’: has an English seaside town found the answer to tackling children’s mental health?",
+     "url": "https://www.theguardian.com/environment/2026/dec/23/english-seaside-town-childrens-mental-health-thrive-fleetwood",
+     "gnews": "",
+     "resolu": true,
+     "source": "theguardian.com",
+     "published": "2026-12-23",
+     "summary": "Thrive Fleetwood, a community-led initiative, has seen the number of A&E attendances for mental health in under-16s in the Lancashire town drop by 59% Tommy Turner would not recommend his home town of Fleetwood, which sits at the end of a peninsula, eight miles north of the English seaside town of Blackpool. “It’s a ve…",
+     "feed": "guardian-mental-health",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u3b69c57",
+     "title": "Très belles fêtes de fin d’année !",
+     "url": "https://www.santementale.fr/2026/12/tres-belles-fetes-de-fin-dannee/",
+     "gnews": "",
+     "resolu": true,
+     "source": "santementale.fr",
+     "published": "2026-12-23",
+     "summary": "L'équipe de Santé mentale prend quelques jours de vacances pour les fêtes de fin d'année mais la boutique en ligne reste ouverte ! Très belles fêtes et à bientôt ! Lire la suite L’article Très belles fêtes de fin d’année ! est apparu en premier sur Santé Mentale .",
+     "feed": "sante-mentale",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u993cefe6",
+     "title": "Rafales, vagues, pluies… Quatre îles de la Polynésie menacée par la dépression tropicale Zita, avant Tahiti",
+     "url": "https://www.20minutes.fr/planete/4271785-20261223-rafales-vagues-pluies-quatre-iles-polynesie-menacee-depression-tropicale-zita-avant-tahiti",
+     "gnews": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQalByTmxMM3ltdFloaGF3WkszUlpHWGJEdEtyd29EZ01tUWV5MjBRUFdzU0Y5R1dFTVZYMWdCTHlCOVBuU09JaEhzbEx4Zm55eHBEZ29MMkdwSW03SVJFbTR5M1RycjVrZzBneGt3OWFQTGlMdnpUZTBFLVFkNEU3c0NiTzZhbmp2X0QxMzJTYVRJRjRaVmpHTmhyQkRmS3J4QXQ1ZGw3MkNRend2YWhFaFhTZ1c0NndWOVd4czhjUkVDTnA1REJpQllNOHZoTXhYeHJ0UHZiOA?oc=5",
+     "resolu": true,
+     "source": "20 Minutes",
+     "published": "2026-12-23",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u96097546",
+     "title": "Samaritans angers volunteers with plan to close music festival service",
+     "url": "https://www.theguardian.com/society/2026/dec/23/samaritans-angers-volunteers-with-plan-to-close-music-festival-service",
+     "gnews": "",
+     "resolu": true,
+     "source": "theguardian.com",
+     "published": "2026-12-23",
+     "summary": "Mental health charity’s festivals branch has provided round-the-clock help at festivals such as Glastonbury for more than 50 years Samaritans is to close its music festival service, which has offered face-to-face emotional support to tens of thousands of people at some of the UK’s biggest live events for more than five…",
+     "feed": "guardian-mental-health",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "uded7a7aa",
+     "title": "Quand la douleur des femmes est niée...et psychologisée",
+     "url": "https://informations.handicap.fr/a-quand-la-douleur-des-femmes-est-nieeet-psychologisee-40158.php",
+     "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX3ZYX2YxbUI0OW01bHdfeXR2dVFPQXoxcThKRUZvaXJNNDIzbmo3NHMzd3R0R2NoUGdVRlYxOHVkZ0RoZEl5bHJ4VV93T243cWhGd1RybktFQ0tvMkJVNDZGOXFpR1hoOUNTN0pKOWRRRExfd2czOXZRa3cyb3ptQ3QwSTBVcWllYzJ3cWE5bGFLNDVodUVHbEY1M1paQQ?oc=5",
+     "resolu": true,
+     "source": "Handicap.fr",
+     "published": "2026-12-23",
+     "summary": "",
+     "feed": "droits-contrainte",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "uc0064905",
+     "title": "Grossesse : alerte sur l’utilisation de psychotropes chez les jeunes femmes",
+     "url": "https://www.pourquoidocteur.fr/Mieux-Vivre/56645-Grossesse-alerte-l-utilisation-psychotropes-jeunes-femmes",
+     "gnews": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQXk4ZXZ5WWJ5NGszUmpVRVN1cEpMT01idVlTRTRIR2lyZXFUTkl4VXpFb2g4aWphSU5sbV9OcHdjaTl2UEVFdzIxTFhYeTUzeXBHdlZfaHN4RUFqQ1ZJQlh5RElpanRUV1BxSGVzSWpUOU9mVEVEczIyeTJfQnRxLVhMdDVuYzEtZ1BDNVh5Ylo4a3ZrUkRtSXFNVjljbkVjVWJPSTZuWW5xQQ?oc=5",
+     "resolu": true,
+     "source": "Pourquoi Docteur",
+     "published": "2026-12-23",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "uf834c036",
+     "title": "Myrtilles et dépression chez les seniors : que révèle la dernière étude ?",
+     "url": "https://www.fourchette-et-bikini.fr/actus/myrtilles-et-depression-chez-les-seniors-que-revele-la-derniere-etude-41948.html",
+     "gnews": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVDQyZjF2VVhoVlhwd3psY0xsR2ZkWFlULVBTQ2ZRcW02UTU2bW1aQzQ0V0Fpd1VpTVdFVVVqamxsbi1oci03dy1JV2NzUGh3b3NZZ1RUdVhKOHJFMi1HTzQ4Y1NiTktDTXdTVHZCVjdnMENnbG9saWlTQlFUSTF2QTEtTFdvWjJRelV1U2lpMVd1M3RSZmpERmlydVhpb2NKN3ljREROMVcyakZfV1pjRHZENXdKRFJGSEFiT193NA?oc=5",
+     "resolu": true,
+     "source": "Fourchette & Bikini",
+     "published": "2026-12-23",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ub9f9a36a",
+     "title": "Un projet inédit bouscule les habitudes de la psychiatrie",
+     "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/rhone/lyon/un-projet-inedit-bouscule-les-habitudes-de-la-psychiatrie-3467954.html",
+     "gnews": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRnNCN1kxRHZiMmptd3BDUVYzWktCUXlCWHR4YnAzMnJqc0kwSHhpcVhPQVROWDRDSElheDYzUXFxRU5FTFJGWmlhQy1FRWxhamhZUjlPMnE0dGJSTFlKMVk1M3pKSFJmWGxRcmZWdXIxYnpzT01OM1ZuVVFnOEdsZjV6WnJKcHlycktZb1I1TWVfaEhvOFQ2aVg4dDZVanpOZXROcE93M29INjRnOE1ySWxtZ013aXpldVBLVFFxUnUyNGpwbGotRlhnc1hIVlFaZHo4eXBFNA?oc=5",
+     "resolu": true,
+     "source": "France 3 Régions",
+     "published": "2026-12-23",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ue8a3ac76",
+     "title": "Psychiatrie : dans l'Aube, des patients hospitalisés depuis plus de quinze ans faute de structures adaptées",
+     "url": "https://france3-regions.franceinfo.fr/grand-est/champagne-ardenne/psychiatrie-dans-l-aube-des-patients-hospitalises-depuis-plus-de-quinze-ans-faute-de-structures-adaptees-3470303.html",
+     "gnews": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPOUhOaE5PRmxSZlp0V0RzdE5JQ3Z3cGx6RmZ4SDdraXVKaVdrcDNYQlBxTGdMaERrWjl6cGx3RmRWYTFKS29heGEyeWhOeHdRb2hJSlRhWnZFclFMWm9EaFZYb2xraVV6Ni11eld2U0RpSjNBbWs1WE83VTZWbUVKR3dwU2ZyZ1dsaGZHRGxVTWFRYUJBbXNuS3lPemE4NlhZbTFJdXhjd0JXQ0E1dXVtVmZMdjhQWVBDWDg1MEJuSHRSVnpvd3VhZEluaUU4eVctVkFrZU9IU0VfcW56b203dWhrcTF3NVBTeFB4Vk9MMHBfUTl0b09BWE1PcTJqbTIxUkdLUUVnZ1A2LUc3bDhvYg?oc=5",
+     "resolu": true,
+     "source": "France 3 Régions",
+     "published": "2026-12-23",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u930ad1fb",
+     "title": "\"Au-delà du cadre\" associe l’art et la santé mentale",
+     "url": "https://www.centrepresseaveyron.fr/2026/12/22/au-dela-du-cadre-associe-lart-et-la-sante-mentale-13716138.php",
+     "gnews": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYmhDdlQ0YzVPSjRZSVlha0xfTENMWEllQXpob0dIWFpNalVueXlJMjNGNXdNQnU0RTBPQmpMd1M0LW8xYU8zTk50bFFHWDNZbnJRZWNFelNaTURwSlBWU1BOTFdDcXgyVjU5VkZJU29jeWpadDQxaUxaQ3c3YS1ZbFJLOVJTV2JfdEMtUzBuSURyTnk0MjZpdWUzRGExZTJsWDJWSDF0TzVJYkVU?oc=5",
+     "resolu": true,
+     "source": "Centre Presse Aveyron",
+     "published": "2026-12-22",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u669aa4aa",
+     "title": "Hundreds of children waiting to access mental health services in Calderdale",
+     "url": "https://www.halifaxcourier.co.uk/news/people/hundreds-of-children-waiting-to-access-mental-health-services-in-calderdale-9512816",
+     "gnews": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRE9rR2FucWpKRUNYQUZqQ0FfbFN5TTFSUV9QVHR5U0dJQnJ4am1KN3JxZWxBT0ZwbDBDcXBSMExoUmFsZ1RWSTFGcXZmQUhvRFYyOFFjcHhueF9fM18xeWcta3lLLXB4TUZBcHc5RFlhaWliZW1Ra0ZZazNzUjJPMHBGMGhnYnVWMnI1eEh0UW9ZQVdycXNFeURMbm9fbUd2RTNHWlEycm5pcUVGQi1VdWNlal9EQ3VEQV8xUE1raGtUMFdCZWdR?oc=5",
+     "resolu": true,
+     "source": "Halifax Courier",
+     "published": "2026-12-22",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "ucd14b680",
+     "title": "À Orvault, un café de parents ouvre la discussion sur la santé mentale des adolescents",
+     "url": "https://infos-media-nantes.fr/orvault-cafe-parents-sante-mentale-adolescents-26-janvier-2027/",
+     "gnews": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdHFrNWFuejZEU0N2UmdsM2ZFSmZSX1lXaGYwYS13d0tlaHZrTFc0dWdiemJPQ3hRelJhWUg2SzQtTF9EbjV2VU85ZHhod3pNeHE5ZXBPTHZ2YVpGT1hnMkxzQjVBRmxLd0xYLWw4THdjWVVSbDVqXzVucmR6MndPMFZiWl9wV3dxYWs0c2lia0RtUWlqWmMzZQ?oc=5",
+     "resolu": true,
+     "source": "infos-media-nantes.fr",
+     "published": "2026-12-22",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ub700fbc2",
+     "title": "Le CD&V veut davantage de moyens pour les soins psychiatriques ambulatoires",
+     "url": "https://medi-sphere.be/fr/actualites/cd-amp-v-wil-meer-geld-voor-psychiatrische-zorg-buiten-het-ziekenhuis.html",
+     "gnews": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMGRvb0JWcjE3MGVKQTNFSzQzdkRHTXM2MUtzejZsNkViTlJON1ZQX0dxRXNNc2Rfb2J1ZGpqYzN1aTNaMTZRQnQydTUycl9PM2dIRDItM1NhankxYzhJUU9zc0xjeUN1SWQwenZoMllrXzVvWFlmWkcxSnZjV09weUVQT3YwT0hXUUM1WTd2aHZjWkFFUFZjRHJJaHZpcEJCak5YT3ZROVRuS3h6bDE2LQ?oc=5",
+     "resolu": true,
+     "source": "Medi-Sphere",
+     "published": "2026-12-22",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "ud3228365",
+     "title": "VIDÉO - Prévenir le mal-être étudiant : respiration, sommeil, confidences, les conseils d'une psychologue à Albi",
+     "url": "https://www.ici.fr/occitanie/tarn-81/albi/video-prevenir-le-mal-etre-etudiant-respiration-sommeil-confidences-les-conseils-d-une-psychologue-a-albi-9114765",
+     "gnews": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUFVBS2t6VjlwZXlpLVZFa2dVNXEzS2JKV2JyeFJzWE1IR2kzN1dNbjdTTmkxYnplMlMxQS1rVlpGRmN0Rno0WmpkaFRqajJoZjlMbF9Zd0NuQ1luSVhVTDhPdWtkUXphMnBUdkV0UmdFS0FDZGY2Y0FoS2ZtNTlvX3pFN1c3OWY4ZDN1R2E0aEpnSjIwNlhRbkpZVXJnVFpuZEo3UllTNzdZQ003LWxrQkJqX2dwYUlsbjB3LUxPNkpacnYyWUd6QjVzZXd5djZMckw3NkNpaWJGR1RDVzA1VlZRLUhZNkdnOGhr?oc=5",
+     "resolu": true,
+     "source": "ici.fr",
+     "published": "2026-12-22",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u278d0c2b",
+     "title": "Comment l’Australie est devenue pionnière dans l’utilisation des psychédéliques en psychiatrie",
+     "url": "https://www.jim.fr/viewarticle/comment-laustralie-devenue-pionni%C3%A8re-lutilisation-des-2026a1001dph",
+     "gnews": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeUEwN1JqMVVoZ0VBMHVrTGlud1dIY0ItS0dRak84bzQ4SEJKRk1BWkNpTG93VUZNdGVPYUNSQ29haTNrODRnSjFqWGNqSkc3Yi0zWmVpOWd4bXFrRUZjT2tjZm82TXlEWnA4OVN2QXIwLVlCTG1OQVh6bFRLWWR4MzBUaHNOSG45d1Rhejh6bkhSSU1KUjBxOVVMakFEVzRUOGE2Vw?oc=5",
+     "resolu": true,
+     "source": "JIM.fr",
+     "published": "2026-12-22",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ud1801d56",
+     "title": "Mental health support available over Christmas and new year",
+     "url": "https://dorsetview.co.uk/mental-health-support-available-over-christmas-and-new-year/",
+     "gnews": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOHQyMjk4dEJmOEpFb3FpYXUyVFFKRWE5YXh3cnJTMVNycHhnaVVXWUs5Qk9MdDhQVEgzaVBzT3EyQjZOaHJWeW1RaTZMVi16ck5BbkNYcjhSb3M0OU1WeUNGZFN2WGpCOWxiUlZnc2NhaU01VE9XQUdFaXVMS1pmODJyN0JwYjFGNnl5dVV3?oc=5",
+     "resolu": true,
+     "source": "Dorset View",
+     "published": "2026-12-22",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u6624a75b",
+     "title": "Résumé - Conférence Sud Ouest « Santé mentale étudiante : comment rester attentifs et agir ensemble »",
+     "url": "https://www.sudouest.fr/lachainetv7/rdv-digitaux/les-rencontres-soxtv7/videos/2026/12/22/3f8xx8u",
+     "gnews": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOajFqeGRpWi1HMi1sSFZEaGp5ZVFScy0xeXJ5VWlMQlNHUUFlalhuLUU0bHdsYUdVZDYyb1hHZjFobW96Vm40UE1xZUtKNjQ3UjE5QTBaS1pobXl3aFRfWUF6bUxvQnhvalp1T2JITU11Z3FQX24zX194UzRfY2ZEbmg0Q3dycUZBWk5sQ2xTVGthY3kteDlHd0hDejQ?oc=5",
+     "resolu": true,
+     "source": "Sud Ouest",
+     "published": "2026-12-22",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "uf4455cce",
+     "title": "Construire et faire vivre une culture du moindre recours : la Ferrepsy se mobilise",
+     "url": "https://www.santementale.fr/2026/12/construire-et-faire-vivre-une-culture-du-moindre-recours-la-ferrepsy-se-mobilise/",
+     "gnews": "",
+     "resolu": true,
+     "source": "santementale.fr",
+     "published": "2026-12-22",
+     "summary": "La réduction du recours à l’isolement et à la contention est un axe majeur de réflexion et de recherche de la Fédération régionale de recherche ... Lire la suite L’article Construire et faire vivre une culture du moindre recours : la Ferrepsy se mobilise est apparu en premier sur Santé Mentale .",
+     "feed": "sante-mentale",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "ub5cb0c51",
+     "title": "Un moment de rencontre au marché de Noël à l’hôpital psychiatrique de Bohars",
+     "url": "https://www.letelegramme.fr/finistere/bohars-29820/un-moment-de-rencontre-au-marche-de-noel-a-lhopital-psychiatrique-de-bohars-7184954.php",
+     "gnews": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQnd5WUtpRnk3dGQzRnYtRUdwVGlGd0E0MG9hU0w1TXNQQlJUNTNXUkZQWDA1c3BZSnVGVkxaTVB2aDJGaFdiZVppOFVLUC1lN1oxbzZ6VHNnSTk2WTRiRDVBSTdKanFhZkl5c1FDVVVaaVJrcnY0ckx4aXlCNEpYU3ZqZ0FXU1ltYmpvNjgwb3JsWDd4NlNQMkFRZ2FmVnNSMnhqR3FzbWNrVmRTVllOMTh5Tm8xOUFVaTJrQi0zSVl4T0E0RF9jNXJIdjZPb2ZvTVFnNw?oc=5",
+     "resolu": true,
+     "source": "Le Télégramme",
+     "published": "2026-12-22",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ub1442357",
+     "title": "Un archipel en Polynésie française menacé par une puissante dépression",
+     "url": "https://www.20minutes.fr/monde/4271570-20261222-polynesie-archipel-francais-tuamotu-nord-ouest-sous-menace-cyclone",
+     "gnews": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS1hRUTJwSkJKX1NsMDh5YW5EMHBhVjJzQ2N0YlVXNGlwcHZrcUJTam0zYmdPS2FJNzZSY3g2UFVSdzFkMEY5dnQtLXBCeHlicmFMU0h2LXlLOFFBZVlKT0VhblhxYXo5ZVRBTk9GQ05uMVZLTnVqT0EzWVQyQUJJaWtPWm9SWi1HQ2RtOXZxb19ubjRqM1lpdXAyTnRmY09XUnhudUdmcXN6NVU5T1k5OVY4Q0Q?oc=5",
+     "resolu": true,
+     "source": "20 Minutes",
+     "published": "2026-12-22",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u94f2906e",
+     "title": "Feyzin | Corbas. Les deux communes unissent leurs forces pour améliorer la santé mentale",
+     "url": "https://www.leprogres.fr/sante/2026/12/22/les-deux-communes-unissent-leurs-forces-pour-ameliorer-la-sante-mentale",
+     "gnews": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOWE4XzNLR3doNVVGeGdNb2dZbXpuY1ZqZEpWaXB6UU1pcFUzbGlJM205SV81aXJDNnpFYjlTYks2eTlWc2NTWnFkTmRVRmRLTDRfcmIwX0ZpRmhialBzbTJvWk5xRHlPQVdLTzFoV2tDS3dFTm90emhDazlVNFYxQnVETjJXZnhXd0Y0QXoxMXNhMWttZFMwbFBReURybXZKTG4tZ1dxTTVyNXZkWWFhUkF2NA?oc=5",
+     "resolu": true,
+     "source": "Le Progrès",
+     "published": "2026-12-22",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "uc51c9745",
+     "title": "La crise de santé mentale des adolescents au Québec s'aggrave.. Une commissaire appelle les parents à laisser les téléphones et à écouter leurs enfants",
+     "url": "https://arabcanadanews.ca/fr/article/la-crise-de-sante-mentale-des-adolescents-au-quebec-saggrave-une-commissaire-appelle-les-parents-a-laisser-les-telephones-et-a-ecouter-leurs-enfants",
+     "gnews": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPS0FJcVdvR3NtcUZrNS1HR09acWRiMHZoT1c3QklTaDZzMnhTSGs2N0FMcG0yN3FJUTdOSG1KWUJyNkdydURXYXpJTkdicnV4c2NCU05DQ3NWcTJiUzFTY3B3ano2SW9WeTNzWklDaXRDNlF0NVc3SHZyWldYRlNqaEhDdEh6RS1wNWtFb0JlamFZam94RlJKaFdfSHRqem5nVkNqbml0azhEemhYOF9ESk5uc2pXbGxEa1ZXNTd1aDNIY2RnbV9CVHlWTDJELS00aGppZ3AzMk5UTDZCeUlhN2lTZEdVOE0zSlJSM3ZBUjEyTzNiRlVsSHhTQUZhQ3FITkMxU2xKRW43Y0ZVeUt1bzV6dw?oc=5",
+     "resolu": true,
+     "source": "arabcanadanews.ca",
+     "published": "2026-12-21",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u986d8c5f",
+     "title": "Woman turned away from pregnancy mental health services after travelling to the UK for an abortion",
+     "url": "https://www.thejournal.ie/investigates-woman-turned-away-from-pregnancy-mental-health-services-7263741-Dec2026/",
+     "gnews": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRHhHTFNzMDRqZlpXc3NVZHI5YW92R09sVW13LS11QVN6eWlERFRiYWoyM2tOclhVcVFELUFVdHUwMHJpa3ROZnUwSktqT3ZDcEFNS3I2V2xxVE04bFpMS2hlb1NHSUtFRXJGaTNZZm9HLVU3Q0p0MXRyVTdCbklGdXJRZGdMM001djU0dmhzWFd4U29xNEdnaHg1WUhza2RrOXRxd2hpZmFKcjlHdkJWYw?oc=5",
+     "resolu": true,
+     "source": "The Journal",
+     "published": "2026-12-20",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "uaa6c6285",
+     "title": "Dépression Diane : des rafales jusqu'à 100 km/h attendues samedi soir sur le littoral atlantique",
+     "url": "https://www.tf1info.fr/meteo/direct-tempete-depression-diane-previsions-meteo-des-rafales-jusqu-a-100-km-h-attendues-samedi-soir-sur-le-littoral-atlantique-2483608.html",
+     "gnews": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZVRiSzB2NTdQdmRoTlp2SjlYYWxBRGplVTB5dXk5M2xOLUU1OUFtX3dkV25tNmhBSHpqOWh6UDdZWnFmcElXMnlRcm5OX0oyLWZ0aV9RY01TMjlOSjdRUjRpdGVEcUhBWUxwWlBRMU5CQ1pmNml0ODVIS3hPQmtwVkR6cFcyV1p3NDZ2VWNISzJMcFdBSlFjYVEzY1JhS1JvVUpDTjNFWmdfdTlCazhCZHVLcTM3aktLWG1yTmVXOWJtTHdtbUZRVC1UMzE1RnV4enY0dVpZUVk3NDl6UFpRdVUweUMtVl9Uc1Y0ZU9wcWhvWEdLUUtocVhrQjE?oc=5",
+     "resolu": true,
+     "source": "TF1 Info",
+     "published": "2026-12-19",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-nationale"
+    }
+   ],
+   "collecte": "2026-12-23T11:44:28+00:00",
+   "sources": [
+    {
+     "cle": "politiques-soins",
+     "etat": "ok",
+     "retenus": 23
+    },
+    {
+     "cle": "stigmatisation",
+     "etat": "ok",
+     "retenus": 6
+    },
+    {
+     "cle": "droits-contrainte",
+     "etat": "ok",
+     "retenus": 4
+    },
+    {
+     "cle": "pair-aidance",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "societe",
+     "etat": "ok",
+     "retenus": 28
+    },
+    {
+     "cle": "communication",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "culture",
+     "etat": "ok",
+     "retenus": 23
+    },
+    {
+     "cle": "international",
+     "etat": "ok",
+     "retenus": 9
+    },
+    {
+     "cle": "sante-mentale",
+     "etat": "ok",
+     "retenus": 8
+    },
+    {
+     "cle": "the-conversation-fr",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "le-monde-sante",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "guardian-mental-health",
+     "etat": "ok",
+     "retenus": 5
+    },
+    {
+     "cle": "nyt-health",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "stat-news",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "science-daily",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-digital",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-participation",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-suicide",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "spf",
+     "etat": "echec: HTTP Error 403: Forbidden",
+     "retenus": 0
+    }
+   ]
+  },
   {
    "date": "2026-12-22",
    "items": [
