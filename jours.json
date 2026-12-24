@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-24T10:54:46+00:00",
+ "maj": "2026-12-24T11:49:59+00:00",
  "jours_couverts": 60,
- "total": 1333,
+ "total": 1334,
  "liens_non_resolus": 2,
  "jours": [
   {
@@ -210,9 +210,21 @@
      "summary": "",
      "feed": "societe",
      "categorie": "presse-regionale"
+    },
+    {
+     "id": "u72d14c27",
+     "title": "Santé mentale : à Saint-Anne, Raphaël Gaillard, figure de proue de la psychiatrie moderne",
+     "url": "https://www.lesechos.fr/weekend/perso/sante-mentale-a-saint-anne-raphael-gaillard-figure-de-proue-de-la-psychiatrie-moderne-2269418",
+     "gnews": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZE1kcjRZc0FNblRfSDZidG1acmhncWpRWGFxSEdQckJ3eURZdlkyUkZ3dzNRMUNDT3FPNTluS3VGanZicS1vVVd5akZ3S29DcnZzZjhfNkFlT0NSMHAyS3puVTlQVmhkT2otQlNrY1NSYkZVQXRmWVdjd0RQS1hucWwwU0NpRjR5MVhOTUlCWkNmTUpMZTRCd2t2dlBVVW9HUXBqbEQ4NDRfYnVnTm5LaXpEQzkwZGpwZDhzbzVqU0RBX0RCbHVIU2ZOcw?oc=5",
+     "resolu": true,
+     "source": "Les Echos",
+     "published": "2026-12-24",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "presse-nationale"
     }
    ],
-   "collecte": "2026-12-24T10:54:46+00:00",
+   "collecte": "2026-12-24T11:49:59+00:00",
    "sources": [
     {
      "cle": "politiques-soins",
@@ -222,7 +234,7 @@
     {
      "cle": "stigmatisation",
      "etat": "ok",
-     "retenus": 4
+     "retenus": 5
     },
     {
      "cle": "droits-contrainte",
@@ -237,17 +249,17 @@
     {
      "cle": "societe",
      "etat": "ok",
-     "retenus": 29
+     "retenus": 28
     },
     {
      "cle": "communication",
      "etat": "ok",
-     "retenus": 2
+     "retenus": 3
     },
     {
      "cle": "culture",
      "etat": "ok",
-     "retenus": 16
+     "retenus": 14
     },
     {
      "cle": "international",
@@ -306,8 +318,8 @@
     },
     {
      "cle": "spf",
-     "etat": "echec: HTTP Error 403: Forbidden",
-     "retenus": 0
+     "etat": "ok",
+     "retenus": 11
     }
    ]
   },
