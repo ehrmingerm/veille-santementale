@@ -156,6 +156,7 @@ EXCLUSIONS = re.compile(
     r"perdre du poids|regime minceur|recette|bons plans|code promo|"
     r"black friday|soldes|cashback|"
     r"paris sportifs|pronostic|mercato|ligue 1|"
+    r"meteo|weather|"
     r"\bhoroscope du\b",
     re.IGNORECASE,
 )
