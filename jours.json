@@ -1,9 +1,232 @@
 {
- "maj": "2026-12-25T11:43:26+00:00",
- "jours_couverts": 61,
- "total": 1348,
+ "maj": "2026-12-26T11:12:40+00:00",
+ "jours_couverts": 62,
+ "total": 1358,
  "liens_non_resolus": 2,
  "jours": [
+  {
+   "date": "2026-12-26",
+   "items": [
+    {
+     "id": "udf4f91c7",
+     "title": "Une prise d'otages a eu lieu dans un hôpital psychiatrique proche de la Belgique durant la nuit de Noël",
+     "url": "https://www.parismatch.be/actualites/monde/2026/12/26/une-prise-dotages-a-eu-lieu-dans-un-hopital-psychiatrique-proche-de-la-belgique-durant-la-nuit-de-noel-Q7ZS25GC3VGTXLYLHHVO26YSFU/",
+     "gnews": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNeGVob2FJVy1PbHlfQlNTTTl2TGxVMjdXcHl5OUpxWXVuTHdIOVQzV3FpYjhicUdET2pHUGNheDVyZ0pkUVZxVllnMjVmaTJpV0F1WDhQRWt6c2xJdHVORzduT0JNaWJDa19UNkxHM2dvdXp0OHhfVDNzWmo5NWg5QWZxWDRTTnVvWHN2T21oS2sxcnF2QzdpR2JESDNaY2VGeXdBYXFfOEtPeVpKVG5YTl8xaGhPcVZzNFdQY2FDY2VSaGJ6b1U4Rkw3RVlGQkhvV1ptLTdNeVAtUE0zdHBEZmM4d3luRHFBdXBqWnliMVQ4bU9DTkh3SGR6ZVEzaURwd3BoeVY0cWZtV09veWNRdGVR?oc=5",
+     "resolu": true,
+     "source": "parismatch.be",
+     "published": "2026-12-26",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u6f00021f",
+     "title": "Pas 2 Quartier, au micro - Santé mentale noire : briser les tabous",
+     "url": "https://www.france24.com/fr/%C3%A9missions/pas-2-quartier-au-micro/20261226-sant%C3%A9-mentale-noire-briser-les-tabous",
+     "gnews": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON0N2RGw2SHpuaEtCVU8wcDZzbTJ3dkxaWkl2QlNJblFPMnlkOGxtM0x4QzUyTVhnU214UnFVdnlqd0FMeGxZa21xNEhTbVk4WHJNYktzc1pXRmF1RkZDdFoxZzB2OUt2bGFEM0dJWXhFQjFIWTFPZHRBLVE4aHNRQUpBLVVRcWVPR21DdmVQTmRJU0VaSTRJX2dRRFQ0bGZ3WlBQRDI1SUN3cWpPRlRqdkJVb3R1VzIya2c?oc=5",
+     "resolu": true,
+     "source": "France 24",
+     "published": "2026-12-26",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u66ac2e4b",
+     "title": "Prise d'otages impressionnante dans un hôpital psychiatrique proche de la Belgique : les auteurs prévoyaient leur coup depuis trois ans",
+     "url": "https://www.dhnet.be/actu/monde/2026/12/26/une-prise-dotages-dans-un-centre-medico-legal-aux-pays-bas-se-termine-sans-victime-LWHM2SM5JZERDC4B25NDB5IXUU/",
+     "gnews": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZGFGdU1ndEc1Yl9mZV9nTW81dkRNWV9wSE1yV0VoTWVBbGhWVDFYdkQ4cWlxQkhFdWxELWgwS240bXRrcXV5QlNOVmtOOWxqWHhuc0M2X3I0QVFIUkxSb1dWaUxXUDJRejZ3cno4WFB6Z2FGZFFsNER5TkxkblE5andPODhyOFM4TTlXQ3hZMGh2QnpIR2oyeDk2d28wcllVVnZqV25kNnNlR0dkQVptQkx6LUU2OXpfMkxJOHpESGdJOUxSRFRnYXltMmNJQ3VmNWhEamZMWi0tdEluTzlRdER4TWdDRjh6?oc=5",
+     "resolu": true,
+     "source": "DHnet",
+     "published": "2026-12-26",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "ue4207f86",
+     "title": "Trump réprime l’antisémitisme en psychologie",
+     "url": "https://www.jforum.fr/trump-reprime-lantisemitisme-en-psychologie.html",
+     "gnews": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByd2RRZ1ZUNldTeVJMUlczRWZLS3dUZG92RzIxbG9VUURaenVuQVhza2htRzI2Rm5kVHc1c2l3VTBUUVRtTUhUeFk2czZlQkxtek5za1dIdnNibl83c0xwdl9ySER1bHJlRDRlNFdpaXlJT3ZtU0xyU1VR?oc=5",
+     "resolu": true,
+     "source": "JForum",
+     "published": "2026-12-25",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u7d4aa195",
+     "title": "À Saint-Gérand-Croixanvec, le conseil annonce la création de cinq logements dans un ancien café et soutient l’unité de psychiatrie menacée",
+     "url": "https://www.ouest-france.fr/bretagne/saint-gerand-56920/a-saint-gerand-croixanvec-le-conseil-annonce-la-creation-de-cinq-logements-dans-un-ancien-cafe-et-soutient-lunite-de-psychiatrie-menacee-83ef1f00-fef8-11f1-9e12-7bdc94642f4a",
+     "gnews": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPUW4ybGtqYnBUbVd4TWlPb0ktc05GU1Z6UWxGaFd4YW9SR2VsQU83bzRqNnhCLWVsdG1kZk9VLVFrdmpKR2hCbkdpSV81WERISWNaWUtCM25HWTI2enhaaVVzYk5GWjk2djd1TG9sUDZJaGRDRU45LU9ESVg0cl9VbFBKei1keGhtQmpkeVZxNkVDUzhRakhOR29WM0lGa204RFJnTThrRFpHcW5MUm4wdm01UUtFNzcyLUxuSm5LMXFISTBfMXR5d1c4V09DX0F3ZG9STTNoOTNaSmhLRWtkSzZLYmY0WFRNX3ZGMzdrMkZKR25URlJGU055dXA1ZE1jdG9nc1VVX2JHdHdPNC1XWUhQS1dtY0h3T2RuRTY1SWxJZFpZb2FrZnBPdDFPVjhJTnBtUHh6ZE1VT3BnYWxxRUFOOXRZTUhIS0VNaUFB?oc=5",
+     "resolu": true,
+     "source": "Ouest-France",
+     "published": "2026-12-25",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u7fa6df85",
+     "title": "Soutien aux étudiants étrangers et santé mentale : l’association Aura renaît avec de nouveaux projets sur le campus de Niort",
+     "url": "https://www.lanouvellerepublique.fr/niort/soutien-aux-etudiants-etrangers-et-sante-mentale-l-association-aura-renait-avec-de-nouveaux-projets-sur-le-campus-de-niort-1798207639",
+     "gnews": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQQ0Ewa0VrQTRUTE9XYS1lMHZYOURQNzFxc1I1YlhoajR2SGlaQnR6cmxaal8zVHYwNTZvYjNLclNvbHR4eWotVWQzSHFJcUx1SkgxbVRaazAzenR3SVJWR0pVTUNycVZmSmkxMjJMVUpFQ3R6eE5YSGZDUnZncjYyZEhfVFFiUVBXUHdTNjE1N1ZSdHZCbFhpeEl0WnBjVGhERFB2YzNHM19iaVgzdlh6eTJkTE9kVzVOeUhpUE03RFJvNElMekQtN2NtR2JHUlJnRzVjaTZaVjFKZlN3a0FQR21SbTZwZW5oTU1nWGNFYVZWVzVxcEJmOGNfRGNoSk9ITGI2ZnBn?oc=5",
+     "resolu": true,
+     "source": "lanouvellerepublique.fr",
+     "published": "2026-12-25",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u72ab6b75",
+     "title": "Mental health support during holidays",
+     "url": "https://energeticcity.ca/2026/12/23/mental-health-support-during-holidays/",
+     "gnews": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9adEl1UU5fMkVwbHEya0c4bC1XMFZHRE1uZjNwakZLTGVOQU0tQ3NmbV8zQkpvV3pCdDN5ZklkZ3VLMmVjdmR2V2dNX2hZTHZTbnUwcHZ5dlNYU3NZbDNoeXlmaTVtU0I2azdpUnRfSXZTUV80LTBUVmRFQ29YU2s?oc=5",
+     "resolu": true,
+     "source": "Energeticcity",
+     "published": "2026-12-23",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "uf25ef61c",
+     "title": "IQSS - e-Satis PSY : Mesure de l’expérience rapportée par les patients hospitalisés à temps plein en psychiatrie adulte",
+     "url": "https://www.has-sante.fr/jcms/p_3609631/fr/iqss-e-satis-psy-mesure-de-l-experience-rapportee-par-les-patients-hospitalises-a-temps-plein-en-psychiatrie-adulte",
+     "gnews": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOFMzMFFQZjNTbjVMTml3TjViRXZnVDlKZ0FQYXRoU3YwNzZhdHlUYWlXMlNmVllTR1p4Z1NUWjR2YWFoa3Rrd1Jkc0taZTZJUTl6ODdKNS1YdFBVUW1MRHVzR0MydEtXbmthSDBtWTBDeHI2N2tJNUxDQkt2eERzbE9xcWtwMGdCUFpCaDJpaHRQeGNtMkJ6Zmp4OFR6c29LTWNLVmticGdBMGtKUXl1WDFfZE9VbUJ0UHd2R1VvcFBuZ0U2c1hOTVFKeGNZU0tjVVNmYWRWMmU1TEdleUY1UjV5TFcxM180U1BpTURMZw?oc=5",
+     "resolu": true,
+     "source": "Haute Autorité de Santé",
+     "published": "2026-12-23",
+     "summary": "",
+     "feed": "droits-contrainte",
+     "categorie": "institutions"
+    },
+    {
+     "id": "udf9208bf",
+     "title": "Le gouvernement wallon mobilise deux millions d'euros pour la prévention en santé mentale",
+     "url": "https://www.medi-sphere.be/fr/actualites/le-gouvernement-wallon-mobilise-deux-millions-d-euros-pour-la-prevention-en-sante-mentale.html",
+     "gnews": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR19ybzh1Q3pKNDZYUGxDWGx6dURjMXA1VmdNZkxwZzhLUDBNWjZhTjJmRnFRY1FHTHhLYlF1WEhaTzB0VUtmNDJ5eFVLMGItcFJQNV9lZWxLVVRjNHo1YkNFS09zbkQ1ZFpNYlRkQV9VNVhJTzlKb3VGcVJUdWMwLXRSME5HRDRoSmtTanA5ME96dVV6TDdvWXVfMlp1bzJsLXV4R3RzRnA2anc4MURnN1V5OE0wcG5uX0oxeG5xakF6R2FqTTFuekZ1ZDJqTUQ4?oc=5",
+     "resolu": true,
+     "source": "Medi-Sphere",
+     "published": "2026-12-21",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "ub2635e22",
+     "title": "As a psychologist, here’s the one thing I would never do at Christmas",
+     "url": "https://www.independent.ie/lifestyle/health-wellbeing/mental-health/as-a-psychologist-heres-the-one-thing-i-would-never-do-at-christmas/a/165816176.html",
+     "gnews": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcWJSTTRyYW1ETlk1aFJNRVRGcE5QM3NYNFBtVS1rX2YxeFRzWWFkZnVOU014bU9zdG1wcmJMekp3dEZoU01qb0dUZWJsc1c4WVpsdHBjUnNRTXdmR2x5ZVl3RzluS2pxNXNNbGNHdjJqM0JJQkRBeURyZEdZR0FJWXE4TmtGeW9VNk5tSXBEVkxRT3dTOTRqZUUzb1UyOWFTSXU1ZFdYRTNheUREMWFXZEhzOEszRzNDQVR1OUE3Nklyb0FrZFhnUTdxSS1UOXEwWWR6UkRreFNfM1FpQmJ2c1hNaG9ZdE0?oc=5",
+     "resolu": true,
+     "source": "Irish Independent",
+     "published": "2026-12-21",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    }
+   ],
+   "collecte": "2026-12-26T11:12:40+00:00",
+   "sources": [
+    {
+     "cle": "politiques-soins",
+     "etat": "ok",
+     "retenus": 22
+    },
+    {
+     "cle": "stigmatisation",
+     "etat": "ok",
+     "retenus": 5
+    },
+    {
+     "cle": "droits-contrainte",
+     "etat": "ok",
+     "retenus": 4
+    },
+    {
+     "cle": "pair-aidance",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "societe",
+     "etat": "ok",
+     "retenus": 18
+    },
+    {
+     "cle": "communication",
+     "etat": "ok",
+     "retenus": 3
+    },
+    {
+     "cle": "culture",
+     "etat": "ok",
+     "retenus": 17
+    },
+    {
+     "cle": "international",
+     "etat": "ok",
+     "retenus": 13
+    },
+    {
+     "cle": "sante-mentale",
+     "etat": "ok",
+     "retenus": 6
+    },
+    {
+     "cle": "the-conversation-fr",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "le-monde-sante",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "guardian-mental-health",
+     "etat": "ok",
+     "retenus": 6
+    },
+    {
+     "cle": "nyt-health",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "stat-news",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "science-daily",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-digital",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-participation",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-suicide",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "spf",
+     "etat": "ok",
+     "retenus": 11
+    }
+   ]
+  },
   {
    "date": "2026-12-25",
    "items": [
