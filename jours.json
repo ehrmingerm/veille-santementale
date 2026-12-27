@@ -1,9 +1,280 @@
 {
- "maj": "2026-12-26T11:12:40+00:00",
- "jours_couverts": 62,
- "total": 1358,
+ "maj": "2026-12-27T11:21:30+00:00",
+ "jours_couverts": 63,
+ "total": 1372,
  "liens_non_resolus": 2,
  "jours": [
+  {
+   "date": "2026-12-27",
+   "items": [
+    {
+     "id": "ub7b6e421",
+     "title": "Bradford Bulls team up with local charity to tackle mental health stigma",
+     "url": "https://www.thetelegraphandargus.co.uk/news/26848526.bradford-bulls-join-forces-mind-mental-health-charity/",
+     "gnews": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUy1Fb00tU3VCYlJvdEtteGFHTmRHR19ZcWctOWJZcXJqb3dtejVWdWMtMFA1S1BXYi1TYlBZanoxdlFsZFg5M0VSQjZRSkNScFJIcUNqSkJSVl9aSUxzME05TTkwUUxGUHRZVkJkay05V0xfQWhZT1ZrOS1aMDNBM19IeUVWOVE2cGFZRURaNHNBcW1rY0FXcXU1cTBZcnlLUGozLXRhbFdjdDQ?oc=5",
+     "resolu": true,
+     "source": "Telegraph and Argus",
+     "published": "2026-12-27",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "ub862afbd",
+     "title": "The impact of failures in youth mental health services",
+     "url": "https://www.rte.ie/news/2026-in-review/2026/1227/1604039-camhs/",
+     "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DNVZpU0h5dEJpLUlSOW5TaW5XNXl0VlNsWXUzUlVZWTdKMGpzajJINHp4X2lhbzcwREhwOUFpd2wyQzJGOWxCa0x3ZktqNW9zeGdIMU1ZU2xJYkN4VjVCRHBGQXBNdnJkWGppdk55Q0k?oc=5",
+     "resolu": true,
+     "source": "RTE.ie",
+     "published": "2026-12-27",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "ua12a05eb",
+     "title": "\"Dépassé par le succès\", Alban Ivanov a sombré dans la dépression au point de commencer sa tournée avec \"clopes et whisky\"",
+     "url": "https://www.melty.fr/people/depasse-par-le-succes-alban-ivanov-a-sombre-dans-la-depression-au-point-de-commencer-sa-tournee-avec-clopes-et-whisky-2371863.html",
+     "gnews": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaEEtU0lfVjBzbEFESlhtUEZyN3BVdS1oSFNHV1BGRDdVZEdrM1R6R2UzS0JBNkdONTFWekM5UGdRYVpZMTVpR2Y0endlTENqblQ4RzhmWU1fUEZPaG9uRDhpbDdCSUFSdlNnNTNSTnN6TGdpNHpoaWFaZDFkb19aakx1T2dMMWNZRFNlcnh4alZVZUtNSVAyckg2b0pfLW05WUR6VXBxVkZEZS1GMkE0ck1HblJCdHNscVpIQVQwWE5ETnRQaVlVUjlMejlQX2ZkdVA4VEU2NEN5cFRmM0J0bWNCaGo5RldxaTNMS0t5OA?oc=5",
+     "resolu": true,
+     "source": "melty.fr",
+     "published": "2026-12-26",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u6e83da91",
+     "title": "« J’entends votre souffrance, on va trouver une solution, Anna » : à Tours, avec l’équipe soignante du 3114, la ligne d’écoute pour prévenir les suicides",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/26/j-entends-votre-souffrance-on-va-trouver-une-solution-anna-a-tours-avec-l-equipe-soignante-du-3114-la-ligne-d-ecoute-pour-prevenir-les-suicides_6825510_3224.html",
+     "gnews": "",
+     "resolu": true,
+     "source": "lemonde.fr",
+     "published": "2026-12-26",
+     "summary": "Le dispositif national de prévention du suicide, qui comprend 18 centres d’appels, voit le nombre de sollicitations croître alors que les hospitalisations de jeunes pour des tentatives de suicide et automutilations ont continué d’augmenter en 2025.",
+     "feed": "le-monde-sante",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "ucce486c",
+     "title": "\"C’est génial de pouvoir se libérer\" : la création au service de la santé mentale des jeunes au lycée de Bressuire",
+     "url": "https://www.lanouvellerepublique.fr/bressuire/c-est-genial-de-pouvoir-se-liberer-la-creation-au-service-de-la-sante-mentale-des-jeunes-au-lycee-de-bressuire-1798297210",
+     "gnews": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPVnQ3dGM3emRzd2hJXzlFVmJaRnUtYU5aTU1GTm82Q2xPcUg5WjN5bWFGSWJKMkhrVjNTam5NeFdwS2xrWFlNaDJfM2dSZEtoLUxsTThjNFltMGhybkZnMkktdmt0ZlpfZmYxVnFYYTFfdUY0ZXAtTjdqQXNZWFVoVDVrSkhKampkbG9YRUh6dkJ2SVQ2M3pTOGZIVi1xSTdRNVlaY29PYTlGR1BlbFBzcTF2UnA5QmpxeWJaRHlkQVVzNFVGYW9OTlBwUElBNHpZRzFyV2o1UWdfUWkzQk96aENoanFUN0JkczV2Mjdqb3ZZa21HbU45V3poOA?oc=5",
+     "resolu": true,
+     "source": "lanouvellerepublique.fr",
+     "published": "2026-12-26",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ufdaf4d0d",
+     "title": "\"J’ai été dépassé\" : l'acteur Alban Ivanov se confie sur son burn-out",
+     "url": "https://www.voici.fr/celebrites/il-ny-a-pas-de-formation-au-succes-et-jai-ete-depasse-alban-ivanov-revient-sur-son-burn-out-833111",
+     "gnews": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdy1udVNOSXRFMXF0cVRhYXZpc0tZYzNmbF8tMnF0QkotekpSeGFiV2xEeGJic3M3MEt2djc5R2pXOENtbmE5WURJOGlUS1B1U0ZyZ2RLZHNmZG1pR3ZQVFc4dWM1ZDNGMXV2aE1sdEh3VWZPZHpCZi0xRmluN1pOa2FFZFlaeF94WDVYZ1JONm53X0pWNHJjSkRoOW5wbEhlenctczEwdUFJai01cW9BcGFkUXduVUV3eDI0UzZHa1VLLXg4UnlBV1lR?oc=5",
+     "resolu": true,
+     "source": "Voici",
+     "published": "2026-12-26",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u48251a5d",
+     "title": "\"Loneliness influencers\", ou l'art de romantiser la solitude : \"Elle accroît le risque de problèmes de santé mentale comme l'anxiété et la dépression\"",
+     "url": "https://www.dhnet.be/lifestyle/psycho/2026/12/26/loneliness-influencers-ou-lart-de-romantiser-la-solitude-elle-accroit-le-risque-de-problemes-de-sante-mentale-comme-lanxiete-et-la-depression-XT6IVC4AEFA35GZECNJCPG43FY/",
+     "gnews": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOTXVXRzk1cUhKYUg0Z0NSTnVyQndoSHBncFEway01b1ZFVUxCZk1RSWVuTDJKOTlCeFFPMDhUaTg1UlByTWM1UjR0OV9kcHZIZkV6c05WVWdTUjQ1TkItQUthaEV3TzhqNEpzSXVHR3NISXFBQVBjaHllVGZmTjU4bHkxeUlLOTJnVDhpMTFjSDlqWjZzN1g2WDlGR2NHXzZoOHdaUXktS3Z2Y05aamUzUnh6dUdfcDdRVWZXMFBSZzNVeTRlbmpBbDNlOTR2SndGVTVxZFNycDJOcEp3eF9INHJDVWRwX2JmTmdidU1GcU1xb0VvRVZGVE8teklyWVZ6ZHRoTy1aSDZ0RjVtdGZ4cGdaMmVqRmhmeGdGSXgwdlhhQXl6cmJzaUgxNGtRUGZwbzM1T2tscTI1bm5QTng4?oc=5",
+     "resolu": true,
+     "source": "DHnet",
+     "published": "2026-12-26",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "ue065425f",
+     "title": "Santé mentale des réfugiés : l'épreuve du déracinement",
+     "url": "https://www.rts.ch/info/sante/2026/article/sante-mentale-des-refugies-l-epreuve-du-deracinement-29456487.html",
+     "gnews": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOckdFTXZ5WUp6cDhMc0RFbll5OGFybnRJSl9saUd4MU5nWjlyVGlUVzVtc2duX0NTcDNCeG9UbFhMS2xFUXhvazZubWlkQkRsbWFHWnJ2S2xSRXpfbnplbjJnT29zM3JoMW02N0k3N0tpdWx1aFo4MGc3YlNCLTFLOEpLbHY1ekE0S1cybEk4azd4WVkwOUVEam5ZUW5obnVHQnA4NXc1ODktMXdpVlE?oc=5",
+     "resolu": true,
+     "source": "rts.ch",
+     "published": "2026-12-26",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "ub667f09e",
+     "title": "Alban Ivanov revient sur sa dépression et le prix du succès",
+     "url": "https://karlobag.eu/fr/divertissement/alban-ivanov-evoque-sa-depression-le-prix-du-succes-et-le-rythme-eprouvant-de-sa-8b2z3/",
+     "gnews": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMV9uQzlvM29Ca2xGZXVNZ0VwMkEzWkRFTkJiX2xEWllNTlRTd1N2NGU5akJ1OWJVNmZuVzJoMkVSeFpGTHhkV0E0YVNNUDNNbl8ybGVRTmNFM21TeTQ5eDcwU3o0cVNBRW5WMGZzSFlpam9LM1NHOHdaa1dyMldsa1lzdEhLNlBnWUU0X2gtYnNrVG1Iazc2OUs0WDJldnd2bEtCN21nWVMtaTU5RUJjdWVzemxXRlJtUFpRbUgyc0xOeVk?oc=5",
+     "resolu": true,
+     "source": "KarloBag.eu",
+     "published": "2026-12-26",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "ua437d486",
+     "title": "Can Diet Weaken, or Strengthen, Mental Health?",
+     "url": "https://www.nytimes.com/2026/12/26/science/can-diet-weaken-or-strengthen-mental-health.html",
+     "gnews": "",
+     "resolu": true,
+     "source": "nytimes.com",
+     "published": "2026-12-26",
+     "summary": "Psychiatrists are intrigued by the possibility, but the evidence is far from conclusive.",
+     "feed": "nyt-health",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u6a826396",
+     "title": "Wexford Stout Guzzlers smash fundraising target for mental health and cancer charities",
+     "url": "https://www.independent.ie/county/wexford/wexford-stout-guzzlers-smash-fundraising-target-for-mental-health-and-cancer-charities/a/166113166.html",
+     "gnews": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMFhjOU1hRWl4V09uYkw2M251bHhQMDViSVlpUVNyd19LYWJIU1pQeU1MMi1LaEY3Q1ltejBqTnpvWGFBWWZ4b3E1N1VCWG4tcmdRYXBUSmswakF1ZVNnME40SjU0cGQ2MExWWnlkZUxFeFhJeWRHSTRBN0ZVOGpmX2QwLTFVSzhELThfaWQzblpobDZqdzFXNUR4M1gxWTFBQ2tYd2R0RklPUWZteXhqUTN5dVpmSUg1OE5oVFIzRzF1UXBVZFZjSjZJRkdscTFpNjlxSURUbDhPcnJYdGc?oc=5",
+     "resolu": true,
+     "source": "Irish Independent",
+     "published": "2026-12-25",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u6e91997a",
+     "title": "Polynésie : plusieurs îles placées en vigilance rouge à l’approche de la dépression tropicale Zita, des rafales de vent à 150 km/h attendues",
+     "url": "https://www.leparisien.fr/meteo/polynesie-plusieurs-iles-placees-en-vigilance-rouge-a-lapproche-de-la-depression-tropicale-zita-des-rafales-de-vent-a-150-kmh-attendues-23-12-2026-U33CGU73HNFPXICOOWVMYZSEHM.php",
+     "gnews": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOd1ZJY2ZudVNyT0hwOVJ4aW8yU2xFY3BRbXNuRGxjUHU5N0JLNTdhSVJMSktyRnRuTzdieUo2c3BtRjAxcFhseU01X1ViWVcySHRXb0E0Yklxa19jTjFFaVVrbGk0QmV2R1EyZU1XMVlmTnM4MWJjaTBTRVFyQ0RQb0ZtbE9oTzdyMzhxR3ZfdE9VTkJUcjhOWGlXeFJSREU2RFZ3WTd6STdmUTdXRll4bTYwUFZWQ3FKQ2hYQl8zRXVfdVA4Y1oxaWZ5Zmd2Y1ZyODN3bC1zeEcyQmFOT0FmVERXR0Q4WW9obHFEWXVyb210T2JIZjdMU3FjT3lBWkhpTXVfaG9Nb0locW04VExqQ3o0SnFfY181TmxQbWRwbGpENWZfX2JKUDlhcU5Hc2V5ZjB3?oc=5",
+     "resolu": true,
+     "source": "Le Parisien",
+     "published": "2026-12-23",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "ub5d48278",
+     "title": "Psychiatrie : ce « goulot d’étranglement à la sortie d’hospitalisation » que déplore la Chambre régionale des comptes",
+     "url": "https://www.estrepublicain.fr/magazine-sante/2026/12/23/psychiatrie-ce-goulot-d-etranglement-a-la-sortie-d-hospitalisation-que-deplore-la-chambre-regionale-des-comptes",
+     "gnews": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZnJUTVFyQkVLSzNBeUN6SHFaN09RZWJuRldZZjZqS19Xc0xWMEpSbDZzR2lEX3JnTjRrYkpHcWZQNmgxMVFRZjR2RWl4LVppQXotdjJPTnRLN1B2YU82Z0NSbnFuYlg5UTAzLVptYTAwR0h6SU15VldXUXlsRW5JMjZia2xYZmNMMzNGal9XUnRqM0RfYTVLRVhxWWY5aFNrc1I0LTZwamJtc1ktMXhJM1liMjZydkRRa1l5R1hSMWVwTVZRSEdnclIxU3RrNGZLYnlmX0NtY0xqNXRrS05rMlpKQlRtWWZuNDRybVBTNG52ajJROGloSVlTWQ?oc=5",
+     "resolu": true,
+     "source": "L'Est Républicain",
+     "published": "2026-12-23",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ue5380102",
+     "title": "Mental health: ‘Work with people experiencing extreme hardship can be challenging and rewarding’",
+     "url": "https://msf.org.au/article/stories-patients-staff/mental-health-work-people-experiencing-extreme-hardship-can-be",
+     "gnews": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYXpXU3prSzZyMU94a2FaSTlEX2ptbEtvVWhNMjh3YkhyMU53b0tsLU5qTEtUVUtyemZJVzNXOTVXWDgxUlZoelpRWUwtN2x0NTFJU19BekxEQzFBLW14SHVZNDRmRmJRNjZtNFVWcHB3S3RGMG1uTGtvckN6c29lZ0w2M0NqMjFaMjNCbHNrdkgtREx2TXlWVXgwbHBOZEZOdlBTODQwb0o2QmhaVTFuYU5R?oc=5",
+     "resolu": true,
+     "source": "MSF Australia",
+     "published": "2026-12-20",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    }
+   ],
+   "collecte": "2026-12-27T11:21:30+00:00",
+   "sources": [
+    {
+     "cle": "politiques-soins",
+     "etat": "ok",
+     "retenus": 21
+    },
+    {
+     "cle": "stigmatisation",
+     "etat": "ok",
+     "retenus": 6
+    },
+    {
+     "cle": "droits-contrainte",
+     "etat": "ok",
+     "retenus": 6
+    },
+    {
+     "cle": "pair-aidance",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "societe",
+     "etat": "ok",
+     "retenus": 18
+    },
+    {
+     "cle": "communication",
+     "etat": "ok",
+     "retenus": 4
+    },
+    {
+     "cle": "culture",
+     "etat": "ok",
+     "retenus": 23
+    },
+    {
+     "cle": "international",
+     "etat": "ok",
+     "retenus": 16
+    },
+    {
+     "cle": "sante-mentale",
+     "etat": "ok",
+     "retenus": 6
+    },
+    {
+     "cle": "the-conversation-fr",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "le-monde-sante",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "guardian-mental-health",
+     "etat": "ok",
+     "retenus": 6
+    },
+    {
+     "cle": "nyt-health",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "stat-news",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "science-daily",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-digital",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-participation",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-suicide",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "spf",
+     "etat": "ok",
+     "retenus": 11
+    }
+   ]
+  },
   {
    "date": "2026-12-26",
    "items": [
