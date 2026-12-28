@@ -1,9 +1,232 @@
 {
- "maj": "2026-12-27T11:21:30+00:00",
- "jours_couverts": 63,
- "total": 1372,
+ "maj": "2026-12-28T13:34:56+00:00",
+ "jours_couverts": 64,
+ "total": 1382,
  "liens_non_resolus": 2,
  "jours": [
+  {
+   "date": "2026-12-28",
+   "items": [
+    {
+     "id": "u35bef0f1",
+     "title": "Matthias Brunn, psychiatre : « Il faudrait pouvoir mesurer les effets d’une politique du logement sur la santé mentale »",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/28/matthias-brunn-psychiatre-il-faudrait-pouvoir-mesurer-les-effets-d-une-politique-du-logement-sur-la-sante-mentale_6826042_3232.html",
+     "gnews": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNSE9QVkMzblI3aTNTaThpZUJOV2dMNHAxMmhMVHVYRWRybzVYZ1F0Qm54ZmxGX0xvS2xRQjZ1RXY1ZXNVMjRsX3VPQ3F6NEl0S0NldnY3LVNTamFrclZNU3h2SXV6SlRtYkFuTHR6eWlqNGdTSlBPNmpRa1VGa3M4V2JuQ3JseWFDcGJ1X0FjNGdjZ2UyUERaRUpWdllHVXdIQmNpd3pMbHdHZXFVOXRhNmZfUERfQnM2WU9wSDVoQ25oN0d5Z2o4bWg5eHJkakwxRkJ4SE1UcFR4Zy1zSF9PTmZNVTlhclhGMmdrN2xHaURFV25Ia0U2RG5TR2ZHWE5fRGxrZU5va2M1SkU?oc=5",
+     "resolu": true,
+     "source": "Le Monde.fr",
+     "published": "2026-12-28",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u4b6e22de",
+     "title": "Quiévrechain cible la santé mentale et l’autonomie des jeunes dans son nouveau projet éducatif",
+     "url": "https://www.lavoixdunord.fr/1767195/article/2026-12-28/quievrechain-cible-la-sante-mentale-et-l-autonomie-des-jeunes-dans-son-nouveau",
+     "gnews": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNUp1dVJJWU81UVo1eE1LdXhHRTBEQ0pZR0stejlBOGlUZ01ScVdJYkVieG9kQk53N1RReVFueHZQME00LXdLcDREUWRXV3VSa2ozQmtqc3k1OF96QzJaS1hzejNkTi1nQVJIVUNiaE15cUxWaG1JLU5OUGlfaUZuSWQtMkVnaDNqMTJOcGhwZW5pc0Y0c2w0dnBLWXktY1VibzdYOU5hdDJPTHZWRXNhbVN1OEx2d05BMHJEc3djUHppSURkaGdQRmk3emhKdw?oc=5",
+     "resolu": true,
+     "source": "La Voix du Nord",
+     "published": "2026-12-28",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u73b6c77d",
+     "title": "Orléans : l'atelier \"Vibe & Vie\" sensibilise les jeunes aux réseaux sociaux et à la santé mentale",
+     "url": "https://www.larep.fr/orleans-45000/loisirs/orleans-l-atelier-vibe-vie-sensibilise-les-jeunes-aux-reseaux-sociaux-et-a-la-sante-mentale_15118808/",
+     "gnews": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYTVkbFBRX3VJZFVFZFBxLV9jWlVaeHEzTkluMkFER2RoNnBXelBkVDQzdGc3TGUzMmJ2ZW1KU0Q2UEdyOGpMVkx4NTRUZlFjclRVTDlIR0lfcTVHS0FjalF4azc5eHAxd2QzQUxHc1ZmbzdIRzJpQTBORWhmdmctZjlhakpnQ25QamFIOU5YNWx0bWtuellvbHRkdGhyVFZwaTEwc3BuMDF4TTV0LVlGNXdFLU8xZU40cnVIbElLQ1ZsMHRxNHg0ZFhaaEVBRjQ2bzAzbmtKZ1lWZWdQ?oc=5",
+     "resolu": true,
+     "source": "La République du Centre",
+     "published": "2026-12-28",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u3fe5dfe8",
+     "title": "Difficultés scolaires, trouble du comportement, dépression… \"On constate une précocité de tous les problèmes chez les jeunes\"",
+     "url": "https://www.dhnet.be/actu/belgique/2026/12/28/difficultes-scolaires-trouble-du-comportement-depression-on-constate-une-precocite-de-tous-les-problemes-chez-les-jeunes-2CYC6QT2DVGFVBPVM3D45MFWMQ/",
+     "gnews": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPSHBLM055WEVSNU9LRTVOa3BwSm5nX2d6Z2lWN2Z3QVFPQmtMbkp4TTFJYXNua2tQNXZncTdaUHdKczU3LS1hSnAtZzllaU1QOTlSUnBJZkNKS2xkaTBYVldMSEVzcHAyWHpwUjlSd0RvdlJralBhOTRBc0FiVWhQLUltYUhQR1BYa2J3REFORjc4Nll3RkVLRlBOVlhsSjhTRXlHUFFHZFZWaTBzNDg2b0pERjJoRHZ3SEsxdDNRR1poNjJEX1YzSzFQT21hMmRkWG5sWVRsX3JUQ3JrdjNjeVM5cHRDY0pmU29qTmlwaEdjazZYcjJYSllqaENfb2tUYkRncHRRMWVwb0hubHlpb0RsMk5OSE56YWtFQmd3RQ?oc=5",
+     "resolu": true,
+     "source": "DHnet",
+     "published": "2026-12-28",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "uca9bbdd3",
+     "title": "Suicide prevention training could be mandatory for England’s social workers after parent-carer’s death",
+     "url": "https://www.theguardian.com/society/2026/dec/28/england-social-workers-mandatory-suicide-prevention-training-matilda-davis",
+     "gnews": "",
+     "resolu": true,
+     "source": "theguardian.com",
+     "published": "2026-12-28",
+     "summary": "Exclusive: Matilda Davis’s family campaign for change after she told professionals she was struggling before killing herself England’s 100,000 social workers will have mandatory suicide prevention training under plans being considered by ministers after the death of an “inspirational” parent-carer. Matilda Davis, 36, k…",
+     "feed": "guardian-mental-health",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u1fa5ed67",
+     "title": "Trop d'écrans, pas assez de liens : le sport peut-il sauver notre santé mentale ?",
+     "url": "https://www.pourquoidocteur.fr/Articles/Question-d-actu/56617-Trop-d-ecrans-liens-sport-peut-il-sauver-sante-mentale",
+     "gnews": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQVlGcnUtOGo0QVcwYldTdG4yNVVLQktCenM5TzVweTNmVzVzMkJDTElqS2I1Tk9QVnJ3VVV4LU9zT0RucHpQV2VXSlBDMG1MSjlIRWd5MldZMG5KU3cwWXZRTzYxd3F2ZXdnUzJZdWwxLTVwVllDMk50VHFFX2lFdkNJVncxZm11VHphcUdRaE1kWnRjZjIyVEVhOXdxcF9aUDZGTDZJXy05TDNEWjFKQlBGTEY5UU0?oc=5",
+     "resolu": true,
+     "source": "Pourquoi Docteur",
+     "published": "2026-12-27",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "uff1deccd",
+     "title": "Pédopsychiatrie : « Nous assistons à la mise en place d’une médecine purement gestionnaire »",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/27/pedopsychiatrie-nous-assistons-a-la-mise-en-place-d-une-medecine-purement-gestionnaire_6825886_3232.html",
+     "gnews": "",
+     "resolu": true,
+     "source": "lemonde.fr",
+     "published": "2026-12-27",
+     "summary": "La pédopsychiatrie souffre cruellement de la quête d’économies budgétaires, réalisées au détriment de la qualité des soins, dénonce, dans une tribune au « Monde », un collectif de professionnels de santé, de directeurs d’institutions, de responsables d’associations et de parents.",
+     "feed": "le-monde-sante",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u1133dd0c",
+     "title": "Mental health football team gets new kit thanks to sponsorship",
+     "url": "https://www.voicenewspapers.co.uk/news/charity-football-mens-health-sponsorship-truro-1420961",
+     "gnews": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVlJOYzNCODVQMHdRUWFERDF1YVBWempxS0RETzJXbnFkTWxtZTBUbU5GVndKQ000emhPY3dEZjRCb0lxenB6ZnNQZ0tJU1B2cktMcTRIZV9Xc0FRbGRwTHVkSXQ1cUVjTnN1c3RHR1JZemNrLWR3eVFsdlBkSUQ0WThzZUZnd0NRdFpXLTJ1M2lhSlpvWGZWeQ?oc=5",
+     "resolu": true,
+     "source": "Voice (Cornwall)",
+     "published": "2026-12-27",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u468c8ea3",
+     "title": "Bourg-en-Bresse. Santé mentale : dans cette imprimerie, on réapprend à travailler pour se soigner",
+     "url": "https://www.leprogres.fr/sante/2026/12/26/sante-mentale-dans-cette-imprimerie-on-reapprend-a-travailler-pour-se-soigner",
+     "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZXk0T0tUcmp1dUZ5ZW5IUTkxNTVxcDJUMnF2MzdQQTZINlB4bEVOSjAwNVgtYlVaRUw1bU5iUXJSZjRmbXYtVWd4UnBrMjYycVk0UjBzbXZLTk92N05hZ0N4akprdjFXSHpwa2R1MzBYbTdFNzE2WHRVV1Btb3hfMFZBWG1BUFVQSUxYdnZvN1BFYTYwQzRJWDl5X2kzUWFDd0pnaW4wMzRScFdjQS03Z3pGTGJQemx2RXRJ?oc=5",
+     "resolu": true,
+     "source": "Le Progrès",
+     "published": "2026-12-26",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u15ff6639",
+     "title": "Pas de surrisque de burn-out au travail pour la génération Z, mais un engagement moindre",
+     "url": "https://bx1.be/categories/news/pas-de-surrisque-de-burn-out-au-travail-pour-la-generation-z-mais-un-engagement-moindre/",
+     "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcTA5VnJySmVUWTBxQXZOQ1BhaktjR3FGUzRBb2dCRlBFWENPdGNxUW45NDJoN3dxRWtNd0Y2dDVaSnNtWUJfcEZxTm9lZFNvemx1aVREbFoyZklGekNfSWxsSjBSaEg3a2pSRVpXb25Uck1IZVlFQzB1aWpZeUFRd2ZKT3k5QVIwOFhOTTBiRlZCOVJEWUhZZk1zOXZvWmJkRFpoV05scEw4N0dyaFBBeTRxTG8zbHI5OTV3?oc=5",
+     "resolu": true,
+     "source": "BX1",
+     "published": "2026-12-22",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-etrangere"
+    }
+   ],
+   "collecte": "2026-12-28T13:34:56+00:00",
+   "sources": [
+    {
+     "cle": "politiques-soins",
+     "etat": "ok",
+     "retenus": 17
+    },
+    {
+     "cle": "stigmatisation",
+     "etat": "ok",
+     "retenus": 5
+    },
+    {
+     "cle": "droits-contrainte",
+     "etat": "ok",
+     "retenus": 5
+    },
+    {
+     "cle": "pair-aidance",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "societe",
+     "etat": "ok",
+     "retenus": 22
+    },
+    {
+     "cle": "communication",
+     "etat": "echec: HTTP Error 429: Too Many Requests",
+     "retenus": 0
+    },
+    {
+     "cle": "culture",
+     "etat": "ok",
+     "retenus": 19
+    },
+    {
+     "cle": "international",
+     "etat": "ok",
+     "retenus": 12
+    },
+    {
+     "cle": "sante-mentale",
+     "etat": "ok",
+     "retenus": 6
+    },
+    {
+     "cle": "the-conversation-fr",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "le-monde-sante",
+     "etat": "ok",
+     "retenus": 3
+    },
+    {
+     "cle": "guardian-mental-health",
+     "etat": "ok",
+     "retenus": 6
+    },
+    {
+     "cle": "nyt-health",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "stat-news",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "science-daily",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-digital",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-participation",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-suicide",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "spf",
+     "etat": "ok",
+     "retenus": 11
+    }
+   ]
+  },
   {
    "date": "2026-12-27",
    "items": [

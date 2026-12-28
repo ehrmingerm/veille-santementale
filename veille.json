@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-27T11:21:30+00:00",
+ "genere": "2026-12-28T13:34:56+00:00",
  "fenetre_jours": 7,
  "sources": [
   {
@@ -7,16 +7,12 @@
    "type": "google",
    "requete": "(\"santé mentale\" OR psychiatrie) (réforme OR financement OR pénurie OR \"feuille de route\" OR ministère OR \"agence régionale de santé\" OR hôpital OR \"secteur psychiatrique\")",
    "etat": "ok",
-   "bruts": 68,
-   "retenus": 21,
+   "bruts": 63,
+   "retenus": 17,
    "hors_champ": 13,
    "hors_fenetre": 0,
-   "hors_zone": 34,
+   "hors_zone": 33,
    "ecartes": [
-    [
-     "mapexpress.ma",
-     4
-    ],
     [
      "mapnews.ma",
      4
@@ -34,7 +30,11 @@
      2
     ],
     [
-     "informat.ro",
+     "mapexpress.ma",
+     2
+    ],
+    [
+     "vietnam.vn",
      2
     ],
     [
@@ -52,11 +52,11 @@
    "type": "google",
    "requete": "(\"santé mentale\" OR psychiatrie OR \"troubles psychiques\") (stigmatisation OR \"idées reçues\" OR préjugés OR représentations OR \"regard sur\" OR tabou)",
    "etat": "ok",
-   "bruts": 13,
-   "retenus": 6,
-   "hors_champ": 2,
+   "bruts": 15,
+   "retenus": 5,
+   "hors_champ": 3,
    "hors_fenetre": 0,
-   "hors_zone": 5,
+   "hors_zone": 7,
    "ecartes": [
     [
      "ledevoir.com",
@@ -64,6 +64,10 @@
     ],
     [
      "957kyk.com",
+     1
+    ],
+    [
+     "info-chalon.com",
      1
     ],
     [
@@ -77,6 +81,10 @@
     [
      "lareleve.ma",
      1
+    ],
+    [
+     "xibaaru.sn",
+     1
     ]
    ]
   },
@@ -86,8 +94,8 @@
    "requete": "psychiatrie (contention OR isolement OR \"soins sans consentement\" OR \"hospitalisation sous contrainte\" OR \"droits des patients\" OR \"contrôleur des lieux de privation\")",
    "etat": "ok",
    "bruts": 8,
-   "retenus": 6,
-   "hors_champ": 0,
+   "retenus": 5,
+   "hors_champ": 1,
    "hors_fenetre": 0,
    "hors_zone": 2,
    "ecartes": [
@@ -106,10 +114,10 @@
    "type": "google",
    "requete": "(\"pair-aidance\" OR \"pair-aidant\" OR \"pair-aidants\" OR \"médiateur de santé pair\" OR \"savoir expérientiel\" OR rétablissement OR \"groupe d'entraide mutuelle\") (\"santé mentale\" OR psychiatrie OR \"troubles psychiques\")",
    "etat": "ok",
-   "bruts": 51,
+   "bruts": 52,
    "retenus": 0,
    "hors_champ": 0,
-   "hors_fenetre": 51,
+   "hors_fenetre": 52,
    "hors_zone": 0,
    "ecartes": []
   },
@@ -118,42 +126,42 @@
    "type": "google",
    "requete": "\"santé mentale\" (jeunes OR adolescents OR étudiants OR écrans OR \"réseaux sociaux\" OR travail OR \"intelligence artificielle\" OR \"grande cause\")",
    "etat": "ok",
-   "bruts": 64,
-   "retenus": 18,
-   "hors_champ": 17,
+   "bruts": 65,
+   "retenus": 22,
+   "hors_champ": 20,
    "hors_fenetre": 0,
-   "hors_zone": 29,
+   "hors_zone": 23,
    "ecartes": [
     [
      "lesaffaires.com",
-     12
-    ],
-    [
-     "ledevoir.com",
-     2
+     10
     ],
     [
      "vietnam.vn",
      2
     ],
     [
-     "helloasso.com",
+     "mafamillezen.com",
      1
     ],
     [
-     "leconomistedufaso.com",
+     "courriercadres.com",
      1
     ],
     [
-     "tatlerasia.com",
+     "lyon-entreprises.com",
      1
     ],
     [
-     "lhemicycle.com",
+     "info-chalon.com",
      1
     ],
     [
-     "ch.zonebourse.com",
+     "ledevoir.com",
+     1
+    ],
+    [
+     "mobile.telquel.ma",
      1
     ]
    ]
@@ -162,73 +170,32 @@
    "cle": "communication",
    "type": "google",
    "requete": "(\"santé mentale\" OR psychiatrie) (campagne OR sensibilisation OR \"prise de parole\" OR témoignage OR \"parle de sa dépression\" OR \"a révélé souffrir\")",
-   "etat": "ok",
-   "bruts": 23,
-   "retenus": 4,
-   "hors_champ": 3,
+   "etat": "echec: HTTP Error 429: Too Many Requests",
+   "bruts": 0,
+   "retenus": 0,
+   "hors_champ": 0,
    "hors_fenetre": 0,
-   "hors_zone": 16,
-   "ecartes": [
-    [
-     "aufeminin.com",
-     2
-    ],
-    [
-     "fondation-fondamental.org",
-     1
-    ],
-    [
-     "helloasso.com",
-     1
-    ],
-    [
-     "finance-investissement.com",
-     1
-    ],
-    [
-     "boston.gov",
-     1
-    ],
-    [
-     "lesaffaires.com",
-     1
-    ],
-    [
-     "laction.com",
-     1
-    ],
-    [
-     "tunisienumerique.com",
-     1
-    ]
-   ]
+   "hors_zone": 0,
+   "ecartes": []
   },
   {
    "cle": "culture",
    "type": "google",
    "requete": "(\"santé mentale\" OR psychiatrie OR \"trouble bipolaire\" OR dépression) (livre OR essai OR roman OR documentaire OR série OR film OR podcast OR \"bande dessinée\")",
    "etat": "ok",
-   "bruts": 60,
-   "retenus": 23,
-   "hors_champ": 12,
+   "bruts": 57,
+   "retenus": 19,
+   "hors_champ": 20,
    "hors_fenetre": 0,
-   "hors_zone": 25,
+   "hors_zone": 18,
    "ecartes": [
     [
      "actu.orange.fr",
-     5
-    ],
-    [
-     "mapnews.ma",
      3
     ],
     [
-     "outremers360.com",
+     "mapnews.ma",
      2
-    ],
-    [
-     "fondation-fondamental.org",
-     1
     ],
     [
      "programme-tv.net",
@@ -245,6 +212,14 @@
     [
      "k6fm.com",
      1
+    ],
+    [
+     "sports.orange.fr",
+     1
+    ],
+    [
+     "vietnam.vn",
+     1
     ]
    ]
   },
@@ -253,22 +228,26 @@
    "type": "google",
    "requete": "\"mental health\" (stigma OR \"mental health policy\" OR \"mental health services\" OR coercion OR \"peer support\" OR \"lived experience\" OR \"media coverage\")",
    "etat": "ok",
-   "bruts": 55,
-   "retenus": 16,
+   "bruts": 60,
+   "retenus": 12,
    "hors_champ": 1,
    "hors_fenetre": 0,
-   "hors_zone": 38,
+   "hors_zone": 47,
    "ecartes": [
+    [
+     "bsinews.id",
+     3
+    ],
+    [
+     "bioengineer.org",
+     2
+    ],
     [
      "newsbreak.com",
      2
     ],
     [
-     "calmatters.org",
-     1
-    ],
-    [
-     "nbcmiami.com",
+     "independent.com",
      1
     ],
     [
@@ -281,10 +260,6 @@
     ],
     [
      "chandleraz.gov",
-     1
-    ],
-    [
-     "thefp.com",
      1
     ],
     [
@@ -312,8 +287,8 @@
    "etat": "ok",
    "bruts": 25,
    "retenus": 0,
-   "hors_champ": 4,
-   "hors_fenetre": 21,
+   "hors_champ": 5,
+   "hors_fenetre": 20,
    "hors_zone": 0,
    "ecartes": []
   },
@@ -323,8 +298,8 @@
    "requete": "",
    "etat": "ok",
    "bruts": 20,
-   "retenus": 2,
-   "hors_champ": 15,
+   "retenus": 3,
+   "hors_champ": 14,
    "hors_fenetre": 3,
    "hors_zone": 0,
    "ecartes": []
@@ -348,8 +323,8 @@
    "etat": "ok",
    "bruts": 20,
    "retenus": 1,
-   "hors_champ": 11,
-   "hors_fenetre": 8,
+   "hors_champ": 10,
+   "hors_fenetre": 9,
    "hors_zone": 0,
    "ecartes": []
   },
@@ -426,174 +401,126 @@
    "ecartes": []
   }
  ],
- "nouveaux": 14,
+ "nouveaux": 10,
  "items": [
   {
-   "id": "ub7b6e421",
-   "title": "Bradford Bulls team up with local charity to tackle mental health stigma",
-   "url": "https://www.thetelegraphandargus.co.uk/news/26848526.bradford-bulls-join-forces-mind-mental-health-charity/",
-   "gnews": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUy1Fb00tU3VCYlJvdEtteGFHTmRHR19ZcWctOWJZcXJqb3dtejVWdWMtMFA1S1BXYi1TYlBZanoxdlFsZFg5M0VSQjZRSkNScFJIcUNqSkJSVl9aSUxzME05TTkwUUxGUHRZVkJkay05V0xfQWhZT1ZrOS1aMDNBM19IeUVWOVE2cGFZRURaNHNBcW1rY0FXcXU1cTBZcnlLUGozLXRhbFdjdDQ?oc=5",
+   "id": "u35bef0f1",
+   "title": "Matthias Brunn, psychiatre : « Il faudrait pouvoir mesurer les effets d’une politique du logement sur la santé mentale »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/28/matthias-brunn-psychiatre-il-faudrait-pouvoir-mesurer-les-effets-d-une-politique-du-logement-sur-la-sante-mentale_6826042_3232.html",
+   "gnews": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNSE9QVkMzblI3aTNTaThpZUJOV2dMNHAxMmhMVHVYRWRybzVYZ1F0Qm54ZmxGX0xvS2xRQjZ1RXY1ZXNVMjRsX3VPQ3F6NEl0S0NldnY3LVNTamFrclZNU3h2SXV6SlRtYkFuTHR6eWlqNGdTSlBPNmpRa1VGa3M4V2JuQ3JseWFDcGJ1X0FjNGdjZ2UyUERaRUpWdllHVXdIQmNpd3pMbHdHZXFVOXRhNmZfUERfQnM2WU9wSDVoQ25oN0d5Z2o4bWg5eHJkakwxRkJ4SE1UcFR4Zy1zSF9PTmZNVTlhclhGMmdrN2xHaURFV25Ia0U2RG5TR2ZHWE5fRGxrZU5va2M1SkU?oc=5",
    "resolu": true,
-   "source": "Telegraph and Argus",
-   "published": "2026-12-27",
+   "source": "Le Monde.fr",
+   "published": "2026-12-28",
    "summary": "",
-   "feed": "international",
-   "categorie": "presse-etrangere"
-  },
-  {
-   "id": "ub862afbd",
-   "title": "The impact of failures in youth mental health services",
-   "url": "https://www.rte.ie/news/2026-in-review/2026/1227/1604039-camhs/",
-   "gnews": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DNVZpU0h5dEJpLUlSOW5TaW5XNXl0VlNsWXUzUlVZWTdKMGpzajJINHp4X2lhbzcwREhwOUFpd2wyQzJGOWxCa0x3ZktqNW9zeGdIMU1ZU2xJYkN4VjVCRHBGQXBNdnJkWGppdk55Q0k?oc=5",
-   "resolu": true,
-   "source": "RTE.ie",
-   "published": "2026-12-27",
-   "summary": "",
-   "feed": "international",
-   "categorie": "presse-etrangere"
-  },
-  {
-   "id": "ua12a05eb",
-   "title": "\"Dépassé par le succès\", Alban Ivanov a sombré dans la dépression au point de commencer sa tournée avec \"clopes et whisky\"",
-   "url": "https://www.melty.fr/people/depasse-par-le-succes-alban-ivanov-a-sombre-dans-la-depression-au-point-de-commencer-sa-tournee-avec-clopes-et-whisky-2371863.html",
-   "gnews": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaEEtU0lfVjBzbEFESlhtUEZyN3BVdS1oSFNHV1BGRDdVZEdrM1R6R2UzS0JBNkdONTFWekM5UGdRYVpZMTVpR2Y0endlTENqblQ4RzhmWU1fUEZPaG9uRDhpbDdCSUFSdlNnNTNSTnN6TGdpNHpoaWFaZDFkb19aakx1T2dMMWNZRFNlcnh4alZVZUtNSVAyckg2b0pfLW05WUR6VXBxVkZEZS1GMkE0ck1HblJCdHNscVpIQVQwWE5ETnRQaVlVUjlMejlQX2ZkdVA4VEU2NEN5cFRmM0J0bWNCaGo5RldxaTNMS0t5OA?oc=5",
-   "resolu": true,
-   "source": "melty.fr",
-   "published": "2026-12-26",
-   "summary": "",
-   "feed": "culture",
-   "categorie": "presse-regionale"
-  },
-  {
-   "id": "u6e83da91",
-   "title": "« J’entends votre souffrance, on va trouver une solution, Anna » : à Tours, avec l’équipe soignante du 3114, la ligne d’écoute pour prévenir les suicides",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/26/j-entends-votre-souffrance-on-va-trouver-une-solution-anna-a-tours-avec-l-equipe-soignante-du-3114-la-ligne-d-ecoute-pour-prevenir-les-suicides_6825510_3224.html",
-   "gnews": "",
-   "resolu": true,
-   "source": "lemonde.fr",
-   "published": "2026-12-26",
-   "summary": "Le dispositif national de prévention du suicide, qui comprend 18 centres d’appels, voit le nombre de sollicitations croître alors que les hospitalisations de jeunes pour des tentatives de suicide et automutilations ont continué d’augmenter en 2025.",
-   "feed": "le-monde-sante",
+   "feed": "societe",
    "categorie": "presse-nationale"
   },
   {
-   "id": "ucce486c",
-   "title": "\"C’est génial de pouvoir se libérer\" : la création au service de la santé mentale des jeunes au lycée de Bressuire",
-   "url": "https://www.lanouvellerepublique.fr/bressuire/c-est-genial-de-pouvoir-se-liberer-la-creation-au-service-de-la-sante-mentale-des-jeunes-au-lycee-de-bressuire-1798297210",
-   "gnews": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPVnQ3dGM3emRzd2hJXzlFVmJaRnUtYU5aTU1GTm82Q2xPcUg5WjN5bWFGSWJKMkhrVjNTam5NeFdwS2xrWFlNaDJfM2dSZEtoLUxsTThjNFltMGhybkZnMkktdmt0ZlpfZmYxVnFYYTFfdUY0ZXAtTjdqQXNZWFVoVDVrSkhKampkbG9YRUh6dkJ2SVQ2M3pTOGZIVi1xSTdRNVlaY29PYTlGR1BlbFBzcTF2UnA5QmpxeWJaRHlkQVVzNFVGYW9OTlBwUElBNHpZRzFyV2o1UWdfUWkzQk96aENoanFUN0JkczV2Mjdqb3ZZa21HbU45V3poOA?oc=5",
+   "id": "u4b6e22de",
+   "title": "Quiévrechain cible la santé mentale et l’autonomie des jeunes dans son nouveau projet éducatif",
+   "url": "https://www.lavoixdunord.fr/1767195/article/2026-12-28/quievrechain-cible-la-sante-mentale-et-l-autonomie-des-jeunes-dans-son-nouveau",
+   "gnews": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNUp1dVJJWU81UVo1eE1LdXhHRTBEQ0pZR0stejlBOGlUZ01ScVdJYkVieG9kQk53N1RReVFueHZQME00LXdLcDREUWRXV3VSa2ozQmtqc3k1OF96QzJaS1hzejNkTi1nQVJIVUNiaE15cUxWaG1JLU5OUGlfaUZuSWQtMkVnaDNqMTJOcGhwZW5pc0Y0c2w0dnBLWXktY1VibzdYOU5hdDJPTHZWRXNhbVN1OEx2d05BMHJEc3djUHppSURkaGdQRmk3emhKdw?oc=5",
    "resolu": true,
-   "source": "lanouvellerepublique.fr",
-   "published": "2026-12-26",
+   "source": "La Voix du Nord",
+   "published": "2026-12-28",
    "summary": "",
-   "feed": "stigmatisation",
+   "feed": "societe",
    "categorie": "presse-regionale"
   },
   {
-   "id": "ufdaf4d0d",
-   "title": "\"J’ai été dépassé\" : l'acteur Alban Ivanov se confie sur son burn-out",
-   "url": "https://www.voici.fr/celebrites/il-ny-a-pas-de-formation-au-succes-et-jai-ete-depasse-alban-ivanov-revient-sur-son-burn-out-833111",
-   "gnews": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdy1udVNOSXRFMXF0cVRhYXZpc0tZYzNmbF8tMnF0QkotekpSeGFiV2xEeGJic3M3MEt2djc5R2pXOENtbmE5WURJOGlUS1B1U0ZyZ2RLZHNmZG1pR3ZQVFc4dWM1ZDNGMXV2aE1sdEh3VWZPZHpCZi0xRmluN1pOa2FFZFlaeF94WDVYZ1JONm53X0pWNHJjSkRoOW5wbEhlenctczEwdUFJai01cW9BcGFkUXduVUV3eDI0UzZHa1VLLXg4UnlBV1lR?oc=5",
+   "id": "u73b6c77d",
+   "title": "Orléans : l'atelier \"Vibe & Vie\" sensibilise les jeunes aux réseaux sociaux et à la santé mentale",
+   "url": "https://www.larep.fr/orleans-45000/loisirs/orleans-l-atelier-vibe-vie-sensibilise-les-jeunes-aux-reseaux-sociaux-et-a-la-sante-mentale_15118808/",
+   "gnews": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYTVkbFBRX3VJZFVFZFBxLV9jWlVaeHEzTkluMkFER2RoNnBXelBkVDQzdGc3TGUzMmJ2ZW1KU0Q2UEdyOGpMVkx4NTRUZlFjclRVTDlIR0lfcTVHS0FjalF4azc5eHAxd2QzQUxHc1ZmbzdIRzJpQTBORWhmdmctZjlhakpnQ25QamFIOU5YNWx0bWtuellvbHRkdGhyVFZwaTEwc3BuMDF4TTV0LVlGNXdFLU8xZU40cnVIbElLQ1ZsMHRxNHg0ZFhaaEVBRjQ2bzAzbmtKZ1lWZWdQ?oc=5",
    "resolu": true,
-   "source": "Voici",
-   "published": "2026-12-26",
+   "source": "La République du Centre",
+   "published": "2026-12-28",
    "summary": "",
-   "feed": "culture",
+   "feed": "societe",
    "categorie": "presse-regionale"
   },
   {
-   "id": "u48251a5d",
-   "title": "\"Loneliness influencers\", ou l'art de romantiser la solitude : \"Elle accroît le risque de problèmes de santé mentale comme l'anxiété et la dépression\"",
-   "url": "https://www.dhnet.be/lifestyle/psycho/2026/12/26/loneliness-influencers-ou-lart-de-romantiser-la-solitude-elle-accroit-le-risque-de-problemes-de-sante-mentale-comme-lanxiete-et-la-depression-XT6IVC4AEFA35GZECNJCPG43FY/",
-   "gnews": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOTXVXRzk1cUhKYUg0Z0NSTnVyQndoSHBncFEway01b1ZFVUxCZk1RSWVuTDJKOTlCeFFPMDhUaTg1UlByTWM1UjR0OV9kcHZIZkV6c05WVWdTUjQ1TkItQUthaEV3TzhqNEpzSXVHR3NISXFBQVBjaHllVGZmTjU4bHkxeUlLOTJnVDhpMTFjSDlqWjZzN1g2WDlGR2NHXzZoOHdaUXktS3Z2Y05aamUzUnh6dUdfcDdRVWZXMFBSZzNVeTRlbmpBbDNlOTR2SndGVTVxZFNycDJOcEp3eF9INHJDVWRwX2JmTmdidU1GcU1xb0VvRVZGVE8teklyWVZ6ZHRoTy1aSDZ0RjVtdGZ4cGdaMmVqRmhmeGdGSXgwdlhhQXl6cmJzaUgxNGtRUGZwbzM1T2tscTI1bm5QTng4?oc=5",
+   "id": "u3fe5dfe8",
+   "title": "Difficultés scolaires, trouble du comportement, dépression… \"On constate une précocité de tous les problèmes chez les jeunes\"",
+   "url": "https://www.dhnet.be/actu/belgique/2026/12/28/difficultes-scolaires-trouble-du-comportement-depression-on-constate-une-precocite-de-tous-les-problemes-chez-les-jeunes-2CYC6QT2DVGFVBPVM3D45MFWMQ/",
+   "gnews": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPSHBLM055WEVSNU9LRTVOa3BwSm5nX2d6Z2lWN2Z3QVFPQmtMbkp4TTFJYXNua2tQNXZncTdaUHdKczU3LS1hSnAtZzllaU1QOTlSUnBJZkNKS2xkaTBYVldMSEVzcHAyWHpwUjlSd0RvdlJralBhOTRBc0FiVWhQLUltYUhQR1BYa2J3REFORjc4Nll3RkVLRlBOVlhsSjhTRXlHUFFHZFZWaTBzNDg2b0pERjJoRHZ3SEsxdDNRR1poNjJEX1YzSzFQT21hMmRkWG5sWVRsX3JUQ3JrdjNjeVM5cHRDY0pmU29qTmlwaEdjazZYcjJYSllqaENfb2tUYkRncHRRMWVwb0hubHlpb0RsMk5OSE56YWtFQmd3RQ?oc=5",
    "resolu": true,
    "source": "DHnet",
-   "published": "2026-12-26",
+   "published": "2026-12-28",
    "summary": "",
    "feed": "societe",
    "categorie": "presse-etrangere"
   },
   {
-   "id": "ue065425f",
-   "title": "Santé mentale des réfugiés : l'épreuve du déracinement",
-   "url": "https://www.rts.ch/info/sante/2026/article/sante-mentale-des-refugies-l-epreuve-du-deracinement-29456487.html",
-   "gnews": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOckdFTXZ5WUp6cDhMc0RFbll5OGFybnRJSl9saUd4MU5nWjlyVGlUVzVtc2duX0NTcDNCeG9UbFhMS2xFUXhvazZubWlkQkRsbWFHWnJ2S2xSRXpfbnplbjJnT29zM3JoMW02N0k3N0tpdWx1aFo4MGc3YlNCLTFLOEpLbHY1ekE0S1cybEk4azd4WVkwOUVEam5ZUW5obnVHQnA4NXc1ODktMXdpVlE?oc=5",
-   "resolu": true,
-   "source": "rts.ch",
-   "published": "2026-12-26",
-   "summary": "",
-   "feed": "culture",
-   "categorie": "presse-etrangere"
-  },
-  {
-   "id": "ub667f09e",
-   "title": "Alban Ivanov revient sur sa dépression et le prix du succès",
-   "url": "https://karlobag.eu/fr/divertissement/alban-ivanov-evoque-sa-depression-le-prix-du-succes-et-le-rythme-eprouvant-de-sa-8b2z3/",
-   "gnews": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMV9uQzlvM29Ca2xGZXVNZ0VwMkEzWkRFTkJiX2xEWllNTlRTd1N2NGU5akJ1OWJVNmZuVzJoMkVSeFpGTHhkV0E0YVNNUDNNbl8ybGVRTmNFM21TeTQ5eDcwU3o0cVNBRW5WMGZzSFlpam9LM1NHOHdaa1dyMldsa1lzdEhLNlBnWUU0X2gtYnNrVG1Iazc2OUs0WDJldnd2bEtCN21nWVMtaTU5RUJjdWVzemxXRlJtUFpRbUgyc0xOeVk?oc=5",
-   "resolu": true,
-   "source": "KarloBag.eu",
-   "published": "2026-12-26",
-   "summary": "",
-   "feed": "culture",
-   "categorie": "presse-etrangere"
-  },
-  {
-   "id": "ua437d486",
-   "title": "Can Diet Weaken, or Strengthen, Mental Health?",
-   "url": "https://www.nytimes.com/2026/12/26/science/can-diet-weaken-or-strengthen-mental-health.html",
+   "id": "uca9bbdd3",
+   "title": "Suicide prevention training could be mandatory for England’s social workers after parent-carer’s death",
+   "url": "https://www.theguardian.com/society/2026/dec/28/england-social-workers-mandatory-suicide-prevention-training-matilda-davis",
    "gnews": "",
    "resolu": true,
-   "source": "nytimes.com",
-   "published": "2026-12-26",
-   "summary": "Psychiatrists are intrigued by the possibility, but the evidence is far from conclusive.",
-   "feed": "nyt-health",
+   "source": "theguardian.com",
+   "published": "2026-12-28",
+   "summary": "Exclusive: Matilda Davis’s family campaign for change after she told professionals she was struggling before killing herself England’s 100,000 social workers will have mandatory suicide prevention training under plans being considered by ministers after the death of an “inspirational” parent-carer. Matilda Davis, 36, k…",
+   "feed": "guardian-mental-health",
    "categorie": "presse-etrangere"
   },
   {
-   "id": "u6a826396",
-   "title": "Wexford Stout Guzzlers smash fundraising target for mental health and cancer charities",
-   "url": "https://www.independent.ie/county/wexford/wexford-stout-guzzlers-smash-fundraising-target-for-mental-health-and-cancer-charities/a/166113166.html",
-   "gnews": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMFhjOU1hRWl4V09uYkw2M251bHhQMDViSVlpUVNyd19LYWJIU1pQeU1MMi1LaEY3Q1ltejBqTnpvWGFBWWZ4b3E1N1VCWG4tcmdRYXBUSmswakF1ZVNnME40SjU0cGQ2MExWWnlkZUxFeFhJeWRHSTRBN0ZVOGpmX2QwLTFVSzhELThfaWQzblpobDZqdzFXNUR4M1gxWTFBQ2tYd2R0RklPUWZteXhqUTN5dVpmSUg1OE5oVFIzRzF1UXBVZFZjSjZJRkdscTFpNjlxSURUbDhPcnJYdGc?oc=5",
+   "id": "u1fa5ed67",
+   "title": "Trop d'écrans, pas assez de liens : le sport peut-il sauver notre santé mentale ?",
+   "url": "https://www.pourquoidocteur.fr/Articles/Question-d-actu/56617-Trop-d-ecrans-liens-sport-peut-il-sauver-sante-mentale",
+   "gnews": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQVlGcnUtOGo0QVcwYldTdG4yNVVLQktCenM5TzVweTNmVzVzMkJDTElqS2I1Tk9QVnJ3VVV4LU9zT0RucHpQV2VXSlBDMG1MSjlIRWd5MldZMG5KU3cwWXZRTzYxd3F2ZXdnUzJZdWwxLTVwVllDMk50VHFFX2lFdkNJVncxZm11VHphcUdRaE1kWnRjZjIyVEVhOXdxcF9aUDZGTDZJXy05TDNEWjFKQlBGTEY5UU0?oc=5",
    "resolu": true,
-   "source": "Irish Independent",
-   "published": "2026-12-25",
+   "source": "Pourquoi Docteur",
+   "published": "2026-12-27",
    "summary": "",
-   "feed": "international",
-   "categorie": "presse-etrangere"
-  },
-  {
-   "id": "u6e91997a",
-   "title": "Polynésie : plusieurs îles placées en vigilance rouge à l’approche de la dépression tropicale Zita, des rafales de vent à 150 km/h attendues",
-   "url": "https://www.leparisien.fr/meteo/polynesie-plusieurs-iles-placees-en-vigilance-rouge-a-lapproche-de-la-depression-tropicale-zita-des-rafales-de-vent-a-150-kmh-attendues-23-12-2026-U33CGU73HNFPXICOOWVMYZSEHM.php",
-   "gnews": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOd1ZJY2ZudVNyT0hwOVJ4aW8yU2xFY3BRbXNuRGxjUHU5N0JLNTdhSVJMSktyRnRuTzdieUo2c3BtRjAxcFhseU01X1ViWVcySHRXb0E0Yklxa19jTjFFaVVrbGk0QmV2R1EyZU1XMVlmTnM4MWJjaTBTRVFyQ0RQb0ZtbE9oTzdyMzhxR3ZfdE9VTkJUcjhOWGlXeFJSREU2RFZ3WTd6STdmUTdXRll4bTYwUFZWQ3FKQ2hYQl8zRXVfdVA4Y1oxaWZ5Zmd2Y1ZyODN3bC1zeEcyQmFOT0FmVERXR0Q4WW9obHFEWXVyb210T2JIZjdMU3FjT3lBWkhpTXVfaG9Nb0locW04VExqQ3o0SnFfY181TmxQbWRwbGpENWZfX2JKUDlhcU5Hc2V5ZjB3?oc=5",
-   "resolu": true,
-   "source": "Le Parisien",
-   "published": "2026-12-23",
-   "summary": "",
-   "feed": "culture",
-   "categorie": "presse-nationale"
-  },
-  {
-   "id": "ub5d48278",
-   "title": "Psychiatrie : ce « goulot d’étranglement à la sortie d’hospitalisation » que déplore la Chambre régionale des comptes",
-   "url": "https://www.estrepublicain.fr/magazine-sante/2026/12/23/psychiatrie-ce-goulot-d-etranglement-a-la-sortie-d-hospitalisation-que-deplore-la-chambre-regionale-des-comptes",
-   "gnews": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZnJUTVFyQkVLSzNBeUN6SHFaN09RZWJuRldZZjZqS19Xc0xWMEpSbDZzR2lEX3JnTjRrYkpHcWZQNmgxMVFRZjR2RWl4LVppQXotdjJPTnRLN1B2YU82Z0NSbnFuYlg5UTAzLVptYTAwR0h6SU15VldXUXlsRW5JMjZia2xYZmNMMzNGal9XUnRqM0RfYTVLRVhxWWY5aFNrc1I0LTZwamJtc1ktMXhJM1liMjZydkRRa1l5R1hSMWVwTVZRSEdnclIxU3RrNGZLYnlmX0NtY0xqNXRrS05rMlpKQlRtWWZuNDRybVBTNG52ajJROGloSVlTWQ?oc=5",
-   "resolu": true,
-   "source": "L'Est Républicain",
-   "published": "2026-12-23",
-   "summary": "",
-   "feed": "culture",
+   "feed": "societe",
    "categorie": "presse-regionale"
   },
   {
-   "id": "ue5380102",
-   "title": "Mental health: ‘Work with people experiencing extreme hardship can be challenging and rewarding’",
-   "url": "https://msf.org.au/article/stories-patients-staff/mental-health-work-people-experiencing-extreme-hardship-can-be",
-   "gnews": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYXpXU3prSzZyMU94a2FaSTlEX2ptbEtvVWhNMjh3YkhyMU53b0tsLU5qTEtUVUtyemZJVzNXOTVXWDgxUlZoelpRWUwtN2x0NTFJU19BekxEQzFBLW14SHVZNDRmRmJRNjZtNFVWcHB3S3RGMG1uTGtvckN6c29lZ0w2M0NqMjFaMjNCbHNrdkgtREx2TXlWVXgwbHBOZEZOdlBTODQwb0o2QmhaVTFuYU5R?oc=5",
+   "id": "uff1deccd",
+   "title": "Pédopsychiatrie : « Nous assistons à la mise en place d’une médecine purement gestionnaire »",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/27/pedopsychiatrie-nous-assistons-a-la-mise-en-place-d-une-medecine-purement-gestionnaire_6825886_3232.html",
+   "gnews": "",
    "resolu": true,
-   "source": "MSF Australia",
-   "published": "2026-12-20",
+   "source": "lemonde.fr",
+   "published": "2026-12-27",
+   "summary": "La pédopsychiatrie souffre cruellement de la quête d’économies budgétaires, réalisées au détriment de la qualité des soins, dénonce, dans une tribune au « Monde », un collectif de professionnels de santé, de directeurs d’institutions, de responsables d’associations et de parents.",
+   "feed": "le-monde-sante",
+   "categorie": "presse-nationale"
+  },
+  {
+   "id": "u1133dd0c",
+   "title": "Mental health football team gets new kit thanks to sponsorship",
+   "url": "https://www.voicenewspapers.co.uk/news/charity-football-mens-health-sponsorship-truro-1420961",
+   "gnews": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVlJOYzNCODVQMHdRUWFERDF1YVBWempxS0RETzJXbnFkTWxtZTBUbU5GVndKQ000emhPY3dEZjRCb0lxenB6ZnNQZ0tJU1B2cktMcTRIZV9Xc0FRbGRwTHVkSXQ1cUVjTnN1c3RHR1JZemNrLWR3eVFsdlBkSUQ0WThzZUZnd0NRdFpXLTJ1M2lhSlpvWGZWeQ?oc=5",
+   "resolu": true,
+   "source": "Voice (Cornwall)",
+   "published": "2026-12-27",
    "summary": "",
    "feed": "international",
+   "categorie": "presse-etrangere"
+  },
+  {
+   "id": "u468c8ea3",
+   "title": "Bourg-en-Bresse. Santé mentale : dans cette imprimerie, on réapprend à travailler pour se soigner",
+   "url": "https://www.leprogres.fr/sante/2026/12/26/sante-mentale-dans-cette-imprimerie-on-reapprend-a-travailler-pour-se-soigner",
+   "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZXk0T0tUcmp1dUZ5ZW5IUTkxNTVxcDJUMnF2MzdQQTZINlB4bEVOSjAwNVgtYlVaRUw1bU5iUXJSZjRmbXYtVWd4UnBrMjYycVk0UjBzbXZLTk92N05hZ0N4akprdjFXSHpwa2R1MzBYbTdFNzE2WHRVV1Btb3hfMFZBWG1BUFVQSUxYdnZvN1BFYTYwQzRJWDl5X2kzUWFDd0pnaW4wMzRScFdjQS03Z3pGTGJQemx2RXRJ?oc=5",
+   "resolu": true,
+   "source": "Le Progrès",
+   "published": "2026-12-26",
+   "summary": "",
+   "feed": "societe",
+   "categorie": "presse-regionale"
+  },
+  {
+   "id": "u15ff6639",
+   "title": "Pas de surrisque de burn-out au travail pour la génération Z, mais un engagement moindre",
+   "url": "https://bx1.be/categories/news/pas-de-surrisque-de-burn-out-au-travail-pour-la-generation-z-mais-un-engagement-moindre/",
+   "gnews": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcTA5VnJySmVUWTBxQXZOQ1BhaktjR3FGUzRBb2dCRlBFWENPdGNxUW45NDJoN3dxRWtNd0Y2dDVaSnNtWUJfcEZxTm9lZFNvemx1aVREbFoyZklGekNfSWxsSjBSaEg3a2pSRVpXb25Uck1IZVlFQzB1aWpZeUFRd2ZKT3k5QVIwOFhOTTBiRlZCOVJEWUhZZk1zOXZvWmJkRFpoV05scEw4N0dyaFBBeTRxTG8zbHI5OTV3?oc=5",
+   "resolu": true,
+   "source": "BX1",
+   "published": "2026-12-22",
+   "summary": "",
+   "feed": "societe",
    "categorie": "presse-etrangere"
   }
  ]
