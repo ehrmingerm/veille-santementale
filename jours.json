@@ -1,9 +1,340 @@
 {
- "maj": "2026-12-28T13:34:56+00:00",
- "jours_couverts": 64,
- "total": 1382,
+ "maj": "2026-12-29T12:56:22+00:00",
+ "jours_couverts": 65,
+ "total": 1401,
  "liens_non_resolus": 2,
  "jours": [
+  {
+   "date": "2026-12-29",
+   "items": [
+    {
+     "id": "u198118ab",
+     "title": "Somerset ICB awards £1 million contract for digital mental health services for children and young people",
+     "url": "https://htn.co.uk/2026/12/29/somerset-icb-awards-1-million-contract-for-digital-mental-health-services-for-children-and-young-people/",
+     "gnews": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZHcxc2p2SDZneW80eFYwajVaT3pyOUt2TmxNTUo5Y2RKeDN5aW92UERyQ1RwU1RWZDhFV0dFUGhFNm5KbldDY1FFREh0RU5yTF92LVoyTjg3X1A5WXJtNnk1bms4RTZ2bDEzVkE4REJ2eE5WYzNBeDVsRkREZUlLZUVRT2JOOEVWSXBrY0dRUWRRQ1VOcnFUSXp2cHp0bm1fMGVLak5iZkVDRnpiWklYZXJUVjZJNGYzdDV3alE1X3ZGaklWZVJxRVlTcHd3QQ?oc=5",
+     "resolu": true,
+     "source": "HTN Health Tech News",
+     "published": "2026-12-29",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u4bb368d0",
+     "title": "L'Association de pair-aidance en santé psychique transmet l'information et l'espoir",
+     "url": "https://lehavre.fr/actualites/portraits/lassociation-de-pair-aidance-en-sante-psychique-transmet-linformation-et",
+     "gnews": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZGJpdmdXOGpoQ20tNjFFaWNfVHdMcnhFZmREQjN2MmFZZUhfVXNIZXdLejRXbFk1eWxNX1BlNDFNUlNmQkZkbW1IUFdybkQ1ZFAxMnhDSnBjNll0Q3J5ek5ZQURoM2FqYXRwT0ptLUF6LTFNd1VxSnZtMlV2OEM4X0lvem1tc3VLWDJRNkJFY2pITWh4UE5FOV9TNWg2ZExzSF9DV0NBNFhWM0REcFl3NWJ3?oc=5",
+     "resolu": true,
+     "source": "| LeHavre.fr",
+     "published": "2026-12-29",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "uba1c0fb4",
+     "title": "«Une figure de la lutte pour la santé mentale» : The New York Times consacre un portrait à Nicolas Demorand",
+     "url": "https://tvmag.lefigaro.fr/programme-tv/actu-tele/une-figure-de-la-lutte-pour-la-sante-mentale-the-new-york-times-consacre-un-portrait-a-nicolas-demorand-20261229",
+     "gnews": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNb0d1SkFWd1ppSVhtRFJlLWN1TGM3ZFVDZmJEb0hiWVFWZlNWT25MTWFCbDllN2JjYlNLMXNTTVNuT2V0S245cEE2YjdURmZaNk8ta0dFRWJjcDU1emZiN1lxNnVmS05iTlM5ZVFiZjdPaFg1eTRxVFNCa0tzb3QwdkdfU2ExZVg4WTh2bUxzZ1BjXzAtRWg0YllzbHJlSi1HU0dmRUxqU1dHQ2huQTVHeUlhalFNa2g5ZWZhaHlKbWk4SmpBUklPVVFqOHhWSVZhRmtkOWFzdmpTeDNpV3hrVFRYZkNjck4yZ0l3cUhka0EwTFE?oc=5",
+     "resolu": true,
+     "source": "TV Magazine",
+     "published": "2026-12-29",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "uca3c4e06",
+     "title": "Pour dynamiser l’entretien clinique…",
+     "url": "https://www.santementale.fr/2026/12/pour-dynamiser-lentretien-clinique/",
+     "gnews": "",
+     "resolu": true,
+     "source": "santementale.fr",
+     "published": "2026-12-29",
+     "summary": "Lorsque la parole est souffrance pendant l&#8217;échange, le clinicien doit pouvoir élargir le champ des modalités de rencontre. Au cours de l&#8217;entretien clinique, comment les ... Lire la suite L’article Pour dynamiser l’entretien clinique… est apparu en premier sur Santé Mentale .",
+     "feed": "sante-mentale",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "ub331a950",
+     "title": "Écriture thérapeutique et entretien",
+     "url": "https://www.santementale.fr/2026/12/ecriture-therapeutique-et-entretien/",
+     "gnews": "",
+     "resolu": true,
+     "source": "santementale.fr",
+     "published": "2026-12-29",
+     "summary": "Lorsque la parole d&#8217;un patient se bloque, que ses émotions débordent ou que sa pensée semble figée, « passer par l&#8217;écriture » peut ouvrir de nouvelles voies. ... Lire la suite L’article Écriture thérapeutique et entretien est apparu en premier sur Santé Mentale .",
+     "feed": "sante-mentale",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u5474f28c",
+     "title": "Quelques mots, entre deux rangs de tricot…",
+     "url": "https://www.santementale.fr/2026/12/quelques-mots-entre-deux-rangs-de-tricot/",
+     "gnews": "",
+     "resolu": true,
+     "source": "santementale.fr",
+     "published": "2026-12-29",
+     "summary": "Tricoter, dessiner, créer… et parfois, se raconter. En ergothérapie, l’activité et l’objet créé dans un cadre différent peuvent devenir des supports d’expression et ouvrir le ... Lire la suite L’article Quelques mots, entre deux rangs de tricot… est apparu en premier sur Santé Mentale .",
+     "feed": "sante-mentale",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "udf51798a",
+     "title": "De l’entretien préliminaire en art-thérapie",
+     "url": "https://www.santementale.fr/2026/12/de-lentretien-preliminaire-en-art-therapie/",
+     "gnews": "",
+     "resolu": true,
+     "source": "santementale.fr",
+     "published": "2026-12-29",
+     "summary": "Une voix au téléphone, une première rencontre, un tapis de jeu singulier à découvrir… Le récit du premier entretien de M. Jean, en consultation d&#8217;art-thérapie, ... Lire la suite L’article De l’entretien préliminaire en art-thérapie est apparu en premier sur Santé Mentale .",
+     "feed": "sante-mentale",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u2e184299",
+     "title": "La musique de l’entretien",
+     "url": "https://www.santementale.fr/2026/12/la-musique-de-lentretien/",
+     "gnews": "",
+     "resolu": true,
+     "source": "santementale.fr",
+     "published": "2026-12-29",
+     "summary": "La médiation musicale ne favorise pas seulement la rencontre. Elle contribue à instaurer un rythme commun. L’entretien dépasse alors l&#8217;échange verbal et devient le processus ... Lire la suite L’article La musique de l’entretien est apparu en premier sur Santé Mentale .",
+     "feed": "sante-mentale",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u132c08da",
+     "title": "Génogramme : soutenir la mise en récit",
+     "url": "https://www.santementale.fr/2026/12/genogramme-soutenir-la-mise-en-recit/",
+     "gnews": "",
+     "resolu": true,
+     "source": "santementale.fr",
+     "published": "2026-12-29",
+     "summary": "À la fois instrument clinique qui soutient le récit et la pensée du patient, et outil de réflexion et de construction d’hypothèses pour le professionnel, ... Lire la suite L’article Génogramme : soutenir la mise en récit est apparu en premier sur Santé Mentale .",
+     "feed": "sante-mentale",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u40cde209",
+     "title": "Pour en savoir plus du n°313",
+     "url": "https://www.santementale.fr/2026/12/pour-en-savoir-plus-du-n313/",
+     "gnews": "",
+     "resolu": true,
+     "source": "santementale.fr",
+     "published": "2026-12-29",
+     "summary": "Lire la suite L’article Pour en savoir plus du n°313 est apparu en premier sur Santé Mentale .",
+     "feed": "sante-mentale",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u6e7c2c41",
+     "title": "« Désaddiction », du servage au sevrage",
+     "url": "https://www.santementale.fr/2026/12/desaddiction-du-servage-au-sevrage/",
+     "gnews": "",
+     "resolu": true,
+     "source": "santementale.fr",
+     "published": "2026-12-29",
+     "summary": "L’addiction répond à une détresse psychique que la consommation apaise temporairement. Pour s’en défaire, il faut apprendre à s’y soustraire petit à petit. La « désaddiction » ... Lire la suite L’article « Désaddiction », du servage au sevrage est apparu en premier sur Santé Mentale .",
+     "feed": "sante-mentale",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "ud2f17a1e",
+     "title": "Les médiations thérapeutiques",
+     "url": "https://www.santementale.fr/2026/12/les-mediations-therapeutiques-4/",
+     "gnews": "",
+     "resolu": true,
+     "source": "santementale.fr",
+     "published": "2026-12-29",
+     "summary": "Quand la parole seule ne suffit pas, l’objet médiateur peut prendre le relais, si l’on sait pourquoi et comment il soigne. L’article Les médiations thérapeutiques est apparu en premier sur Santé Mentale .",
+     "feed": "sante-mentale",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "ud264d7b9",
+     "title": "Santé mentale à Béthune : une nouvelle feuille de route pour mieux accompagner les habitants jusqu’en 2031",
+     "url": "https://www.lavoixdunord.fr/1767425/article/2026-12-29/sante-mentale-bethune-une-nouvelle-feuille-de-route-pour-mieux-accompagner-les",
+     "gnews": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdFl5dDliaG85YXRRSGx3OGpxMmVlUGZIanNWeG1zMkNvWnJSTmFJX2toSVlVbmxEOWdUVWdGY3VscDJKakVWUEpSX3A0dG42X3luanktTENfdkROZm40RWtpSHp1Z3RwdmhxYktFTFUtak42YVBSNmpVZGY0dEVWNDZNVnRocGlYU1VMSnBiS0tWUkZ4SEs0RnV0bkVDR3pmRUFwRTM4UG5FM1lidDhPZ0VXMjJQR2xzeHdFZzVWUlpDaGg2ckowdU1JajFXQQ?oc=5",
+     "resolu": true,
+     "source": "La Voix du Nord",
+     "published": "2026-12-29",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u320e7837",
+     "title": "Santé mentale en Ariège : l’heure du bilan a sonné",
+     "url": "https://www.ladepeche.fr/2026/12/29/sante-mentale-en-ariege-lheure-du-bilan-a-sonne-13723281.php",
+     "gnews": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRXAwS2RCN3JWU25DRTYyUzFZUVdib1oyNzRPNXIwNkhfLVNzZEFzOFRYZi1qLURtTTJKbjUzMldyU2k0RXVWSEZCMlJWYTltckVNOC1oQkRYSVNldV94eG9PalF5RnNkM1hvcUlIeUxNWEZyaTkxNFZyaVVSU2N0VHpvR1doUy1zWjlPWEIyYXR4bHA3Q3Z5azl5TEY?oc=5",
+     "resolu": true,
+     "source": "ladepeche.fr",
+     "published": "2026-12-29",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ua206d1d1",
+     "title": "Un jardin de 190 000 lumières au profit de la santé mentale",
+     "url": "https://ici.radio-canada.ca/en-bref/1-10844544/un-jardin-190-000-lumieres-au-profit-sante-mentale",
+     "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd25JOGhadE8wLUZCMjc5RWNfT0h2WExtQlNKTzJnQlZ6b1FubHVGUHNjWGxnWFF3V19LUzlNUEdXSnNKd3VDU0U0U2JQMWs5WTBBM2tkZlRqRHNjaGFyb0ZjaTRUVGdwLXFhMjVpczhEX0xmSGFua0I0M0ZleWF0ZS1leVV3ajJyQzYtS19BWUJGekhfbV9CTmhUM0lrQQ?oc=5",
+     "resolu": true,
+     "source": "Radio-Canada",
+     "published": "2026-12-28",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "ua8ceba4c",
+     "title": "‘Oh, she can’t handle it’: Nurses struggle with stigma of mental health",
+     "url": "https://healthydebate.ca/2026/12/about-healthy-debate/opinions-about-healthy-debate/oh-she-cant-handle-it-nurses-struggle-with-stigma-of-mental-health/",
+     "gnews": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZnlNT05kckV0OEt6UTI3N3U5TXNMODBtZmwtMjM5SXBwWkF4TkdPUXFzUkh5UnpNX0lfVVV5bXpoSHQtWTNQQ3hXTlpIaXViSmZtTmdaMHJ1RE5teXRUWjlvYzBtN1k3S2tyRi03Mndick5NTDVPSWJhOUltTVVIUG5OLUZoVGIwTGVOQ3Z1akZNSVYwbTNpRzhUOVNrelJxdU42M1Q2MXN3WTAwbzluTWh2NlRwTWl5OXZxaUFJZ18xYmVwdmtnM0M5ZHU2MGdRYUhkNW1EdGJ6M3NGYlJlRkp3bnltUQ?oc=5",
+     "resolu": true,
+     "source": "Healthy Debate",
+     "published": "2026-12-28",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u9d31e903",
+     "title": "[Enquête] « J’aurais eu le temps de me suicider » : en Haute-Marne, la psychiatrie à l'épreuve de la désertification médicale",
+     "url": "https://www.puissancetelevision.fr/sciences-sante/enquete-jaurais-eu-le-temps-de-me-suicider-en-haute-marne-la-psychiatrie-a-lepreuve-de-la-desertification-medicale/",
+     "gnews": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQU5hYlBTLWU1SnIzLTNHUlBmc3hIZ0VIVDAzWHBBWEpqNWMycVo0LS1LUm81d00za0g1aXVWaFlQVEZVb1Z3ZERyLVNOTHlneWUzME9WaktZVUNYNVhjTEVuNy1rMUhTbUJDUC1vdjVRUW5Pb1c2b3NZWDFpa21nSUszZjF4YTlmY1lrSUtjN21Ub3dWZ3hjRkVFa25FLWZJZVA2VzlkeEpqSjc5ZEI3dzNmRkRLRGxKVkZ6N3ZDNHJnQTFLVnQ4LUZpelNLSEhBTERYek1DbERQbVdKeXBQR0RrTGJBSXRMVlVYU0RieTdvVnl1SkhnQw?oc=5",
+     "resolu": true,
+     "source": "Puissance Télévision",
+     "published": "2026-12-28",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u47c65a7d",
+     "title": "Suicide prevention charity join forces with University of Lancashire to tackle stigma surrounding men’s mental health",
+     "url": "https://www.blogpreston.co.uk/2026/12/suicide-prevention-charity-join-forces-with-university-of-lancashire-to-tackle-stigma-surrounding-mens-mental-health/",
+     "gnews": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaTIzU3lCU2hxMjh0dVFtY2doSWF3TW9SQVBLaUxRY05jWXRLNVN3OVZxTXVYdThKRk92UFNteEdnblFaZHVERWdYc3YwWjVKRzlKUHhRWG92dENVWnJ3eVJqR185a3FmQzVxZFJjX2g5bUNBdElGNFEwSm1BdkFJMTNiVF9uaGFET1dmY1JlTXB1RWk4RnAzUFNjN2lGZEV2QXZ2SzVaTmx2bjh3MFdwbTdWdGczWFlLcDAxSThwbEtnZlRhdVRMN0dWWDEydmRsY05mUTdzX24xMk5na0tDRC00bVFGRU1lc3dz0gHwAUFVX3lxTE1IbDhUSUVMM3NaY0ZzbWxaMVI2WWNMNnhLZDdxMXlCV3AyNUttemZkLVJ6MlExeFpjek1MbGRhZmk5cThPbjlPNy1FazcyUjhHdjF6cjJNQXg3M2tOMUtpcmxFTkllTy1ETjZrYUZVU0lNUFdZVjYtcDhHQlYyU1RTX1RPMWZ0OThEWm9fSElRNGxSMmZIb3BicUd1M1VFblQ1Y0QtejRRVm5qenZyOFh1R0M3SEJkejRqc0d2N0VQbnlOOS1iaEotZjJ1bGJrMHBDalptektIdDNmTm1DMzEwUWtiSkZSaWJvN3R3ZXd1aA?oc=5",
+     "resolu": true,
+     "source": "Blog Preston",
+     "published": "2026-12-28",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u5c39f454",
+     "title": "Anxiété, dépression, troubles de la mémoire… ce que le sucre fait à notre cerveau",
+     "url": "https://www.wedemain.fr/sante/anxiete-depression-troubles-de-la-memoire-ce-que-le-sucre-fait-a-notre-cerveau-1164224",
+     "gnews": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGZCVzhEM0cxMGVPTEdUdzNoR1ZDUzN5VmMySHZYUVdHamhldU96WG90aklTWHBZcXlSRUZCZGNBZjIxQWhZclBaZFRxVmx3TEFvZXlDY0RuYkpHVmVGYS00bFhuaVh5aTVxS0ZwLVR4M2V3N2dyVUxMeHNkTkc3VGVSZmRuQ0NMbnhDMmNaUlRheEZCd1Q1Vm5ZOTBQdWJHX0xCQVAybmlMX0xMUW16SzVSc2JxZjg?oc=5",
+     "resolu": true,
+     "source": "We Demain",
+     "published": "2026-12-27",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    }
+   ],
+   "collecte": "2026-12-29T12:56:22+00:00",
+   "sources": [
+    {
+     "cle": "politiques-soins",
+     "etat": "ok",
+     "retenus": 17
+    },
+    {
+     "cle": "stigmatisation",
+     "etat": "ok",
+     "retenus": 5
+    },
+    {
+     "cle": "droits-contrainte",
+     "etat": "ok",
+     "retenus": 5
+    },
+    {
+     "cle": "pair-aidance",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "societe",
+     "etat": "ok",
+     "retenus": 18
+    },
+    {
+     "cle": "communication",
+     "etat": "ok",
+     "retenus": 4
+    },
+    {
+     "cle": "culture",
+     "etat": "ok",
+     "retenus": 19
+    },
+    {
+     "cle": "international",
+     "etat": "ok",
+     "retenus": 13
+    },
+    {
+     "cle": "sante-mentale",
+     "etat": "ok",
+     "retenus": 9
+    },
+    {
+     "cle": "the-conversation-fr",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "le-monde-sante",
+     "etat": "ok",
+     "retenus": 3
+    },
+    {
+     "cle": "guardian-mental-health",
+     "etat": "ok",
+     "retenus": 5
+    },
+    {
+     "cle": "nyt-health",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "stat-news",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "science-daily",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-digital",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-participation",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-suicide",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "spf",
+     "etat": "ok",
+     "retenus": 11
+    }
+   ]
+  },
   {
    "date": "2026-12-28",
    "items": [
