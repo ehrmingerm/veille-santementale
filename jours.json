@@ -1,9 +1,280 @@
 {
- "maj": "2026-12-29T12:56:22+00:00",
- "jours_couverts": 65,
- "total": 1401,
+ "maj": "2026-12-30T12:08:10+00:00",
+ "jours_couverts": 66,
+ "total": 1415,
  "liens_non_resolus": 2,
  "jours": [
+  {
+   "date": "2026-12-30",
+   "items": [
+    {
+     "id": "ub998ef1",
+     "title": "« Pendant deux semaines, je n'ai parlé à personne »: Matthieu Jalibert était « limite en dépression » après la Coupe du monde 2023",
+     "url": "https://www.lequipe.fr/Rugby/Actualites/-pendant-deux-semaines-je-n-ai-parle-a-personne-matthieu-jalibert-etait-limite-en-depression-apres-la-coupe-du-monde-2023/1753825",
+     "gnews": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSUlEd3Y0cnkzS3gyQzBZLWdoUVV3a3NWNnUzemZ0eHQ0N2RZV2QzRk1KOUc4VEVxZXF5ZHBiemk1NWpIVU1sQmtrQnFySWU1NHRIX1ZkcnhfVHZ3TEtmYUtXeWVYSm55VnVSZ2tjTlNPREdWb3pIRVB0RGozaTRxdHl3YkNyVG1yc1l3em4wZ1dFN05vR01KV05XXzZNZWg0Zl92a053NUNyMUs0ZEVEbm94SE9aUEtFeUIwU0dYaFJFel91TEdyWmpiZ05NRlhPYjdjMXlTdldrbzBqZ1R2VVVsajdSbnJZNS1LcVQ2NXlHVldHa01Yd294MWxBQQ?oc=5",
+     "resolu": true,
+     "source": "L'Équipe",
+     "published": "2026-12-30",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ub93afba8",
+     "title": "Santé mentale : quand des personnes autistes aident leurs pairs",
+     "url": "https://ici.radio-canada.ca/article/info/2310265/autisme-pairs-aidants-formation-uqat",
+     "gnews": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSEtpeG5ZWXZGak1ta0FnRTRqbXNoSVNZNE9aNTdKTlI4eXdMR2lyOGVqUFVBT3JEZFlETWEyX2RWV1lQWWpVRFVIOVJpSWRQZHBwdE9rd29mTUd5OTdtRy1tTk9SMWR5ZVZna29NbkJlN1V0TXpoYWZNQXh3YUJTZnFLbW45eFYzQ1Jzc2Vn?oc=5",
+     "resolu": true,
+     "source": "Radio-Canada",
+     "published": "2026-12-30",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "uca99514f",
+     "title": "\"Pendant deux semaines, je n'avais envie de rien, je ne parlais à personne, je ne sortais pas de chez moi...\" Matthieu Jalibert revient sur sa dépression après la Coupe du monde 2023",
+     "url": "https://www.ladepeche.fr/2026/12/30/pendant-deux-semaines-je-navais-envie-de-rien-je-ne-parlais-a-personne-je-ne-sortais-pas-de-chez-moi-matthieu-jalibert-revient-sur-sa-depression-apres-13724262.php",
+     "gnews": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQTXM3MjI0dlBEd2FZbUhuQnZ5V3VPWjA5ZVRwRDFDclpzbVNsUkNzQkYxSExPZW5hTXhnTldqdDNBeWFyb0xGVXNTVFlIMmhraFRBYjRWMUZzeEhKemd5ZUlXZ1hTRDZNSjlvc2laMERlQkZsM0FfSlJmTWJnMnk0RjJ3ME9qeHU1SEdvbnUzUkVQNFA5X29BQW9Qa0QzZW9md3k5NVpUdEs0VjBxQmZjTXJTd0tQNE9GWXJjQmxiNmhfSl9JcEwtX0d6QWZSeEN2ZlRZNFN2LXU3QnV5VnVZYkNvYlZmaVgwYnFpUnRnT053cU1ldk9aZVRGMGlreGJUY0ZBOGpuN2lyZlJ0bklDanA5MDFqaXZDc3dPMnROelhvY3I4Nnc?oc=5",
+     "resolu": true,
+     "source": "ladepeche.fr",
+     "published": "2026-12-30",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u6d3f7674",
+     "title": "New law expands maternal mental health services in Maryland",
+     "url": "https://www.cbsnews.com/baltimore/video/new-law-expands-maternal-mental-health-services-in-maryland/",
+     "gnews": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX3R6VEVRRjdyU0JTTmFFYWZqMHZfMkpvYmZtS1BwZmFWMWJ2Z0dIWWFZMm9oVE1fTldKMXVRZFVGYkxJU093bkVKR1dLU0Y3Q2g1QXBPSXNsT1ZpQ3phcWVsbHV6TFltblQ2U1E1aDUxT2JWNWNrUkgwZThmZmtrNmkxR0VIZ0pjMkdDcHhJTXNVRVZGLUZFMEVETDJFcml5cmc?oc=5",
+     "resolu": true,
+     "source": "CBS News",
+     "published": "2026-12-29",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "uf2c35e01",
+     "title": "Ottawa | Une infirmière tuée dans un hôpital psychiatrique",
+     "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-29/ottawa/une-infirmiere-tuee-dans-un-hopital-psychiatrique.php",
+     "gnews": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMDRMdGJSdnFURjgzVGdtaTFrOTh1V09IV3VVWHVzYkpfQUZEQTJ5a1ZJUmFhd0gtLVNzNGQ1NFNhZVpPX3ZLQWhzM2NCOXFFeVJ2ek9OR0hMYVlyeXJOMGZwMjEtd2NDMjZYcHNuMU1tSlFUeWN6MmlVQlpWMXFMWThWaUtBUXFmejBPekFfb2FERW4zcWdZd1A1blVPd2NCdmVkdjRDTWNzM2toWmdPc0oxMGxqSVhpQ2hHd0YxXzFQSHhoNWYtdEtR?oc=5",
+     "resolu": true,
+     "source": "La Presse",
+     "published": "2026-12-29",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u342d6752",
+     "title": "Brut Philo, La dépression vue par un philosophe, par Julien De Sanctis : résumé",
+     "url": "https://programmetv.ouest-france.fr/divers/interview/brut-philo-m422977652/la-depression-vue-par-un-philosophe-par-julien-de-sanctis-c442495178/",
+     "gnews": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTmtlRkhvNnp5dUtBQ2Ftb2lDSXpFZjRUcmhDUzgyQ1pCTDZ6cEZXNkdEcDJRVEFzX3B6aE9lTEpsd3BmNTJjS3BsQ2NwMHA0WkFNQmxhVllFQkJNcF9OR0gyNVpQNHBzMncyeGRNZE1HV1FIc2lxRHI3Q3N2Nm05OWZEdzdLYmhha2dUajlPdHlrX2Y3VWx1bEpyUDZfQ2VINWwzWHVTT0tMZG5LUUlPcW9uSFNjam5yZGp4MjdRbldZbXU5VHlrczkyMi1mUnpKWGVZb3BUSDhLX0NI?oc=5",
+     "resolu": true,
+     "source": "Programme TV Ouest-France",
+     "published": "2026-12-29",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u2301ae1d",
+     "title": "\"J'étais limite en dépression\": les confessions poignantes de Jalibert sur l'après-Coupe du monde 2023",
+     "url": "https://rmcsport.bfmtv.com/rugby/xv-de-france/j-etais-limite-en-depression-les-confessions-poignantes-de-jalibert-sur-l-apres-coupe-du-monde-2023_AV-202612290361.html",
+     "gnews": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdEZhb1lJYk5meHFHR1pTSlJ4SGRLbElLTTBpQzFxRGc3VnZIVWYyWlRKa0pLS0g5TjM2N2ttVFc4N0FnYjlrc29wRjdlMThjcXRhN05lTVBDYUJJSElBVVZXbG1MLUFWYVQzbDRkODBXUkFMMlBWYUViWEZ0Mk9QdFZjWmhmaVEyc0plLW1mYWVLTHhiQzMyU1M3SUlscmNnSGpRb3A1X3QxMEdtM0dScjJVSml5OFd6cURTN3Nrenk5clBMV0V3SXZybWxPY1ZneWVoOC1vNkUzSmtKTTV3QXVCTTh1TEdRY09PaFlSVGd6bUlmSG5STWJn?oc=5",
+     "resolu": true,
+     "source": "RMC Sport",
+     "published": "2026-12-29",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u5aaa163d",
+     "title": "Le soutien des familles à leurs adolescents trans réduit les risques d'anxiété et de dépression sévères et persistantes",
+     "url": "https://www.gayvox.fr/le-soutien-des-familles-a-leurs-adolescents-trans-reduit-les-risques-danxiete-et-de-depression-severes-et-persistantes",
+     "gnews": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR0o0V18tdHRScEJOQ0FyczVzcGdIMVFTTWJRZnYtNWk3TWVUZTZQa1gzcXN2RW55MEQ3RWNiT2JhdW55RzdyN3VqS1BxaW9yZmVOMUF4SEUyRUxFb3RjeW0zNzVXeXd6WllSdXVySTd1N3B2ME9OcHlUQjR4RDJWRDFYb2JRZTlTVFpVendlbDNBNm9oZ3B2dDh2ZEstLW9QeGx0MGRfQVE5WjNTMlNpZWNUNld2N3dOeG9qdVcwWF9BWnd0U2k4SS1IM01NY09MWlpDMm5xUQ?oc=5",
+     "resolu": true,
+     "source": "Gayvox",
+     "published": "2026-12-29",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u5b48b2c5",
+     "title": "Improving access to mental health services in Sierra Leone",
+     "url": "https://www.afro.who.int/pt/node/2861?form",
+     "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QTkJnaGplM1R2ZzdwUG9MX3pHSWdfd2daVjdVSF9oTFZjaXltelBGV1BfaDdQYWRwQmNGWHBRVkFDaS1qaUtYZGUwQU9qQ1dSY1FvdmVWY2R1b0E0UURhZ2c2Y2Q?oc=5",
+     "resolu": true,
+     "source": "WHO | Regional Office for Africa",
+     "published": "2026-12-29",
+     "summary": "",
+     "feed": "international",
+     "categorie": "institutions"
+    },
+    {
+     "id": "u4b55d109",
+     "title": "Jalibert raconte l'après Mondial 2023 : \"J'étais limite en dépression\"",
+     "url": "https://www.eurosport.fr/rugby/coupe-du-monde/2023/france-afrique-du-sud-quart-de-finale-matthieu-jalibert-raconte-lapres-coupe-du-monde-2023-jetais-limite-en-depression_sto23368297/story.shtml",
+     "gnews": "https://news.google.com/rss/articles/CBMingJBVV95cUxNYm5CbTliR1RVS1NSZEZUZ3FQdXRWb0pvZU0tcHQ4N1ljUXI4ZE56NWU0RVk1MWpydVlnUHduUElqUk9iX2tjd1hEdlVNNDNEa09OYURlTUtMemV6TWY0bXJIcGdBNmRISDBKLWxRNGQ1aFJCNlJOMWNPaTh0WXFhb2JERjdrX2tETnd0bnl4aGxYOXFUaFhjRW1GemJrQTE3bHkwbHJZRXJucWlQTF9zeUdNeEtEMW1VWldJMDB6TEpTaG5sN2hZbHFNY09BOXhmN0JIQ0JINTdvS21IT0hlSklwOHVDb0M1Mjdhck9BR014OHdNUUpkSTZiYm1WbGJndkU1NlVrU3E3cjdEOVZ4LUljMzZ1WHgwTXFlU1Fn?oc=5",
+     "resolu": true,
+     "source": "Eurosport",
+     "published": "2026-12-29",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u86d86218",
+     "title": "Pratique avancée infirmière en santé mentale : les textes réglementaires soumis à consultation",
+     "url": "https://www.actusoins.com/pratique-avancee-infirmiere-en-sante-mentale-les-textes-reglementaires-soumis-a-consultation.html",
+     "gnews": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWkxmY3haX1hiTW8yYS1yamN5TzZ6UlRKcVVtMmNSVUpoY21malZFS2hmZkI2ZTlEWWhHTEJDYlRkdFJkZi1WellqSVBlSmdvRkZVdzI0MUg4cHJqYnh5cmNHWk43WG8wRXlvQXNOeDZWeHl3V1Ryak9IQ1cwSVZLRmtlNFlHUHJReW9HZXh4Wll5X1RMYjlHX3BKd1JWa0M2ZlFXWEl5d3JpamxJZlNfVTlkQ0d0THlKNWxJeHpoYnY?oc=5",
+     "resolu": true,
+     "source": "Actusoins",
+     "published": "2026-12-28",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u7bca06e0",
+     "title": "Les tentatives de suicide explosent chez les moins de 15 ans : \"On parle d'enfants suicidaires maintenant\"",
+     "url": "https://www.dhnet.be/actu/belgique/2026/12/28/les-tentatives-de-suicide-explosent-chez-les-moins-de-15-ans-on-parle-denfants-suicidaires-maintenant-WSHA47YSRZB67IIQFAWBHCEWP4/",
+     "gnews": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQY3VmdTc2OHBGandZcHVRWlBobGdRamN4SmtKOVlVT205WTlkMXBLUndKQVMxZVllMHAtVmhZQU9jU19yNnJHenhFR0VQZnpTUHpWY1QtY1BENXZnSUxTVjlyb2JzQVhQcFdCMTRja29ObWlNZVV0b053TE1US3l3cWJ0T0xYMjMtclZ6enRsS1NMUWtidkp6X3Y4Z2VRZFRIcnpVWENlTVJGOHZRcnFMNExlVjFSeHJGbUI3WDA1MldpU0E4SmZTWmJSNVUzWjhMQXRiWkJiN1cwVjVDTjIxT3J2X3RreDNlTExLYXVzNVVCUWpTTmtmWTVmMEEwaTM2cUVkTHd3?oc=5",
+     "resolu": true,
+     "source": "DHnet",
+     "published": "2026-12-28",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "ua471c46c",
+     "title": "Ce trouble de la santé mentale, de plus en plus fréquent, met 12 ans à être diagnostiqué en moyenne",
+     "url": "https://www.psychologies.com/bien-etre/sante/ce-trouble-de-la-sante-mentale-de-plus-en-plus-frequent-met-12-ans-a-etre-diagnostique-en-moyenne-648925",
+     "gnews": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQX21kRFJSb1R4UWcwOTBoQ0VHQUVUMFN6QkcyNWtoWEY0TVBEb3E5TDV1QWFkYW5qd0NDbUlvdEZjWGdndEZFWlpfLVdocXFKTVlFeHRRM256cGNXQzlEV2Vlejc5R0lrVnk2dGItM1JIVXpWcDY2cW9Ld1pPQmE1Ukl2algyRTJ6OFJwUVZLUkJwSVZOLTRrZUNCdVFkWVgyZjdrV1N1ZVpidG1JTmpZdTVOeXpOQjFrVGJBZkt6MS1ma2FaMVFXY0Z3cHhNamtDM3FETVhWM3pUb2JFdFVORi01RQ?oc=5",
+     "resolu": true,
+     "source": "Psychologies.com",
+     "published": "2026-12-26",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u3de8f8ff",
+     "title": "Why the Week After the Holidays Matters for Mental Health",
+     "url": "https://www.psychologytoday.com/us/blog/minds-at-war/202612/why-the-week-after-the-holidays-matters-for-mental-health",
+     "gnews": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV29Pb05lQWpJbEwwSDR4N21lRGVxMV9ORldQcXhYRjZIa3hKanBIM0NZcEFjd0NFZUtnNFRJQkdFdmR6c0kzeW45MVd0SFFCdG1KS0JjMWtTRkMxdGN0dTBvdU9BZ0wtWFFsNEp3amJOZHk3UzZqNWd3YlJXVnFBSTdIMUs1Mi05b243MXRZMEVycF80TmYxZzBnVEVtdFBaY2ZaNFVIQzAxRTFzMFFwbVFvd3NZbGZ6?oc=5",
+     "resolu": true,
+     "source": "Psychology Today",
+     "published": "2026-12-23",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    }
+   ],
+   "collecte": "2026-12-30T12:08:10+00:00",
+   "sources": [
+    {
+     "cle": "politiques-soins",
+     "etat": "ok",
+     "retenus": 11
+    },
+    {
+     "cle": "stigmatisation",
+     "etat": "ok",
+     "retenus": 5
+    },
+    {
+     "cle": "droits-contrainte",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "pair-aidance",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "societe",
+     "etat": "ok",
+     "retenus": 15
+    },
+    {
+     "cle": "communication",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "culture",
+     "etat": "ok",
+     "retenus": 18
+    },
+    {
+     "cle": "international",
+     "etat": "ok",
+     "retenus": 13
+    },
+    {
+     "cle": "sante-mentale",
+     "etat": "ok",
+     "retenus": 9
+    },
+    {
+     "cle": "the-conversation-fr",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "le-monde-sante",
+     "etat": "ok",
+     "retenus": 3
+    },
+    {
+     "cle": "guardian-mental-health",
+     "etat": "ok",
+     "retenus": 3
+    },
+    {
+     "cle": "nyt-health",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "stat-news",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "science-daily",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-digital",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-participation",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-suicide",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "spf",
+     "etat": "ok",
+     "retenus": 11
+    }
+   ]
+  },
   {
    "date": "2026-12-29",
    "items": [
