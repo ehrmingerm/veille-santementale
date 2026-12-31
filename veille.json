@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-30T12:08:10+00:00",
+ "genere": "2026-12-31T12:37:15+00:00",
  "fenetre_jours": 7,
  "sources": [
   {
@@ -7,35 +7,31 @@
    "type": "google",
    "requete": "(\"santé mentale\" OR psychiatrie) (réforme OR financement OR pénurie OR \"feuille de route\" OR ministère OR \"agence régionale de santé\" OR hôpital OR \"secteur psychiatrique\")",
    "etat": "ok",
-   "bruts": 55,
-   "retenus": 11,
-   "hors_champ": 13,
+   "bruts": 62,
+   "retenus": 10,
+   "hors_champ": 18,
    "hors_fenetre": 0,
-   "hors_zone": 31,
+   "hors_zone": 34,
    "ecartes": [
     [
      "lesaffaires.com",
-     4
+     6
     ],
     [
      "vietnam.vn",
+     4
+    ],
+    [
+     "omnesmag.com",
      3
     ],
     [
-     "kohenavocats.com",
+     "ledevoir.com",
      2
     ],
     [
-     "mapexpress.ma",
+     "rti.org.tw",
      2
-    ],
-    [
-     "mapnews.ma",
-     2
-    ],
-    [
-     "rue89strasbourg.com",
-     1
     ],
     [
      "chroniquepalestine.com",
@@ -43,6 +39,10 @@
     ],
     [
      "letarnlibre.com",
+     1
+    ],
+    [
+     "avi-go.com",
      1
     ]
    ]
@@ -52,18 +52,18 @@
    "type": "google",
    "requete": "(\"santé mentale\" OR psychiatrie OR \"troubles psychiques\") (stigmatisation OR \"idées reçues\" OR préjugés OR représentations OR \"regard sur\" OR tabou)",
    "etat": "ok",
-   "bruts": 18,
-   "retenus": 5,
-   "hors_champ": 1,
+   "bruts": 14,
+   "retenus": 3,
+   "hors_champ": 2,
    "hors_fenetre": 0,
-   "hors_zone": 12,
+   "hors_zone": 9,
    "ecartes": [
     [
      "linternaute.com",
-     2
+     3
     ],
     [
-     "notretemps.com",
+     "ledevoir.com",
      1
     ],
     [
@@ -71,15 +71,7 @@
      1
     ],
     [
-     "ledevoir.com",
-     1
-    ],
-    [
      "pressreader.com",
-     1
-    ],
-    [
-     "info-chalon.com",
      1
     ],
     [
@@ -89,6 +81,10 @@
     [
      "fr.headtopics.com",
      1
+    ],
+    [
+     "granbyexpress.com",
+     1
     ]
    ]
   },
@@ -97,9 +93,9 @@
    "type": "google",
    "requete": "psychiatrie (contention OR isolement OR \"soins sans consentement\" OR \"hospitalisation sous contrainte\" OR \"droits des patients\" OR \"contrôleur des lieux de privation\")",
    "etat": "ok",
-   "bruts": 5,
-   "retenus": 2,
-   "hors_champ": 1,
+   "bruts": 4,
+   "retenus": 0,
+   "hors_champ": 2,
    "hors_fenetre": 0,
    "hors_zone": 2,
    "ecartes": [
@@ -114,10 +110,10 @@
    "type": "google",
    "requete": "(\"pair-aidance\" OR \"pair-aidant\" OR \"pair-aidants\" OR \"médiateur de santé pair\" OR \"savoir expérientiel\" OR rétablissement OR \"groupe d'entraide mutuelle\") (\"santé mentale\" OR psychiatrie OR \"troubles psychiques\")",
    "etat": "ok",
-   "bruts": 51,
+   "bruts": 50,
    "retenus": 0,
    "hors_champ": 0,
-   "hors_fenetre": 51,
+   "hors_fenetre": 50,
    "hors_zone": 0,
    "ecartes": []
   },
@@ -126,27 +122,23 @@
    "type": "google",
    "requete": "\"santé mentale\" (jeunes OR adolescents OR étudiants OR écrans OR \"réseaux sociaux\" OR travail OR \"intelligence artificielle\" OR \"grande cause\")",
    "etat": "ok",
-   "bruts": 66,
-   "retenus": 15,
-   "hors_champ": 12,
+   "bruts": 61,
+   "retenus": 13,
+   "hors_champ": 14,
    "hors_fenetre": 0,
-   "hors_zone": 39,
+   "hors_zone": 34,
    "ecartes": [
     [
      "lesaffaires.com",
-     14
-    ],
-    [
-     "vietnam.vn",
      8
     ],
     [
-     "ledevoir.com",
-     2
+     "vietnam.vn",
+     5
     ],
     [
-     "dukagjini.com",
-     2
+     "ledevoir.com",
+     3
     ],
     [
      "courriercadres.com",
@@ -161,7 +153,11 @@
      1
     ],
     [
-     "fr.news.yahoo.com",
+     "fondation-fondamental.org",
+     1
+    ],
+    [
+     "boursorama.com",
      1
     ]
    ]
@@ -171,18 +167,18 @@
    "type": "google",
    "requete": "(\"santé mentale\" OR psychiatrie) (campagne OR sensibilisation OR \"prise de parole\" OR témoignage OR \"parle de sa dépression\" OR \"a révélé souffrir\")",
    "etat": "ok",
-   "bruts": 14,
-   "retenus": 1,
-   "hors_champ": 3,
+   "bruts": 15,
+   "retenus": 0,
+   "hors_champ": 5,
    "hors_fenetre": 0,
    "hors_zone": 10,
    "ecartes": [
     [
-     "vietnam.vn",
-     2
+     "breizh-info.com",
+     1
     ],
     [
-     "finance-investissement.com",
+     "vietnam.vn",
      1
     ],
     [
@@ -206,7 +202,7 @@
      1
     ],
     [
-     "cameroon-tribune.cm",
+     "tvplusafrique.com",
      1
     ]
    ]
@@ -216,23 +212,19 @@
    "type": "google",
    "requete": "(\"santé mentale\" OR psychiatrie OR \"trouble bipolaire\" OR dépression) (livre OR essai OR roman OR documentaire OR série OR film OR podcast OR \"bande dessinée\")",
    "etat": "ok",
-   "bruts": 59,
+   "bruts": 62,
    "retenus": 18,
-   "hors_champ": 15,
+   "hors_champ": 17,
    "hors_fenetre": 0,
-   "hors_zone": 26,
+   "hors_zone": 27,
    "ecartes": [
-    [
-     "actu.orange.fr",
-     2
-    ],
     [
      "fr.headtopics.com",
      2
     ],
     [
-     "mapnews.ma",
-     2
+     "france-palestine.org",
+     1
     ],
     [
      "letarnlibre.com",
@@ -243,7 +235,11 @@
      1
     ],
     [
-     "jeanmarcmorandini.com",
+     "actu.orange.fr",
+     1
+    ],
+    [
+     "noovo.info",
      1
     ],
     [
@@ -251,7 +247,7 @@
      1
     ],
     [
-     "www2.u-trail.com",
+     "information.tv5monde.com",
      1
     ]
    ]
@@ -262,14 +258,14 @@
    "requete": "\"mental health\" (stigma OR \"mental health policy\" OR \"mental health services\" OR coercion OR \"peer support\" OR \"lived experience\" OR \"media coverage\")",
    "etat": "ok",
    "bruts": 57,
-   "retenus": 13,
-   "hors_champ": 1,
+   "retenus": 11,
+   "hors_champ": 0,
    "hors_fenetre": 0,
-   "hors_zone": 43,
+   "hors_zone": 46,
    "ecartes": [
     [
      "bioengineer.org",
-     3
+     4
     ],
     [
      "yespress.io",
@@ -277,10 +273,6 @@
     ],
     [
      "independent.com",
-     1
-    ],
-    [
-     "chandleraz.gov",
      1
     ],
     [
@@ -292,7 +284,11 @@
      1
     ],
     [
-     "wjr.com",
+     "gulfshorebusiness.com",
+     1
+    ],
+    [
+     "wsbt.com",
      1
     ],
     [
@@ -307,8 +303,8 @@
    "requete": "",
    "etat": "ok",
    "bruts": 10,
-   "retenus": 9,
-   "hors_champ": 1,
+   "retenus": 10,
+   "hors_champ": 0,
    "hors_fenetre": 0,
    "hors_zone": 0,
    "ecartes": []
@@ -320,8 +316,8 @@
    "etat": "ok",
    "bruts": 25,
    "retenus": 0,
-   "hors_champ": 4,
-   "hors_fenetre": 21,
+   "hors_champ": 3,
+   "hors_fenetre": 22,
    "hors_zone": 0,
    "ecartes": []
   },
@@ -332,8 +328,8 @@
    "etat": "ok",
    "bruts": 20,
    "retenus": 3,
-   "hors_champ": 13,
-   "hors_fenetre": 4,
+   "hors_champ": 15,
+   "hors_fenetre": 2,
    "hors_zone": 0,
    "ecartes": []
   },
@@ -344,8 +340,8 @@
    "etat": "ok",
    "bruts": 20,
    "retenus": 3,
-   "hors_champ": 8,
-   "hors_fenetre": 9,
+   "hors_champ": 7,
+   "hors_fenetre": 10,
    "hors_zone": 0,
    "ecartes": []
   },
@@ -355,8 +351,8 @@
    "requete": "",
    "etat": "ok",
    "bruts": 20,
-   "retenus": 1,
-   "hors_champ": 3,
+   "retenus": 2,
+   "hors_champ": 2,
    "hors_fenetre": 16,
    "hors_zone": 0,
    "ecartes": []
@@ -368,8 +364,8 @@
    "etat": "ok",
    "bruts": 20,
    "retenus": 0,
-   "hors_champ": 20,
-   "hors_fenetre": 0,
+   "hors_champ": 18,
+   "hors_fenetre": 2,
    "hors_zone": 0,
    "ecartes": []
   },
@@ -434,174 +430,138 @@
    "ecartes": []
   }
  ],
- "nouveaux": 14,
+ "nouveaux": 11,
  "items": [
   {
-   "id": "ub998ef1",
-   "title": "« Pendant deux semaines, je n'ai parlé à personne »: Matthieu Jalibert était « limite en dépression » après la Coupe du monde 2023",
-   "url": "https://www.lequipe.fr/Rugby/Actualites/-pendant-deux-semaines-je-n-ai-parle-a-personne-matthieu-jalibert-etait-limite-en-depression-apres-la-coupe-du-monde-2023/1753825",
-   "gnews": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSUlEd3Y0cnkzS3gyQzBZLWdoUVV3a3NWNnUzemZ0eHQ0N2RZV2QzRk1KOUc4VEVxZXF5ZHBiemk1NWpIVU1sQmtrQnFySWU1NHRIX1ZkcnhfVHZ3TEtmYUtXeWVYSm55VnVSZ2tjTlNPREdWb3pIRVB0RGozaTRxdHl3YkNyVG1yc1l3em4wZ1dFN05vR01KV05XXzZNZWg0Zl92a053NUNyMUs0ZEVEbm94SE9aUEtFeUIwU0dYaFJFel91TEdyWmpiZ05NRlhPYjdjMXlTdldrbzBqZ1R2VVVsajdSbnJZNS1LcVQ2NXlHVldHa01Yd294MWxBQQ?oc=5",
+   "id": "u5d82d0a4",
+   "title": "Take Stock of Your Mental Health for the New Year",
+   "url": "https://www.nytimes.com/2026/12/31/well/mind/mental-health-best-stories-2026.html",
+   "gnews": "",
    "resolu": true,
-   "source": "L'Équipe",
-   "published": "2026-12-30",
-   "summary": "",
-   "feed": "culture",
-   "categorie": "presse-regionale"
-  },
-  {
-   "id": "ub93afba8",
-   "title": "Santé mentale : quand des personnes autistes aident leurs pairs",
-   "url": "https://ici.radio-canada.ca/article/info/2310265/autisme-pairs-aidants-formation-uqat",
-   "gnews": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSEtpeG5ZWXZGak1ta0FnRTRqbXNoSVNZNE9aNTdKTlI4eXdMR2lyOGVqUFVBT3JEZFlETWEyX2RWV1lQWWpVRFVIOVJpSWRQZHBwdE9rd29mTUd5OTdtRy1tTk9SMWR5ZVZna29NbkJlN1V0TXpoYWZNQXh3YUJTZnFLbW45eFYzQ1Jzc2Vn?oc=5",
-   "resolu": true,
-   "source": "Radio-Canada",
-   "published": "2026-12-30",
-   "summary": "",
-   "feed": "culture",
+   "source": "nytimes.com",
+   "published": "2026-12-31",
+   "summary": "Consider these 7 areas of reflection for the new year.",
+   "feed": "nyt-health",
    "categorie": "presse-etrangere"
   },
   {
-   "id": "uca99514f",
-   "title": "\"Pendant deux semaines, je n'avais envie de rien, je ne parlais à personne, je ne sortais pas de chez moi...\" Matthieu Jalibert revient sur sa dépression après la Coupe du monde 2023",
-   "url": "https://www.ladepeche.fr/2026/12/30/pendant-deux-semaines-je-navais-envie-de-rien-je-ne-parlais-a-personne-je-ne-sortais-pas-de-chez-moi-matthieu-jalibert-revient-sur-sa-depression-apres-13724262.php",
-   "gnews": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQTXM3MjI0dlBEd2FZbUhuQnZ5V3VPWjA5ZVRwRDFDclpzbVNsUkNzQkYxSExPZW5hTXhnTldqdDNBeWFyb0xGVXNTVFlIMmhraFRBYjRWMUZzeEhKemd5ZUlXZ1hTRDZNSjlvc2laMERlQkZsM0FfSlJmTWJnMnk0RjJ3ME9qeHU1SEdvbnUzUkVQNFA5X29BQW9Qa0QzZW9md3k5NVpUdEs0VjBxQmZjTXJTd0tQNE9GWXJjQmxiNmhfSl9JcEwtX0d6QWZSeEN2ZlRZNFN2LXU3QnV5VnVZYkNvYlZmaVgwYnFpUnRnT053cU1ldk9aZVRGMGlreGJUY0ZBOGpuN2lyZlJ0bklDanA5MDFqaXZDc3dPMnROelhvY3I4Nnc?oc=5",
+   "id": "u819da095",
+   "title": "Gabriel Attal, Nicole Dubré-Chirat et Caroline Maistre s'adressent aux psychologues",
+   "url": "https://attalpresident.fr/actualites/psychologues-courrier-gabriel-attal-sante-mentale",
+   "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZVFRS3pTT0hKbzFnVXJ3Tm50UDU1NXUyeGlwaGJEX2lhbmZsRXpXaG5zVl9vYlQtcDVuZm02bXpqRmR6dXNBNDAwRmZzbVV4NXpnR2dsUmFMSThwVEo5cElzbnBZenItQk1OemwtNGZRVlREOXVLRzNIbng5MnhMcmdacVpPaEtaU0ZWd3pxbw?oc=5",
    "resolu": true,
-   "source": "ladepeche.fr",
-   "published": "2026-12-30",
+   "source": "attalpresident.fr",
+   "published": "2026-12-31",
    "summary": "",
-   "feed": "culture",
+   "feed": "societe",
    "categorie": "presse-regionale"
   },
   {
-   "id": "u6d3f7674",
-   "title": "New law expands maternal mental health services in Maryland",
-   "url": "https://www.cbsnews.com/baltimore/video/new-law-expands-maternal-mental-health-services-in-maryland/",
-   "gnews": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX3R6VEVRRjdyU0JTTmFFYWZqMHZfMkpvYmZtS1BwZmFWMWJ2Z0dIWWFZMm9oVE1fTldKMXVRZFVGYkxJU093bkVKR1dLU0Y3Q2g1QXBPSXNsT1ZpQ3phcWVsbHV6TFltblQ2U1E1aDUxT2JWNWNrUkgwZThmZmtrNmkxR0VIZ0pjMkdDcHhJTXNVRVZGLUZFMEVETDJFcml5cmc?oc=5",
+   "id": "u87820d07",
+   "title": "Actualisation du code de déontologie des infirmiers",
+   "url": "https://www.santementale.fr/2026/12/pratique-infirmiere-mieux-proteger-patients-et-professionnels/",
+   "gnews": "",
    "resolu": true,
-   "source": "CBS News",
-   "published": "2026-12-29",
+   "source": "santementale.fr",
+   "published": "2026-12-31",
+   "summary": "Un nouveau décret actualise le code de déontologie des infirmiers, inchangé depuis 2016. Ce texte apporte une évolution plus proche des réalités actuelles de la ... Lire la suite L’article Actualisation du code de déontologie des infirmiers est apparu en premier sur Santé Mentale .",
+   "feed": "sante-mentale",
+   "categorie": "presse-nationale"
+  },
+  {
+   "id": "ua8983bc8",
+   "title": "Have your say on the future of children's mental health services in Dorset",
+   "url": "https://www.dorsetecho.co.uk/news/26846122.dorset-surveys-seek-views-childrens-mental-health-care/",
+   "gnews": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVG0wSzJBdE1vMndLSHMxR1ZwRkFDTndqMElQeXJic1h1MzAyanUzcFBXN1dyLVBmQ1JCbHFnZktvNVJoRjZsLUdVVUVSOG1tN0k3SnNQLWlEQ21QY3drbW9FcEhCWG5aMm5OWFVtZFA4ZC1rTmktblBxdUZQUG5wek94NmFUWUV0VjlqMzQzblh4Ym1pdHJOdmhtcWpEdW8?oc=5",
+   "resolu": true,
+   "source": "Dorset Echo",
+   "published": "2026-12-31",
    "summary": "",
    "feed": "international",
    "categorie": "presse-etrangere"
   },
   {
-   "id": "uf2c35e01",
-   "title": "Ottawa | Une infirmière tuée dans un hôpital psychiatrique",
-   "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-29/ottawa/une-infirmiere-tuee-dans-un-hopital-psychiatrique.php",
-   "gnews": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMDRMdGJSdnFURjgzVGdtaTFrOTh1V09IV3VVWHVzYkpfQUZEQTJ5a1ZJUmFhd0gtLVNzNGQ1NFNhZVpPX3ZLQWhzM2NCOXFFeVJ2ek9OR0hMYVlyeXJOMGZwMjEtd2NDMjZYcHNuMU1tSlFUeWN6MmlVQlpWMXFMWThWaUtBUXFmejBPekFfb2FERW4zcWdZd1A1blVPd2NCdmVkdjRDTWNzM2toWmdPc0oxMGxqSVhpQ2hHd0YxXzFQSHhoNWYtdEtR?oc=5",
+   "id": "u646a48f5",
+   "title": "Santé mentale et parité | Une première femme à la tête de la police du Lac des Deux-Montagnes",
+   "url": "https://www.985fm.ca/audio/824582/une-premiere-femme-a-la-tete-de-la-police-du-lac-des-deux-montagnes",
+   "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVTNucHJJQ3FXN3gtZnNWOG56bEJkVzFHdldPZ3hjNHZpcERCbWxUclBIMWN0cV9CNlVzN2NuTy1WWkp6TFJTQTIwc3Zndkd3dG04blg4M2hQLXdSUHBzQ1dSeVc4Nlh6Wm9NNW4ycVlfYjE3UlFMMmgtMl9yLVNETE5PRktpbXFwdkpTdXNxV29ZcGtVNzIxOE1rekZWM0Y3TTBF?oc=5",
    "resolu": true,
-   "source": "La Presse",
-   "published": "2026-12-29",
+   "source": "98.5 Montréal",
+   "published": "2026-12-30",
+   "summary": "",
+   "feed": "societe",
+   "categorie": "presse-etrangere"
+  },
+  {
+   "id": "udecb6f42",
+   "title": "Sain-Bel. Réalisateur québécois et santé mentale au programme des ciné-rencontres du Strapontin",
+   "url": "https://www.leprogres.fr/culture-loisirs/2026/12/30/realisateur-quebecois-et-sante-mentale-au-programme-des-cine-rencontres-du-strapontin",
+   "gnews": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQN3drRG1BWUJjbURlTlp0TlNTc3B5RU1IcEU0V0QyN2JnblRpaUVaQUxiYlZudmFoeGhScnV3eFVzWXlRZnU4aW9CRmU1OU4teEpaV2NZajBLNnlXcDdGanY2ajNJdVEzMy1RQ1NkcUcwVTZheEpHS045Mmo1TU9Jc3h2bG94Uk93dnFhblBnNnp5c1NZRm43U1NZVjd2WENxNTRkVHQ3VkpkMEp0bGYzMW8zMkNMZVl5Y2w0RDFwS1dsT3FBenhKVlFrTG95eHJNNzR3?oc=5",
+   "resolu": true,
+   "source": "Le Progrès",
+   "published": "2026-12-30",
+   "summary": "",
+   "feed": "politiques-soins",
+   "categorie": "presse-regionale"
+  },
+  {
+   "id": "u66f6c6a7",
+   "title": "Snapchat owner settles child privacy lawsuit for up to $500m and agrees to add safety features",
+   "url": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement",
+   "gnews": "",
+   "resolu": true,
+   "source": "theguardian.com",
+   "published": "2026-12-30",
+   "summary": "The funds may be used for crisis and suicide lifelines, youth mental health programs, and youth-focused initiatives Snap agreed on Wednesday to pay up to $500m to settle a lawsuit brought by dozens of states that claimed the social media company violated child privacy laws and was designed to be addictive for young use…",
+   "feed": "guardian-mental-health",
+   "categorie": "presse-etrangere"
+  },
+  {
+   "id": "uab42aee9",
+   "title": "\"J'étais limite en dépression\", avoue Jalibert au sujet de l'après-Coupe du monde 2023",
+   "url": "https://www.rugbyrama.fr/2026/12/30/xv-de-france-jetais-limite-en-depression-avoue-louvreur-matthieu-jalibert-au-sujet-de-lapres-coupe-du-monde-2023-13725330.php",
+   "gnews": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQb0pvdnJpUXExeTBWMWJFUjd4ZmNTNllXLUpERVB5MDN0cEtVa3ZvaTVXRWZvY0JyVExmZm1FR1AyVEdVbXBGbExjRDJMOTIzRV9IVkdHSTVsNmM0MEgzcjRGY2ZHVWJOb0thcXkzdzcwTFNya2tyOEl1ZnBDTE1DUjFmQmFFMnEwRmVJUlRFUGxieWdqUUtvQ095NVAyWDBMUU15bXd2Y0NKZmxHZ3A3emxNYkpuZkZyRTU4MGJ6M3lUVFVVb1MyaTh2Mkl5N2dHdENUV1Y2bWdHcHJrZlZ0NUNScUxKQzRGcFVZa0NSNGMtc00?oc=5",
+   "resolu": true,
+   "source": "Rugbyrama",
+   "published": "2026-12-30",
+   "summary": "",
+   "feed": "culture",
+   "categorie": "presse-regionale"
+  },
+  {
+   "id": "uea8b7657",
+   "title": "🎙️Madagascar : briser le tabou de la santé mentale",
+   "url": "https://news.un.org/fr/audio/2026/12/1160082",
+   "gnews": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE44aTZ3OEd2QVdDRlEwQjRzX2RoaDhKVFpPZV9ZY3Y2UjhtQU1vWG9kX2Z2SlpPY3RLdHExZUE5MkIwbFhTOVlibm1tS0pBemR3VXd0dnc1RQ?oc=5",
+   "resolu": true,
+   "source": "UN News",
+   "published": "2026-12-30",
+   "summary": "",
+   "feed": "stigmatisation",
+   "categorie": "institutions"
+  },
+  {
+   "id": "u79c3cb11",
+   "title": "Meurtre d'une infirmière poignardée à l'intérieur d'un hôpital de santé mentale à Ottawa, la police détenant un suspect",
+   "url": "https://arabcanadanews.ca/fr/article/meurtre-dune-infirmiere-poignardee-a-linterieur-dun-hopital-de-sante-mentale-a-ottawa-la-police-detenant-un-suspect",
+   "gnews": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaUxiWEg0UHFRekowNlRpblcyQkZUZjkzcU5WS1gxREJTQmp6MG5JaWI1QnV2LW9td0hNaVo1ZW5LV2RwbU1WX1BzOVJkRnRRT1ZVREF5T2xLS0hBejlBUFVLdnF3YU80ckEyV2dGaEg3TEx5RzJ3aThncFphd1dFVXBKU1JySi02dVBkcVlGSWY3Mlg0NlRaVExOLU1LQkNsWUNPNWEtT092UzZxRnNKODN2SWFwVVY2UWxTS1dCdkhidDVNbWx6TzJoNHFmY244OXVKOGNDa0VTUENaVGhsRXZ1RzNORFk?oc=5",
+   "resolu": true,
+   "source": "arabcanadanews.ca",
+   "published": "2026-12-30",
    "summary": "",
    "feed": "politiques-soins",
    "categorie": "presse-etrangere"
   },
   {
-   "id": "u342d6752",
-   "title": "Brut Philo, La dépression vue par un philosophe, par Julien De Sanctis : résumé",
-   "url": "https://programmetv.ouest-france.fr/divers/interview/brut-philo-m422977652/la-depression-vue-par-un-philosophe-par-julien-de-sanctis-c442495178/",
-   "gnews": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTmtlRkhvNnp5dUtBQ2Ftb2lDSXpFZjRUcmhDUzgyQ1pCTDZ6cEZXNkdEcDJRVEFzX3B6aE9lTEpsd3BmNTJjS3BsQ2NwMHA0WkFNQmxhVllFQkJNcF9OR0gyNVpQNHBzMncyeGRNZE1HV1FIc2lxRHI3Q3N2Nm05OWZEdzdLYmhha2dUajlPdHlrX2Y3VWx1bEpyUDZfQ2VINWwzWHVTT0tMZG5LUUlPcW9uSFNjam5yZGp4MjdRbldZbXU5VHlrczkyMi1mUnpKWGVZb3BUSDhLX0NI?oc=5",
+   "id": "ub90a030c",
+   "title": "Chatbots IA et troubles psychiques : quelles implications pour la thérapie ?",
+   "url": "https://francais.medscape.com/viewarticle/chatbots-ia-et-troubles-psychiques-quelles-implications-2026a1001d99",
+   "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc0d2U1MtNEtRZXVvT09tdzhadHJQdUtTSzlIZ0luLTVaUS1tbUQ3MjROMmlucVhLM2o3ZHFPQnNhVWQ3dUVMeFlpZDkyUW5LTVBnU1BpcXFieUN0RWFzbDJRR2FBM0pYVzhNblVNdjZsNkx2bWRKNzdnN2JWWXdEOTN0XzBZU0toX0Q5N1NqV3JfT2xGcFVlWkhSOVhKaF82NElleG83d3B6Wnducm0w?oc=5",
    "resolu": true,
-   "source": "Programme TV Ouest-France",
-   "published": "2026-12-29",
+   "source": "Medscape",
+   "published": "2026-12-30",
    "summary": "",
-   "feed": "culture",
-   "categorie": "presse-regionale"
-  },
-  {
-   "id": "u2301ae1d",
-   "title": "\"J'étais limite en dépression\": les confessions poignantes de Jalibert sur l'après-Coupe du monde 2023",
-   "url": "https://rmcsport.bfmtv.com/rugby/xv-de-france/j-etais-limite-en-depression-les-confessions-poignantes-de-jalibert-sur-l-apres-coupe-du-monde-2023_AV-202612290361.html",
-   "gnews": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdEZhb1lJYk5meHFHR1pTSlJ4SGRLbElLTTBpQzFxRGc3VnZIVWYyWlRKa0pLS0g5TjM2N2ttVFc4N0FnYjlrc29wRjdlMThjcXRhN05lTVBDYUJJSElBVVZXbG1MLUFWYVQzbDRkODBXUkFMMlBWYUViWEZ0Mk9QdFZjWmhmaVEyc0plLW1mYWVLTHhiQzMyU1M3SUlscmNnSGpRb3A1X3QxMEdtM0dScjJVSml5OFd6cURTN3Nrenk5clBMV0V3SXZybWxPY1ZneWVoOC1vNkUzSmtKTTV3QXVCTTh1TEdRY09PaFlSVGd6bUlmSG5STWJn?oc=5",
-   "resolu": true,
-   "source": "RMC Sport",
-   "published": "2026-12-29",
-   "summary": "",
-   "feed": "culture",
-   "categorie": "presse-nationale"
-  },
-  {
-   "id": "u5aaa163d",
-   "title": "Le soutien des familles à leurs adolescents trans réduit les risques d'anxiété et de dépression sévères et persistantes",
-   "url": "https://www.gayvox.fr/le-soutien-des-familles-a-leurs-adolescents-trans-reduit-les-risques-danxiete-et-de-depression-severes-et-persistantes",
-   "gnews": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR0o0V18tdHRScEJOQ0FyczVzcGdIMVFTTWJRZnYtNWk3TWVUZTZQa1gzcXN2RW55MEQ3RWNiT2JhdW55RzdyN3VqS1BxaW9yZmVOMUF4SEUyRUxFb3RjeW0zNzVXeXd6WllSdXVySTd1N3B2ME9OcHlUQjR4RDJWRDFYb2JRZTlTVFpVendlbDNBNm9oZ3B2dDh2ZEstLW9QeGx0MGRfQVE5WjNTMlNpZWNUNld2N3dOeG9qdVcwWF9BWnd0U2k4SS1IM01NY09MWlpDMm5xUQ?oc=5",
-   "resolu": true,
-   "source": "Gayvox",
-   "published": "2026-12-29",
-   "summary": "",
-   "feed": "societe",
-   "categorie": "presse-regionale"
-  },
-  {
-   "id": "u5b48b2c5",
-   "title": "Improving access to mental health services in Sierra Leone",
-   "url": "https://www.afro.who.int/pt/node/2861?form",
-   "gnews": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QTkJnaGplM1R2ZzdwUG9MX3pHSWdfd2daVjdVSF9oTFZjaXltelBGV1BfaDdQYWRwQmNGWHBRVkFDaS1qaUtYZGUwQU9qQ1dSY1FvdmVWY2R1b0E0UURhZ2c2Y2Q?oc=5",
-   "resolu": true,
-   "source": "WHO | Regional Office for Africa",
-   "published": "2026-12-29",
-   "summary": "",
-   "feed": "international",
-   "categorie": "institutions"
-  },
-  {
-   "id": "u4b55d109",
-   "title": "Jalibert raconte l'après Mondial 2023 : \"J'étais limite en dépression\"",
-   "url": "https://www.eurosport.fr/rugby/coupe-du-monde/2023/france-afrique-du-sud-quart-de-finale-matthieu-jalibert-raconte-lapres-coupe-du-monde-2023-jetais-limite-en-depression_sto23368297/story.shtml",
-   "gnews": "https://news.google.com/rss/articles/CBMingJBVV95cUxNYm5CbTliR1RVS1NSZEZUZ3FQdXRWb0pvZU0tcHQ4N1ljUXI4ZE56NWU0RVk1MWpydVlnUHduUElqUk9iX2tjd1hEdlVNNDNEa09OYURlTUtMemV6TWY0bXJIcGdBNmRISDBKLWxRNGQ1aFJCNlJOMWNPaTh0WXFhb2JERjdrX2tETnd0bnl4aGxYOXFUaFhjRW1GemJrQTE3bHkwbHJZRXJucWlQTF9zeUdNeEtEMW1VWldJMDB6TEpTaG5sN2hZbHFNY09BOXhmN0JIQ0JINTdvS21IT0hlSklwOHVDb0M1Mjdhck9BR014OHdNUUpkSTZiYm1WbGJndkU1NlVrU3E3cjdEOVZ4LUljMzZ1WHgwTXFlU1Fn?oc=5",
-   "resolu": true,
-   "source": "Eurosport",
-   "published": "2026-12-29",
-   "summary": "",
-   "feed": "culture",
-   "categorie": "presse-regionale"
-  },
-  {
-   "id": "u86d86218",
-   "title": "Pratique avancée infirmière en santé mentale : les textes réglementaires soumis à consultation",
-   "url": "https://www.actusoins.com/pratique-avancee-infirmiere-en-sante-mentale-les-textes-reglementaires-soumis-a-consultation.html",
-   "gnews": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWkxmY3haX1hiTW8yYS1yamN5TzZ6UlRKcVVtMmNSVUpoY21malZFS2hmZkI2ZTlEWWhHTEJDYlRkdFJkZi1WellqSVBlSmdvRkZVdzI0MUg4cHJqYnh5cmNHWk43WG8wRXlvQXNOeDZWeHl3V1Ryak9IQ1cwSVZLRmtlNFlHUHJReW9HZXh4Wll5X1RMYjlHX3BKd1JWa0M2ZlFXWEl5d3JpamxJZlNfVTlkQ0d0THlKNWxJeHpoYnY?oc=5",
-   "resolu": true,
-   "source": "Actusoins",
-   "published": "2026-12-28",
-   "summary": "",
-   "feed": "societe",
-   "categorie": "presse-nationale"
-  },
-  {
-   "id": "u7bca06e0",
-   "title": "Les tentatives de suicide explosent chez les moins de 15 ans : \"On parle d'enfants suicidaires maintenant\"",
-   "url": "https://www.dhnet.be/actu/belgique/2026/12/28/les-tentatives-de-suicide-explosent-chez-les-moins-de-15-ans-on-parle-denfants-suicidaires-maintenant-WSHA47YSRZB67IIQFAWBHCEWP4/",
-   "gnews": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQY3VmdTc2OHBGandZcHVRWlBobGdRamN4SmtKOVlVT205WTlkMXBLUndKQVMxZVllMHAtVmhZQU9jU19yNnJHenhFR0VQZnpTUHpWY1QtY1BENXZnSUxTVjlyb2JzQVhQcFdCMTRja29ObWlNZVV0b053TE1US3l3cWJ0T0xYMjMtclZ6enRsS1NMUWtidkp6X3Y4Z2VRZFRIcnpVWENlTVJGOHZRcnFMNExlVjFSeHJGbUI3WDA1MldpU0E4SmZTWmJSNVUzWjhMQXRiWkJiN1cwVjVDTjIxT3J2X3RreDNlTExLYXVzNVVCUWpTTmtmWTVmMEEwaTM2cUVkTHd3?oc=5",
-   "resolu": true,
-   "source": "DHnet",
-   "published": "2026-12-28",
-   "summary": "",
-   "feed": "societe",
-   "categorie": "presse-etrangere"
-  },
-  {
-   "id": "ua471c46c",
-   "title": "Ce trouble de la santé mentale, de plus en plus fréquent, met 12 ans à être diagnostiqué en moyenne",
-   "url": "https://www.psychologies.com/bien-etre/sante/ce-trouble-de-la-sante-mentale-de-plus-en-plus-frequent-met-12-ans-a-etre-diagnostique-en-moyenne-648925",
-   "gnews": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQX21kRFJSb1R4UWcwOTBoQ0VHQUVUMFN6QkcyNWtoWEY0TVBEb3E5TDV1QWFkYW5qd0NDbUlvdEZjWGdndEZFWlpfLVdocXFKTVlFeHRRM256cGNXQzlEV2Vlejc5R0lrVnk2dGItM1JIVXpWcDY2cW9Ld1pPQmE1Ukl2algyRTJ6OFJwUVZLUkJwSVZOLTRrZUNCdVFkWVgyZjdrV1N1ZVpidG1JTmpZdTVOeXpOQjFrVGJBZkt6MS1ma2FaMVFXY0Z3cHhNamtDM3FETVhWM3pUb2JFdFVORi01RQ?oc=5",
-   "resolu": true,
-   "source": "Psychologies.com",
-   "published": "2026-12-26",
-   "summary": "",
-   "feed": "stigmatisation",
-   "categorie": "presse-nationale"
-  },
-  {
-   "id": "u3de8f8ff",
-   "title": "Why the Week After the Holidays Matters for Mental Health",
-   "url": "https://www.psychologytoday.com/us/blog/minds-at-war/202612/why-the-week-after-the-holidays-matters-for-mental-health",
-   "gnews": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV29Pb05lQWpJbEwwSDR4N21lRGVxMV9ORldQcXhYRjZIa3hKanBIM0NZcEFjd0NFZUtnNFRJQkdFdmR6c0kzeW45MVd0SFFCdG1KS0JjMWtTRkMxdGN0dTBvdU9BZ0wtWFFsNEp3amJOZHk3UzZqNWd3YlJXVnFBSTdIMUs1Mi05b243MXRZMEVycF80TmYxZzBnVEVtdFBaY2ZaNFVIQzAxRTFzMFFwbVFvd3NZbGZ6?oc=5",
-   "resolu": true,
-   "source": "Psychology Today",
-   "published": "2026-12-23",
-   "summary": "",
-   "feed": "international",
+   "feed": "politiques-soins",
    "categorie": "presse-etrangere"
   }
  ]

@@ -1,9 +1,244 @@
 {
- "maj": "2026-12-30T12:08:10+00:00",
- "jours_couverts": 66,
- "total": 1415,
+ "maj": "2026-12-31T12:37:15+00:00",
+ "jours_couverts": 67,
+ "total": 1426,
  "liens_non_resolus": 2,
  "jours": [
+  {
+   "date": "2026-12-31",
+   "items": [
+    {
+     "id": "u5d82d0a4",
+     "title": "Take Stock of Your Mental Health for the New Year",
+     "url": "https://www.nytimes.com/2026/12/31/well/mind/mental-health-best-stories-2026.html",
+     "gnews": "",
+     "resolu": true,
+     "source": "nytimes.com",
+     "published": "2026-12-31",
+     "summary": "Consider these 7 areas of reflection for the new year.",
+     "feed": "nyt-health",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u819da095",
+     "title": "Gabriel Attal, Nicole Dubré-Chirat et Caroline Maistre s'adressent aux psychologues",
+     "url": "https://attalpresident.fr/actualites/psychologues-courrier-gabriel-attal-sante-mentale",
+     "gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZVFRS3pTT0hKbzFnVXJ3Tm50UDU1NXUyeGlwaGJEX2lhbmZsRXpXaG5zVl9vYlQtcDVuZm02bXpqRmR6dXNBNDAwRmZzbVV4NXpnR2dsUmFMSThwVEo5cElzbnBZenItQk1OemwtNGZRVlREOXVLRzNIbng5MnhMcmdacVpPaEtaU0ZWd3pxbw?oc=5",
+     "resolu": true,
+     "source": "attalpresident.fr",
+     "published": "2026-12-31",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u87820d07",
+     "title": "Actualisation du code de déontologie des infirmiers",
+     "url": "https://www.santementale.fr/2026/12/pratique-infirmiere-mieux-proteger-patients-et-professionnels/",
+     "gnews": "",
+     "resolu": true,
+     "source": "santementale.fr",
+     "published": "2026-12-31",
+     "summary": "Un nouveau décret actualise le code de déontologie des infirmiers, inchangé depuis 2016. Ce texte apporte une évolution plus proche des réalités actuelles de la ... Lire la suite L’article Actualisation du code de déontologie des infirmiers est apparu en premier sur Santé Mentale .",
+     "feed": "sante-mentale",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "ua8983bc8",
+     "title": "Have your say on the future of children's mental health services in Dorset",
+     "url": "https://www.dorsetecho.co.uk/news/26846122.dorset-surveys-seek-views-childrens-mental-health-care/",
+     "gnews": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVG0wSzJBdE1vMndLSHMxR1ZwRkFDTndqMElQeXJic1h1MzAyanUzcFBXN1dyLVBmQ1JCbHFnZktvNVJoRjZsLUdVVUVSOG1tN0k3SnNQLWlEQ21QY3drbW9FcEhCWG5aMm5OWFVtZFA4ZC1rTmktblBxdUZQUG5wek94NmFUWUV0VjlqMzQzblh4Ym1pdHJOdmhtcWpEdW8?oc=5",
+     "resolu": true,
+     "source": "Dorset Echo",
+     "published": "2026-12-31",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u646a48f5",
+     "title": "Santé mentale et parité | Une première femme à la tête de la police du Lac des Deux-Montagnes",
+     "url": "https://www.985fm.ca/audio/824582/une-premiere-femme-a-la-tete-de-la-police-du-lac-des-deux-montagnes",
+     "gnews": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVTNucHJJQ3FXN3gtZnNWOG56bEJkVzFHdldPZ3hjNHZpcERCbWxUclBIMWN0cV9CNlVzN2NuTy1WWkp6TFJTQTIwc3Zndkd3dG04blg4M2hQLXdSUHBzQ1dSeVc4Nlh6Wm9NNW4ycVlfYjE3UlFMMmgtMl9yLVNETE5PRktpbXFwdkpTdXNxV29ZcGtVNzIxOE1rekZWM0Y3TTBF?oc=5",
+     "resolu": true,
+     "source": "98.5 Montréal",
+     "published": "2026-12-30",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "udecb6f42",
+     "title": "Sain-Bel. Réalisateur québécois et santé mentale au programme des ciné-rencontres du Strapontin",
+     "url": "https://www.leprogres.fr/culture-loisirs/2026/12/30/realisateur-quebecois-et-sante-mentale-au-programme-des-cine-rencontres-du-strapontin",
+     "gnews": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQN3drRG1BWUJjbURlTlp0TlNTc3B5RU1IcEU0V0QyN2JnblRpaUVaQUxiYlZudmFoeGhScnV3eFVzWXlRZnU4aW9CRmU1OU4teEpaV2NZajBLNnlXcDdGanY2ajNJdVEzMy1RQ1NkcUcwVTZheEpHS045Mmo1TU9Jc3h2bG94Uk93dnFhblBnNnp5c1NZRm43U1NZVjd2WENxNTRkVHQ3VkpkMEp0bGYzMW8zMkNMZVl5Y2w0RDFwS1dsT3FBenhKVlFrTG95eHJNNzR3?oc=5",
+     "resolu": true,
+     "source": "Le Progrès",
+     "published": "2026-12-30",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u66f6c6a7",
+     "title": "Snapchat owner settles child privacy lawsuit for up to $500m and agrees to add safety features",
+     "url": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement",
+     "gnews": "",
+     "resolu": true,
+     "source": "theguardian.com",
+     "published": "2026-12-30",
+     "summary": "The funds may be used for crisis and suicide lifelines, youth mental health programs, and youth-focused initiatives Snap agreed on Wednesday to pay up to $500m to settle a lawsuit brought by dozens of states that claimed the social media company violated child privacy laws and was designed to be addictive for young use…",
+     "feed": "guardian-mental-health",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "uab42aee9",
+     "title": "\"J'étais limite en dépression\", avoue Jalibert au sujet de l'après-Coupe du monde 2023",
+     "url": "https://www.rugbyrama.fr/2026/12/30/xv-de-france-jetais-limite-en-depression-avoue-louvreur-matthieu-jalibert-au-sujet-de-lapres-coupe-du-monde-2023-13725330.php",
+     "gnews": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQb0pvdnJpUXExeTBWMWJFUjd4ZmNTNllXLUpERVB5MDN0cEtVa3ZvaTVXRWZvY0JyVExmZm1FR1AyVEdVbXBGbExjRDJMOTIzRV9IVkdHSTVsNmM0MEgzcjRGY2ZHVWJOb0thcXkzdzcwTFNya2tyOEl1ZnBDTE1DUjFmQmFFMnEwRmVJUlRFUGxieWdqUUtvQ095NVAyWDBMUU15bXd2Y0NKZmxHZ3A3emxNYkpuZkZyRTU4MGJ6M3lUVFVVb1MyaTh2Mkl5N2dHdENUV1Y2bWdHcHJrZlZ0NUNScUxKQzRGcFVZa0NSNGMtc00?oc=5",
+     "resolu": true,
+     "source": "Rugbyrama",
+     "published": "2026-12-30",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "uea8b7657",
+     "title": "🎙️Madagascar : briser le tabou de la santé mentale",
+     "url": "https://news.un.org/fr/audio/2026/12/1160082",
+     "gnews": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE44aTZ3OEd2QVdDRlEwQjRzX2RoaDhKVFpPZV9ZY3Y2UjhtQU1vWG9kX2Z2SlpPY3RLdHExZUE5MkIwbFhTOVlibm1tS0pBemR3VXd0dnc1RQ?oc=5",
+     "resolu": true,
+     "source": "UN News",
+     "published": "2026-12-30",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "institutions"
+    },
+    {
+     "id": "u79c3cb11",
+     "title": "Meurtre d'une infirmière poignardée à l'intérieur d'un hôpital de santé mentale à Ottawa, la police détenant un suspect",
+     "url": "https://arabcanadanews.ca/fr/article/meurtre-dune-infirmiere-poignardee-a-linterieur-dun-hopital-de-sante-mentale-a-ottawa-la-police-detenant-un-suspect",
+     "gnews": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaUxiWEg0UHFRekowNlRpblcyQkZUZjkzcU5WS1gxREJTQmp6MG5JaWI1QnV2LW9td0hNaVo1ZW5LV2RwbU1WX1BzOVJkRnRRT1ZVREF5T2xLS0hBejlBUFVLdnF3YU80ckEyV2dGaEg3TEx5RzJ3aThncFphd1dFVXBKU1JySi02dVBkcVlGSWY3Mlg0NlRaVExOLU1LQkNsWUNPNWEtT092UzZxRnNKODN2SWFwVVY2UWxTS1dCdkhidDVNbWx6TzJoNHFmY244OXVKOGNDa0VTUENaVGhsRXZ1RzNORFk?oc=5",
+     "resolu": true,
+     "source": "arabcanadanews.ca",
+     "published": "2026-12-30",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "ub90a030c",
+     "title": "Chatbots IA et troubles psychiques : quelles implications pour la thérapie ?",
+     "url": "https://francais.medscape.com/viewarticle/chatbots-ia-et-troubles-psychiques-quelles-implications-2026a1001d99",
+     "gnews": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc0d2U1MtNEtRZXVvT09tdzhadHJQdUtTSzlIZ0luLTVaUS1tbUQ3MjROMmlucVhLM2o3ZHFPQnNhVWQ3dUVMeFlpZDkyUW5LTVBnU1BpcXFieUN0RWFzbDJRR2FBM0pYVzhNblVNdjZsNkx2bWRKNzdnN2JWWXdEOTN0XzBZU0toX0Q5N1NqV3JfT2xGcFVlWkhSOVhKaF82NElleG83d3B6Wnducm0w?oc=5",
+     "resolu": true,
+     "source": "Medscape",
+     "published": "2026-12-30",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-etrangere"
+    }
+   ],
+   "collecte": "2026-12-31T12:37:15+00:00",
+   "sources": [
+    {
+     "cle": "politiques-soins",
+     "etat": "ok",
+     "retenus": 10
+    },
+    {
+     "cle": "stigmatisation",
+     "etat": "ok",
+     "retenus": 3
+    },
+    {
+     "cle": "droits-contrainte",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "pair-aidance",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "societe",
+     "etat": "ok",
+     "retenus": 13
+    },
+    {
+     "cle": "communication",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "culture",
+     "etat": "ok",
+     "retenus": 18
+    },
+    {
+     "cle": "international",
+     "etat": "ok",
+     "retenus": 11
+    },
+    {
+     "cle": "sante-mentale",
+     "etat": "ok",
+     "retenus": 10
+    },
+    {
+     "cle": "the-conversation-fr",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "le-monde-sante",
+     "etat": "ok",
+     "retenus": 3
+    },
+    {
+     "cle": "guardian-mental-health",
+     "etat": "ok",
+     "retenus": 3
+    },
+    {
+     "cle": "nyt-health",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "stat-news",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "science-daily",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-digital",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-participation",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-suicide",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "spf",
+     "etat": "ok",
+     "retenus": 11
+    }
+   ]
+  },
   {
    "date": "2026-12-30",
    "items": [
