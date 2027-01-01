@@ -1,9 +1,244 @@
 {
- "maj": "2026-12-31T12:37:15+00:00",
- "jours_couverts": 67,
- "total": 1426,
+ "maj": "2027-01-01T13:04:20+00:00",
+ "jours_couverts": 68,
+ "total": 1437,
  "liens_non_resolus": 2,
  "jours": [
+  {
+   "date": "2027-01-01",
+   "items": [
+    {
+     "id": "u8dc01f41",
+     "title": "Susan Boyle : la chanteuse se confie sur son hospitalisation en psychiatrie après «Britain’s Got Talent»",
+     "url": "https://www.cnews.fr/people/2027-01-01/susan-boyle-la-chanteuse-se-confie-sur-son-hospitalisation-en-psychiatrie-apres",
+     "gnews": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQ1E5M3dHNUdIeTBVNnIzUm5OLXNkVXdVdldNdVdlR2hsQmM2QXo5V1V2ZjN4c0Z4amRsSFJaSm1Rc0lEYTRlUzl1eTZ1S3QzMlNkWDBzZ1JmcWVBSm1uUEduTTE3THRNZWFiX3hreGdLbHRnMm1pRkNFTzdwcnpvcVhBZk5rS3ZUVmxpR1FJUmoybEd3cWEteGVWZ0liNXAzRVpUekNYNDFEUVZ0Y0FneWZCQ3FobzJ2YlE?oc=5",
+     "resolu": true,
+     "source": "CNews",
+     "published": "2027-01-01",
+     "summary": "",
+     "feed": "culture",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u87fcf7e0",
+     "title": "Centres psychiatriques sans psychiatres, chute du gouvernement : la FBPA lance une grande enquête sur la santé mentale",
+     "url": "https://www.medi-sphere.be/fr/actualites/socio-professionnel/centres-psychiatriques-sans-psychiatres-chute-du-gouvernement-la-fbpa-lance-une-grande-enquete-sur-la-sante-mentale.html",
+     "gnews": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOY25WQkh0R192LXVoeEN0dFpaUTZmMFNzZGdYQzVOTFFqS1Q0UFktal9KaHhnWlpabTBXR19yLUpJRUdEUWRra2l1VzcxM3BmOGp3TU5nYVFVYUx5WGhESm41ZjlTRWZQb1VHNVRBa0hoZ3hYaWswYThuajNmRF8yRFdlc3JPQzNjZkgwenI1TF9vUFRPQVZHa0tNRW82UkdIa25GcnZoX2ZMbGR3MWVqNnhTVWFLcHUwT1BXbFJiS0RReXRkd2JVa1BUbllwaDQ4aXFJNTdjb2ZialAxQ2dxMGhnNXpsY2ltNnBablJGekQ5M21XaE9GWjdtck5scE45ZFNuNG1veVhFM0x4SlE?oc=5",
+     "resolu": true,
+     "source": "Medi-Sphere",
+     "published": "2027-01-01",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "ub2f277cb",
+     "title": "Santé mentale et action climatique : pour les jeunes, un unique combat",
+     "url": "https://www.timefrance.fr/idees/sante-mentale-et-action-climatique-pour-les-jeunes-un-unique-combat/",
+     "gnews": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVHZXOVVpQ2szRG1oT3hkazloNE1WOXpzbzYxZlBOazdfNEZQdzZnaHBjdG01cGdMSFFVUGZhUFB6T3NpNXVDcHB5TjFpM2Y5aVpmdEJvUUVlY2t2UW03VGR3Rk04SFBSQjVQQzFNWnk2SWVrdjJwc2h1WkI0YmVHajB3YnlCdmZ1emowRlJJbHIwVjN3V1A2cFFHVmFBTkwzV2c?oc=5",
+     "resolu": true,
+     "source": "TIME France",
+     "published": "2027-01-01",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "ue98edf87",
+     "title": "Effets biologiques, santé mentale, consommation à long terme... Quels sont vraiment les bienfaits du \"dry january\"",
+     "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/effets-biologiques-sante-mentale-consommation-a-long-terme-quels-sont-vraiment-les-bienfaits-du-dry-january_8314506.html",
+     "gnews": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOaERmTHdSbE5DbGhRRmRObTFjR052d2xQMEFJdXF4RU9ZSWZ1TkRNQjVwZ3BybEM4NjdTU2xnOHE5cVBFZmpsTG5xS0xHSWdneUN3aHpiVnoyWWJkLVU1NUtKQ3VZWE9PRHZwVnZobzhoeS1VWmlEZFozUmY4OWREVmh2MnZJaUJMN3JBcVBzN0tCUmY0Y0gzbm4teUlaYlZmTE5hMk9lUDRJTmtwWTVNQ0tTUzh6clM4alNsWnB3TVo1clQ3Ujc1dGZYLVQ5amxWQmFaV3lVQ3NJZENkSWZtcWpJbHNtNi1CVVRqMExQQ3FLMURLalJxalR0SEJvb1VfWDF2TGJn?oc=5",
+     "resolu": true,
+     "source": "franceinfo",
+     "published": "2027-01-01",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u28a495d9",
+     "title": "Santé mentale : Savoir vers qui se tourner dans les Vosges",
+     "url": "https://www.centpourcent-vosges.fr/actu/sante-mentale-savoir-vers-qui-se-tourner-dans-les-vosges/",
+     "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTXNZWEJiVjN2ZDU3ZzVnUElBQ2lpMUFhb0VySHRxeGk4WW5malBDY3BUaGVXNWtpVEZ3ZHVucE44U0pybFRkUHhaRzZpbmFETnpkbVR6WlFtSzlpc2Y4RV9GcTJhT2xBUzBlelJfSWtvU1pLLVJUdUNjb2QyMFBnMFVOQjJURm5WdlpuUTVCYU5HYXNYcHQyOGtaVUFLQQ?oc=5",
+     "resolu": true,
+     "source": "100% Vosges",
+     "published": "2026-12-31",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u70c63abd",
+     "title": "Les TRIPeuses Trotteuses donnent plus de 5600 $ pour appuyer la santé mentale",
+     "url": "https://ici.radio-canada.ca/article/info/2310658/tripeuses-trotteuses-don-sante-mentale",
+     "gnews": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSWhJTFU2M0ZRaVRrbzdOODRiWExrYlAxY3FEVmVPay1PZGxnd0prQXVzc1JJRmpDOVRHd3gzcmpxSXRGc2Z1LVctNlVzLWxoNVFlNzNIMnhPUEZ2dXhTX1kycS1GZV81Q3psb01OdTdHQTNZV3BzWkFlTUJlSXFyXzBrcEszM1djcExxQl9iX1A?oc=5",
+     "resolu": true,
+     "source": "Radio-Canada",
+     "published": "2026-12-31",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u401363e8",
+     "title": "Le bloomscrolling, ou comment scroller en préservant sa santé mentale",
+     "url": "https://www.rtbf.be/article/le-bloomscrolling-ou-comment-scroller-en-preservant-sa-sante-mentale-11836150",
+     "gnews": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWloyM0lBODNodHhoUTZXbV8zLTl4N0w2Rk8xalRHcEkxTlNuQ1htSnpHYTdJYkg4UktETTdybEQ1Z21mc0ZvbXF5RnlnN0I3RjJlTmpGVHl3WGt0U19vS2ZmbjEtZ0I4MnU2d2xFZVROdWo3d184ZmJlbzRYUUwtTnplMDhkRmtRdlVZdEt6d0JhWUxkTHBKTXNoOVgzN1duZUdRRUozU3M?oc=5",
+     "resolu": true,
+     "source": "RTBF",
+     "published": "2026-12-31",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "u8f58e912",
+     "title": "Atelier Santé mentale : mythes et réalités",
+     "url": "https://www.paris.fr/evenements/atelier-sante-mentale-mythes-et-realites-130191",
+     "gnews": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMllHU3lrbF9HWk5jVTlka1B3VEt5Yk9RNUpzZTVIa2Q0MXU0cmxVQk5kcnZvcGJieGtWQmpLZzFsNUN1ZHkxLWYtRjNyaGF1aVFYUmVEMzEwbmY4Wmx3SlhCYXo5VzBwY081N2hBZmVqdTRUMUlVbTExdEJrUUl5WHcyX3JLdw?oc=5",
+     "resolu": true,
+     "source": "Ville de Paris",
+     "published": "2026-12-31",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u15c15f77",
+     "title": "Peer victimization and probable mental health disorders in children aged 6 to 11 in France: a latent class analysis of a national multi-informant cross-sectional study",
+     "url": "https://www.santepubliquefrance.fr/index.php/sante-mentale/article/peer-victimization-and-probable-mental-health-disorders-children-aged-6-11-france-a-latent-class",
+     "gnews": "",
+     "resolu": true,
+     "source": "santepubliquefrance.fr",
+     "published": "2026-12-31",
+     "summary": "Peer victimization and mental health related-issues are well-documented in adolescence, but less in childhood, often relying on proxy reports. This study examines peer victimization in children aged 6-11 years using multi-informant reports and analyzes their associations with probable mental health disorders. This cros…",
+     "feed": "spf",
+     "categorie": "institutions"
+    },
+    {
+     "id": "u8f6b505e",
+     "title": "30 % des Français ont déjà utilisé une IA pour une question de santé mentale, selon un baromètre",
+     "url": "https://www.jechange.fr/assurance/mutuelle-sante/news/sante-mentale-30-pourcent-francais-confies-ia-12-pourcent-faute-moyens-12-seances-remboursees",
+     "gnews": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUHp6cGZaNzJBdDVJNVl3d0NRU1pjRVVrQWhSVmpvdUxjSFpQSkpiOGxhUE9QWHpVXzQ3bUYtODY0WlY2OUlMb0Jja08wVlgyVVlsN2w0bDhXdVhvTDVya1Y5UHVLMGgwU001NE9maUtuM2xTSm5ISFRHSVJ1ZmJWYVczaU5SbXJ6UHBic216M3pQR3ZiVFVzLTYzNGl4bTNyaDhnN25sc0d4NkxZc1lFRlphNVJ4S1pzWnRvU0xvdS10M3pmaDlQRG0ycUZmZmxNZDcxUXRDdEZXU2hBdWJZQw?oc=5",
+     "resolu": true,
+     "source": "JeChange",
+     "published": "2026-12-30",
+     "summary": "",
+     "feed": "societe",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u55dd381e",
+     "title": "Powys mental health patients treated up to 200 miles from home amid cuts fear",
+     "url": "https://www.countytimes.co.uk/news/26823410.powys-mental-health-patients-treated-200-miles-away/",
+     "gnews": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQTVXQnRTUFkyZGJTa1lMWk43M2Q4YTV3YVhUeW53enFOeUJEZkpDUFhZUHFFbGNRcHBRYXNTWEx1OE83blJUWDUwQ01lT181OGtKa3YzQmt5cWVsbWI4SVpVZmI3SVZNejR1eDdNdUNjMjhSWVRSUGtoQzZsSTZKc0dQa3Y1WjNxYldYVWlEZ3JvZ1dkXzd1WUNEUjY?oc=5",
+     "resolu": true,
+     "source": "County Times",
+     "published": "2026-12-29",
+     "summary": "",
+     "feed": "international",
+     "categorie": "presse-etrangere"
+    }
+   ],
+   "collecte": "2027-01-01T13:04:20+00:00",
+   "sources": [
+    {
+     "cle": "politiques-soins",
+     "etat": "ok",
+     "retenus": 11
+    },
+    {
+     "cle": "stigmatisation",
+     "etat": "ok",
+     "retenus": 4
+    },
+    {
+     "cle": "droits-contrainte",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "pair-aidance",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "societe",
+     "etat": "ok",
+     "retenus": 15
+    },
+    {
+     "cle": "communication",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "culture",
+     "etat": "ok",
+     "retenus": 15
+    },
+    {
+     "cle": "international",
+     "etat": "ok",
+     "retenus": 9
+    },
+    {
+     "cle": "sante-mentale",
+     "etat": "ok",
+     "retenus": 10
+    },
+    {
+     "cle": "the-conversation-fr",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "le-monde-sante",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "guardian-mental-health",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "nyt-health",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "stat-news",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "science-daily",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-digital",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-participation",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-suicide",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "spf",
+     "etat": "ok",
+     "retenus": 12
+    }
+   ]
+  },
   {
    "date": "2026-12-31",
    "items": [
