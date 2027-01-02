@@ -1,9 +1,184 @@
 {
- "maj": "2027-01-01T13:04:20+00:00",
- "jours_couverts": 68,
- "total": 1437,
+ "maj": "2027-01-02T11:41:25+00:00",
+ "jours_couverts": 69,
+ "total": 1443,
  "liens_non_resolus": 2,
  "jours": [
+  {
+   "date": "2027-01-02",
+   "items": [
+    {
+     "id": "u1ed65cd2",
+     "title": "« Ça aide à freiner mes crises » : des cours de musique pour les patients en psychiatrie",
+     "url": "https://www.la-croix.com/sante/ca-aide-a-freiner-mes-crises-des-cours-de-musique-pour-les-patients-en-psychiatrie-20270102",
+     "gnews": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTWtfVXU5ZXdrZ2lEbXcwNTRPNlVUZVhGSnk0X1VOakJLTk9rRXcwTFBOcEhRVV9zMnZSbHI3d2ZBaXlscDVfQ2w3aHlMTU5NVHlrX0tKczFpNWlScDBTVjBaMG80NmpTSzhmZFZnN1BpQncxaGdSSHFzX3FYRlB0Njc4RnpzWk9uRmJncWRxVDZ0Z29fSDd2Nmppd2NVaXFGb3NWdFVFYVRvdVdkaXpfX1czSXMzQU9PMWRmT2FHNA?oc=5",
+     "resolu": true,
+     "source": "La Croix",
+     "published": "2027-01-02",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u19bf4a86",
+     "title": "« Psychiatrie », un court-métrage tourné à Seclin et récompensé au Maroc",
+     "url": "https://www.lavoixdunord.fr/1768175/article/2027-01-02/psychiatrie-un-court-metrage-tourne-seclin-et-recompense-au-maroc",
+     "gnews": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTGxDWGQ0R2ctZEQyUVNPZjMtY3N6N2VzSWkzeldXVVhEYmF3SjNIRW9LOVdMRnJwU1JkbkpvSjFOdVY1d3l0VENVSjZJY3R2WERLRjdISGk1QzBiQ09iSXpoR2pMeFp6VUJaM1k5RlQ2OGhmam1TM2xQanl6SUJlNEIzS21MczJGQUdIbVBIMWZjX2p2V2VlZ0V5bHJySFAxaWdZSUNSR04wNFJYUmhjNHN5VlpIMVBUZXBhdQ?oc=5",
+     "resolu": true,
+     "source": "La Voix du Nord",
+     "published": "2027-01-02",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "u3a747929",
+     "title": "Quel bilan pour la santé mentale, « grande cause nationale » depuis deux ans ? « On a libéré la parole, mais pas réorganisé la psychiatrie »",
+     "url": "https://www.letelegramme.fr/sante/quel-bilan-pour-la-sante-mentale-grande-cause-nationale-depuis-deux-ans-on-a-libere-la-parole-mais-pas-reorganise-la-psychiatrie-7187850.php",
+     "gnews": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOeTc5RUtSNlpNTDd1bzVGMTFrdVJYaUdxNGFNYjRFMVpIWE14SkxzS0xzek94clR1WkR6LWdHbnB3V2ZMZU5UMjR4a2tncnkzQ0dWdS0zSGVGTUVpQlJrYUhXTWc5Y3djcGJDR3ZsV0VraW9CWFN4LTRueXNDWHF1aks0OWtzSm8xNWJTVEpiaExZSUR3NWZtTTQzaDRERkk0cTAwV0hpb21sUnp4dk43a3BEc0RBVTF4VDlWeVpTa1MyM3RiRmEtYlNNUzE3MkFwdXl0bU1zNVRZc3pfMWR0Ul81bXZNWUk3aXhyeXVCeXNYOUVmdzFqMUZtODk0NUh5X0czVQ?oc=5",
+     "resolu": true,
+     "source": "Le Télégramme",
+     "published": "2027-01-01",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "presse-regionale"
+    },
+    {
+     "id": "uaa18b71d",
+     "title": "Santé mentale : la société avance, mais les politiques publiques beaucoup moins (malgré deux ans de grande cause nationale)",
+     "url": "https://www.nouvelobs.com/societe/20270101.OBS353075/sante-mentale-la-societe-avance-mais-les-politiques-publiques-beaucoup-moins-malgre-deux-ans-de-grande-cause-nationale.html",
+     "gnews": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOZWtvN1hZM1YxODVYWFlNdTVfYXFSRkNuTThNNlJtVkgyamRzQ29ScUR6dTFIc0luRVBiWjRLajJjT2xWXzZVQ19oWGpKel9xMG1aVmZtbVNZLV8wcjBtdHRIOGp1bXFRZ0JBazFhT0JjQnAySDhxTnBadEhxSjh6Q0o5SjBTWW9qWll6R2V5RXZ3bWJ0OFFBdWVfbjNjZEdydndXRjM3TThfRjU2bnJtLUNzeUViVDdOWUlvVjRwdklLeEdfcThfU2dtTzdOY2hoUlVlSmlwZ050czRMZDFEZVppdkZtYU56eHJpT2NhTzRLeHhaTjhBR1BkZ05RektSTjJ4XzZncw?oc=5",
+     "resolu": true,
+     "source": "Le Nouvel Obs",
+     "published": "2027-01-01",
+     "summary": "",
+     "feed": "stigmatisation",
+     "categorie": "presse-nationale"
+    },
+    {
+     "id": "u2ff5418a",
+     "title": "Le Centre de santé mentale Royal annonce de nouvelles mesures de sécurité",
+     "url": "https://ici.radio-canada.ca/article/info/2310792/securite-reponse-centre-sante-mental-royal-datta",
+     "gnews": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSXdhODNzU1lIc3VIejNsZUJsWUJfNDhmejBEbnVGekNkS2R3VEJHcGMybTlCendHVUxfVEhLQmlzOGVMQ2pCT3puMG1HcG9iZ3RIV05rN0FNX19RSmpwbHUwWHhJYlFUd0FHZm41ZExmUENOaXF0MlhqZnl4aGNWOC1uN2YyREU1enFHamVUUkFoMnlEZ3p3b25BdkxzZw?oc=5",
+     "resolu": true,
+     "source": "Radio-Canada",
+     "published": "2027-01-01",
+     "summary": "",
+     "feed": "politiques-soins",
+     "categorie": "presse-etrangere"
+    },
+    {
+     "id": "udb9f90a1",
+     "title": "A Lyon, l’hôpital de la Croix-Rousse instaure un parcours de soins spécifique pour les interruptions spontanées de grossesse",
+     "url": "https://www.lemonde.fr/sante/article/2027/01/01/a-lyon-l-hopital-de-la-croix-rousse-instaure-un-parcours-de-soins-specifique-pour-les-interruptions-spontanees-de-grossesse_6827311_1651302.html",
+     "gnews": "",
+     "resolu": true,
+     "source": "lemonde.fr",
+     "published": "2027-01-01",
+     "summary": "Depuis juillet 2026, des patientes ayant subi une « fausse couche » sont reçues dans une consultation spécialisée, pour leur éviter un passage aux urgences en maternité. La prise en charge se fait dans un cadre plus adapté, avec un suivi psychologique proposé en milieu hospitalier.",
+     "feed": "le-monde-sante",
+     "categorie": "presse-nationale"
+    }
+   ],
+   "collecte": "2027-01-02T11:41:25+00:00",
+   "sources": [
+    {
+     "cle": "politiques-soins",
+     "etat": "ok",
+     "retenus": 12
+    },
+    {
+     "cle": "stigmatisation",
+     "etat": "ok",
+     "retenus": 7
+    },
+    {
+     "cle": "droits-contrainte",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "pair-aidance",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "societe",
+     "etat": "ok",
+     "retenus": 18
+    },
+    {
+     "cle": "communication",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "culture",
+     "etat": "ok",
+     "retenus": 14
+    },
+    {
+     "cle": "international",
+     "etat": "ok",
+     "retenus": 7
+    },
+    {
+     "cle": "sante-mentale",
+     "etat": "ok",
+     "retenus": 10
+    },
+    {
+     "cle": "the-conversation-fr",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "le-monde-sante",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "guardian-mental-health",
+     "etat": "ok",
+     "retenus": 2
+    },
+    {
+     "cle": "nyt-health",
+     "etat": "ok",
+     "retenus": 1
+    },
+    {
+     "cle": "stat-news",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "science-daily",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-digital",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-participation",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "elf-suicide",
+     "etat": "ok",
+     "retenus": 0
+    },
+    {
+     "cle": "spf",
+     "etat": "ok",
+     "retenus": 12
+    }
+   ]
+  },
   {
    "date": "2027-01-01",
    "items": [
